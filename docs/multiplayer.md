@@ -30,11 +30,11 @@ Someone has to lay down the rules of the expedition. Meanwhile, each player keep
 
 Crossbows keep a level playing field when there's company in a hosted world.
 
-Once a friend has joined a hosted world, the host's crossbows reload at normal speed for the rest of that visit. Karil's Repeater keeps its other bonuses, and an Agility catalyst on a crossbow gives faster special recharge instead. Faster reloading returns when you play alone.
+*In 0.8.0 (hosts)* Once a friend has joined a hosted world, all of the host's crossbows reload at normal speed for the rest of that visit. Karil's Repeater keeps its other bonuses, and an Agility catalyst on a crossbow gives faster special recharge instead. Faster reloading returns when you play alone.
 
 *In 0.8.0 (hosts); Planned for guests and servers* The Zaryte Crossbow's [Killing Draw](megarares.md#the-17-megarares) works for the host, but not yet for friends who join.
 
-*Planned* The same crossbow rules will apply on dedicated servers, and to every player holding the same type of crossbow.
+*Planned* Dedicated servers will use matching crossbow rules.
 
 ## PvP
 

@@ -35,7 +35,7 @@ The further you push, the more often Ashenfall sends something unpleasant to mee
 | 4–5 | 1 in 25 |
 | 6 and up | 1 in 15 |
 
-From Power Level 4, 1 in 4 enchanted enemies is an Elite. From Power Level 7, 1 in 12 is a Mythic. Running away or loading the world again doesn't change which enemies are enchanted. There's no shaking them off that easily. Critters, quest characters and bosses aren't enchanted this way. Every vault has at least one enchanted guardian, and from Power Level 7 it is an Elite.
+From Power Level 4, 1 in 4 enchanted enemies is an Elite. From Power Level 7, 1 in 12 is a Mythic. Running away or loading the world again doesn't change which enemies are enchanted. There's no shaking them off that easily. Critters and quest characters are never enchanted. Bosses don't get these random enchantments either, but some get a [boss trait](#bosses) instead. Every vault has at least one enchanted guardian, and from Power Level 7 it is an Elite.
 
 ## Traits
 
