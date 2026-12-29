@@ -25,7 +25,7 @@ Affix Ascension is its own code. Where we learnt from another project, we took a
 
 ## Tools and references
 
-The kit and the maps behind the expedition.
+The kit and the maps behind the adventure.
 
 - **The UE4SS team ([UE4SS-RE](https://github.com/UE4SS-RE/RE-UE4SS/releases)).** UE4SS is the tool that lets Lua mods like this one run in the game.
 - **UE4SS for RSDragonwilds, by UE4SS-RE and uploaded by KZekai.** This is the UE4SS build for this game that the mod is made for and that the [install guide](install.md) uses.

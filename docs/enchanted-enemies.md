@@ -8,7 +8,7 @@ These enemies are enchanted: bigger and tougher, with one or more traits. They d
 
 *In 0.8.0* Enchanted enemies, boss traits and their loot are in the current build, starting when the Strange Gem wakes.
 
-Until the [Strange Gem](strange-gem.md) wakes, none of these enemies appear and bosses don't gain traits. When it wakes, enchanted enemies start at the normal rate below. You don't need to activate the gem for this. **Activate** doubles the rate, and switching the gem **Off** afterwards returns it to normal.
+Until the [Strange Gem](strange-gem.md) wakes, none of these enemies appear and bosses don't gain traits. When it wakes, enchanted enemies start at the normal rate below. You don't need to activate the gem for this. **Activate** makes them appear more often, and switching the gem **Off** afterwards returns it to normal.
 
 ## Tiers and name colours
 
@@ -16,11 +16,11 @@ Learn the colours now and you'll know when to draw your sword and when to recons
 
 Power Level is the level of an enemy or, for loot, of a piece of gear.
 
-| Tier | Colour | Traits | Extra health | From Power Level |
+| Tier | Colour | Traits | Health | From Power Level |
 |---|---|---|---|---|
-| Enchanted | Blue | 1 | 1.5 times | 1 |
-| Elite | Amber | 2 | 2.5 times | 4 |
-| Mythic | Magenta | 3 | 4 times | 7 |
+| Enchanted | Blue | 1 | Tougher than normal enemies | 1 |
+| Elite | Amber | 2 | Tougher than Enchanted | 4 |
+| Mythic | Magenta | 3 | Toughest of the three | 7 |
 
 A Leader's name is gold, a boss with a trait is scarlet, and the Loot Goblin is emerald green. Each trait is listed under the name in its own colour.
 
@@ -28,14 +28,7 @@ A Leader's name is gold, a boss with a trait is scarlet, and the Loot Goblin is 
 
 The further you push, the more often Ashenfall sends something unpleasant to meet you.
 
-| Power Level | Chance |
-|---|---|
-| 1–2 | 1 in 75 |
-| 3 | 1 in 40 |
-| 4–5 | 1 in 25 |
-| 6 and up | 1 in 15 |
-
-From Power Level 4, 1 in 4 enchanted enemies is an Elite. From Power Level 7, 1 in 12 is a Mythic. Running away or loading the world again doesn't change which enemies are enchanted. There's no shaking them off that easily. Critters and quest characters are never enchanted. Bosses don't get these random enchantments either, but some get a [boss trait](#bosses) instead. Every vault has at least one enchanted guardian, and from Power Level 7 it is an Elite.
+In the early parts of Ashenfall, enchanted enemies are rare. As enemies' Power Levels rise, you'll meet enchanted ones more often. From Power Level 4, some of them are Elites, and from Power Level 7, a few are Mythics. Running away or loading the world again doesn't change which enemies are enchanted. There's no shaking them off that easily. Critters and quest characters are never enchanted. Bosses don't get these random enchantments either, but some get a [boss trait](#bosses) instead. Every vault has at least one enchanted guardian, and from Power Level 7 it is an Elite.
 
 ## Traits
 
@@ -43,7 +36,7 @@ Read the small print under the name before you wade in. Some of these enemies ha
 
 | Trait | What it does |
 |---|---|
-| Swift | Moves and attacks 30% faster |
+| Swift | Moves and attacks faster |
 | Tough | Much more health, and bigger |
 | Regen | Slowly heals, but not right after a hit |
 | Fire | Hits can set you on fire; leaves burning ground |
@@ -59,7 +52,7 @@ An enemy with Fire, Lightning, Cold or Poison leaves that effect behind only if 
 
 Bosses are plenty to deal with already. Occasionally, one turns up with something extra, and it's worth the extra trouble.
 
-About 1 in 5 bosses gets one trait, shown under its health bar. These bosses give twice as many Megarare pieces and twice the chance of the whole catalyst.
+Some bosses get one trait, shown under their health bar. These bosses give more Megarare pieces and a better chance of the whole catalyst.
 
 | Trait | What it does |
 |---|---|
@@ -71,9 +64,9 @@ About 1 in 5 bosses gets one trait, shown under its health bar. These bosses giv
 
 ## Leaders, the Loot Goblin and ambushes
 
-- **Leaders.** A Leader never travels alone. 1 in 30 Elite or Mythic enemies is a Leader, which keeps its tier and brings a pack: 3 normal enemies of its kind and 1 Enchanted one. Leaders always drop gear and two catalysts.
-- **The Loot Goblin.** A rare, tiny, very fast emerald green goblin with low damage. It's not much of a fighter, but it's very good at leaving. It drops packs worth chasing, if you can catch the little menace.
-- **Anima Vent ambushes.** Using a Runecrafting Anima Vent has a 1 in 4 chance to call up to 5 Enchanted or Elite enemies. There are at least 2 minutes between ambushes.
+- **Leaders.** A Leader never travels alone. Rarely, an Elite or Mythic enemy is a Leader, which keeps its tier and brings a pack made up of normal enemies of its kind, plus an Enchanted one. Leaders always drop gear and two catalysts.
+- **The Loot Goblin.** A rare, tiny, very fast emerald green goblin. It stands its ground and fights back with quick, weak hits instead of running away. Beat the little menace to find out what it's carrying.
+- **Anima Vent ambushes.** Runecrafting Anima Vents sometimes bite back with a pack of Enchanted or Elite enemies when you use them. There's a pause between ambushes, so they don't follow straight on from each other.
 
 ## Loot
 
@@ -83,12 +76,12 @@ Enchanted enemies, Leaders and bosses drop the mod's extra loot: Vestige weapons
 
 - **Gear on the ground** goes to whoever picks it up first.
 - *In 0.8.0 (solo and hosts); Planned for guests and servers* **Catalysts and Megarare pieces** go to you when you play alone, and to the host in hosted co-op. In the finished mod, everyone near the kill will get their own roll. One kill gives at most one regular catalyst per player, except a Leader, which gives two.
-- To get an enchanted enemy's catalyst, you need to be within 100 metres of it. To get a boss's rewards, you need to be within 200 metres of the boss.
+- To get an enchanted enemy's catalyst, stay near the fight. Boss rewards reach further, but you still need to be somewhere near the boss.
 
 ## Reset Position: a breather
 
-Once the Strange Gem wakes, use **Reset Position** in the pause menu to get a breather: all enchanted enemies, vault guardians and boss traits pause for 10 minutes, so getting back to your gravestone is easier. And the mod may have a word or two to say about it.
+Once the Strange Gem wakes, use **Reset Position** in the pause menu to get a breather: all enchanted enemies, vault guardians and boss traits pause for a while, so getting back to your gravestone is easier. And the mod may have a word or two to say about it.
 
 ## Weaknesses
 
-Everyone has a weak spot. Once the Strange Gem wakes, hitting an enemy with something it's weak to does 25% more damage. The weaknesses are the game's own, so anything you've already learnt about Ashenfall's inhabitants still counts.
+Everyone has a weak spot. Once the Strange Gem wakes, hitting an enemy with something it's weak to does more damage. The weaknesses are the game's own, so anything you've already learnt about Ashenfall's inhabitants still counts.

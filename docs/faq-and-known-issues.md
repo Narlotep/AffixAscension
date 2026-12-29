@@ -48,8 +48,8 @@ Time to play detective. Pick the bonus that belongs to the item, or **None, it n
 
 A few things Ashenfall won't tell you itself.
 
-- After a death, it takes about 12 seconds for bonuses, windows and tooltips to come back.
-- A Mythic Tough enemy can be more than twice its normal size and may get stuck in a doorway. Architecture wins that round.
+- After a death, it takes a few moments for bonuses, windows and tooltips to come back.
+- A Mythic Tough enemy can be much larger than normal and may get stuck in a doorway. Architecture wins that round.
 - In rare cases, if the mod misses the start of a craft, a plain Masterwork or Vestige item you just took out of a chest could get an affix.
 - Never install versions 0.6.0, 0.6.1 or 0.6.2.
 

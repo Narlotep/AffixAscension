@@ -100,7 +100,7 @@ The dedicated server downloads, `AffixAscensionServer-0.8.0.zip` and `AffixAscen
 
 ## If something goes wrong
 
-No need to abandon the expedition yet. Work through these checks.
+No need to abandon the adventure yet. Work through these checks.
 
 - **The menu doesn't open.** Before the Strange Gem wakes, the menu stays closed. Afterwards, open your inventory and click the gem. The menu has no button in the pause menu.
 - **Check the mod folder.** Make sure **enabled.txt** is directly inside **Mods\AffixAscension**, not inside a second folder.
