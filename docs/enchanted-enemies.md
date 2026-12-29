@@ -68,7 +68,7 @@ About 1 in 5 bosses gets one trait, shown under its health bar. These bosses giv
 ## Leaders, the Loot Goblin and ambushes
 
 - **Leaders.** A Leader never travels alone. 1 in 30 Elite or Mythic enemies is a Leader, which keeps its tier and brings a pack: 3 normal enemies of its kind and 1 Enchanted one. Leaders always drop gear and two catalysts.
-- **The Loot Goblin.** A rare, tiny, very fast goblin with low damage. It's not much of a fighter, but it's very good at leaving. You have 2 minutes to defeat it, and it stays while you keep hitting it. It drops 1 to 4 packs matching the Power Level of the enemy that brought it in.
+- **The Loot Goblin.** A rare, tiny, very fast emerald green goblin with low damage. It's not much of a fighter, but it's very good at leaving. It drops packs worth chasing, if you can catch the little menace.
 - **Anima Vent ambushes.** Using a Runecrafting Anima Vent has a 1 in 4 chance to call up to 5 Enchanted or Elite enemies. There are at least 2 minutes between ambushes.
 
 ## Loot
@@ -81,9 +81,9 @@ Enchanted enemies, Leaders and bosses drop the mod's extra loot: Vestige weapons
 - **Catalysts and Megarare pieces** go to you when you play alone, and to the host in hosted co-op. Sharing them is coming in 1.0, when everyone near the kill will get their own roll. One kill gives at most one regular catalyst per player, except a Leader, which gives two.
 - You need to be within 100 metres of an enchanted enemy for its catalyst, or within 200 metres of a boss for its rewards.
 
-## Reset Position: "SIT, NOOB!"
+## Reset Position: a breather
 
-If you use **Reset Position** in the pause menu, a large **"SIT, NOOB!"** appears. It's not the gentlest scolding, but it gives you a breather: all enchanted enemies, vault guardians and boss traits pause for 10 minutes, so getting back to your gravestone is easier.
+Use **Reset Position** in the pause menu to get a breather: all enchanted enemies, vault guardians and boss traits pause for 10 minutes, so getting back to your gravestone is easier. And the mod may have a word or two to say about it.
 
 ## Weaknesses
 

@@ -52,3 +52,18 @@ Choose your legend below, and read the last column before you fall in love. The 
 | Dinh's Bulwark | Black Shield | Dinh's Plate | Attack, Ranged or Magic 85 | More defence, less damage taken, cheaper blocking. A parry throws back nearby enemies, and the ones in front stagger and take damage | You are slower and carry less |
 
 An armour set's own effect only works while all three pieces are worn.
+
+### Whispers from the forge
+
+- **Trident of the Swamp:** *Swamp not included. Smell included.*
+- **Fighter Torso:** *A dragon's horn, and a lot of shouting.*
+- **Dharok's Greataxe:** *One health. Big numbers. No regrets.*
+- **Graceful Legs:** *Featherfalling V. The ground is more of a suggestion.*
+- **Voidwaker:** *Korasi's lawyers have been notified.*
+- **Elysian Spirit Shield:** *Costs a bank. Saves a life. Fair trade.*
+- **Zaryte Crossbow:** *Weak spot found. Please hold still.*
+- **Torva set:** *Stand your ground. Let them hit you. It won't matter.*
+- **Masori set:** *Light on your feet. Heavy on theirs.*
+- **Emberlight:** *Demons down, lights on.*
+- **Twisted Bow:** *Scales with your opponent's hubris.*
+- **Dinh's Bulwark:** *Stand there. Look intimidating. Occasionally block.*

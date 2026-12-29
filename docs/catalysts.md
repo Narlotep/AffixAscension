@@ -54,3 +54,33 @@ A few examples:
 - **Smite:** a thunderous objection to being hit. On a shield, blocks and parries can strike the nearest enemy within 6 metres with lightning.
 
 The menu shows what each catalyst does on each kind of item, if you'd like a look before you commit the whole hoard.
+
+### Whispers from the forge
+
+- **Woodcutting:** *Ten thousand yews later, you don't get tired.*
+- **Mining:** *After enough rocks, you become one.*
+- **Fishing:** *It was this big. Honest.*
+- **Farming:** *Wash your hands. Or don't.*
+- **Cooking:** *Burnt a hundred sharks to learn this.*
+- **Artisan:** *Buy none, get one free.*
+- **Construction:** *The planks are on the house.*
+- **Runecrafting:** *One more lap. You said that last lap.*
+- **Agility:** *A thousand laps of regret, finally paying off.*
+- **Prayer:** *Bones buried: too many. Worth it: yes.*
+- **Runic:** *Extra runes. Don't tell the wizards.*
+- **Devout:** *Flick less. Pray more.*
+- **Precision:** *Right between the eyes. Assuming it has eyes.*
+- **Ambush:** *They never look up.*
+- **Barbed:** *Bandages not included.*
+- **Arcane:** *What's the rush?*
+- **Valor:** *Spec now. Think later.*
+- **Wellspring:** *Stay hydrated.*
+- **Warding:** *A protection prayer you can wear.*
+- **Recoil:** *Stop hitting yourself.*
+- **Kinship:** *Sharing is caring. So is shark.*
+- **Last Stand:** *One health is still health.*
+- **Flamewaker:** *Cloudy, with a chance of meteor.*
+- **Voidstorm:** *Lightning strikes twice. Then again.*
+- **Quakefall:** *Mind the gap.*
+- **Tidebreaker:** *Surf's up.*
+- **Gravebloom:** *Pushing up daisies. Rapidly.*
