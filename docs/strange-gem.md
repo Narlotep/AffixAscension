@@ -4,12 +4,14 @@
 
 Something in Ashenfall is watching. You'll know when it wakes.
 
-The redesigned Strange Gem is coming in a future update.
+*In 0.8.0 (solo and hosts); Planned for guests and servers* The Strange Gem's journey, from Dormant to waking to Activate, is in the current build for solo play and hosting.
 
-From the start, a quiet little gemstone will sit beside the day/night clock. It explains nothing and asks for nothing, which is exactly the sort of behaviour that should make you suspicious. Click it and it may occasionally answer. As your adventure goes on, it changes. Whether you release what's inside is up to you.
+From the start, a quiet little gemstone sits just to the left of the day/night clock. It explains nothing and asks for nothing, which is exactly the sort of behaviour that should make you suspicious. Open your inventory and hold the mouse button on it for a peek. It may occasionally answer. It won't stay asleep forever. Whether you release what's inside is up to you.
 
 It doesn't make the world dangerous. It gives the player permission to make it more dangerous.
 
-**For now:** The Strange Gem can make enchanted enemies more common, and you choose when. Use the **Strange Gem** switch at the top right of the Affix Ascension menu to put the gem to sleep for a quieter outing, or wake it again when you feel brave. During the breather after [Reset Position](enchanted-enemies.md#reset-position-a-breather), that corner shows the time left instead.
+When the gem wakes, enchanted enemies start to appear at the normal rate. Open your inventory and click the gem to visit the **Strange Gem** tab, the first page of the Affix Ascension menu. **Activate** doubles how often enchanted enemies appear. After that, switch the gem **Off** for the normal amount or **On** again when you feel brave. See [Menu and settings](menu-and-settings.md#the-strange-gem-tab).
 
-In multiplayer, a Strange Gem for each player is coming in 1.0, so everyone can cause their own trouble: each will affect enemies near that player, within the world's limits on enchanted enemies.
+During the breather after [Reset Position](enchanted-enemies.md#reset-position-a-breather), the top right of the menu shows the time left.
+
+*Planned* In multiplayer, each player will have their own Strange Gem, so everyone can cause their own trouble: each will affect enemies near that player, within the world's limits on enchanted enemies. Each character's gem will travel with them between worlds. The gem has more of its story to tell, and its remaining secrets stay with it.
