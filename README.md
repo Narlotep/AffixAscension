@@ -32,7 +32,7 @@ Affix Ascension aims to **make the hunt matter**: give exploration a reason, pro
 
 ## What you're letting loose on Ashenfall
 
-- *In 0.8.0* **Affixes.** That Masterwork sword might roll Health, or it might roll Critical chance. Masterwork and Vestige weapons, armour and shields can come with one random bonus, from everyday ones to rare ones. There are 42 bonuses, one roll each, and no rerolls. [How affixes work](docs/affixes.md)
+- *In 0.8.0* **Affixes.** That Masterwork sword might roll Health, or it might roll Critical chance. Masterwork and Vestige weapons, armour and shields can come with one random bonus, from everyday ones to rare ones. There are 42 possible affixes. An item gets just one roll, and you can't reroll it. [How affixes work](docs/affixes.md)
 - *In 0.8.0* **Catalysts.** All those trees weren't felled for nothing. Earn 31 different catalysts by training skills and defeating enemies and bosses, then add them to your gear at the Mystic Forge. [Catalysts](docs/catalysts.md)
 - *In 0.8.0* **Megarares.** Turn gear into one of 17 famous items, such as the Venator Bow, Karil's Repeater or the Torva set. Each has its own powers and drawback, because legends come with strings attached. [Megarares](docs/megarares.md)
 - *Planned* **Another Megarare.** One more famous item is on its way, for a later update.
@@ -48,7 +48,7 @@ Affix Ascension aims to **make the hunt matter**: give exploration a reason, pro
 
 - The Dormant Strange Gem sits beside the day/night clock.
 - Training skills, reaching skill milestones and finishing Agility courses can still earn catalysts. A short notice tells you what you got.
-- Masterwork and Vestige gear you craft rolls a bonus from the skill catalysts.
+- Masterwork and Vestige gear you craft gets a random bonus of the kind a skill catalyst could give it.
 
 It won't stay asleep forever. When the gem wakes, enchanted enemies start appearing at the normal rate, and the rest of the mod opens up.
 

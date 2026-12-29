@@ -36,7 +36,7 @@ Which affixes can roll depends on the item and its combat style. For example, fa
 
 Stacking bonuses has a ceiling. There's a limit to how much hero you can fit into one outfit.
 
-- Bonuses of the same kind from all your worn gear add up only to a limit.
+- Bonuses of the same kind add together across all the gear you're wearing, up to a limit.
 - Stamina savings stop at 45%.
 - The chance to apply one status (Bleed, Cold, Poison or Slow) from affixes and catalysts together stops at 60%.
 - Status amplifiers strengthen Bleed, Cold, Poison or Slow. If you wear more than one amplifier for the same status, only the strongest one counts. Amplifiers from affixes go up to 2 times.

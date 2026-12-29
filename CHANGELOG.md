@@ -50,7 +50,7 @@ This test build was the first with co-op.
 
 - **42 affixes with rarity**, giving gear a few more ways to surprise you, including Bleed, Cold, Poison or Slow on hit, and stamina on a kill.
 - **Limits** on stamina savings and status effects.
-- **Loot Goblin** added, to the delight of pursuers, with limits on enchanted enemies in starter areas.
+- **Loot Goblin** added, to the delight of pursuers. Enchanted enemies in starter areas now have limits.
 
 ## 0.7.12 (Beta), 26 December 2026
 
