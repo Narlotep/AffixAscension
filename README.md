@@ -10,9 +10,11 @@
 
 Somewhere in Ashenfall, a Loot Goblin is running off with something you want. Affix Ascension turns Masterwork and Vestige gear into a gamble, skill levels into rewards, and some of the things trying to kill you into something much worse, and much more worth killing.
 
-Hunt for gear with rare bonuses, forge famous RuneScape items, and take on tougher enchanted enemies that drop better loot. The mod is designed for playing alone, hosting a world for friends or joining a dedicated server.
+Hunt for gear with rare bonuses, forge famous RuneScape items, and take on tougher enchanted enemies that drop better loot. The finished mod is designed for playing alone, hosting a world for friends, joining a friend's world or playing on a dedicated server.
 
-**Still on the anvil.** Affix Ascension is in active development. It builds on the game you know, giving your skills, exploration and fights more depth. Version 0.7.16 is a test build, fresh from the forge and not yet tested in game. Full co-op, dedicated servers, PvP and controller support are planned for version 1.0, which has no release date yet. The [roadmap](docs/roadmap.md) has the honest picture.
+**Still on the anvil.** Affix Ascension is in active development. It builds on the game you know, giving your skills, exploration and fights more depth. This wiki describes the mod we're building towards, and the markers below show how far along each part is. The current version, **0.8.0**, is a test build fresh from the forge and is untested in game. Version 1.0 has no release date yet. The [roadmap](docs/roadmap.md) gathers everything still to come.
+
+*How to read the markers:* *In 0.8.0* means the feature is in the current build. *Planned* means it's part of the finished mod but not built yet. Some features are split, such as *In 0.8.0 (solo and hosts); Planned for guests and servers*.
 
 ## Why this mod exists
 
@@ -30,18 +32,32 @@ Affix Ascension aims to **make the hunt matter**: give exploration a reason, pro
 
 ## What you're letting loose on Ashenfall
 
-- **Affixes.** That Masterwork sword might roll Health, or it might roll Critical chance. Masterwork and Vestige weapons, armour and shields can come with one random bonus, from everyday ones to rare ones. There are 42 bonuses, one roll each, and no rerolls. [How affixes work](docs/affixes.md)
-- **Catalysts.** All those trees weren't felled for nothing. Earn 31 different catalysts by training skills and defeating enemies and bosses, then add them to your gear at the Mystic Forge. [Catalysts](docs/catalysts.md)
-- **Megarares.** Turn gear into one of 17 famous items, such as the Venator Bow, Karil's Repeater or the Torva set. Each has its own powers and drawback, because legends come with strings attached. [Megarares](docs/megarares.md)
-- **Enchanted enemies.** Leaders bring their packs, Runecrafting Anima Vents bite back, and the rare Loot Goblin is always one step ahead. Some enemies and bosses become tougher and gain special traits. [Enchanted enemies and bosses](docs/enchanted-enemies.md)
-- **The Strange Gem.** A redesigned gem is coming in a future update: a quiet stone beside the day/night clock from the start, explaining nothing. It occasionally answers when clicked and changes over time, and you choose whether to release what's inside. For now, it can make enchanted enemies more common, and you choose when. [The Strange Gem](docs/strange-gem.md)
-- **Combat changes.** Hitting an enemy's weakness does 25% more damage, and staffs can use their basic attacks while you run, so even a hasty retreat can be rude.
+- *In 0.8.0* **Affixes.** That Masterwork sword might roll Health, or it might roll Critical chance. Masterwork and Vestige weapons, armour and shields can come with one random bonus, from everyday ones to rare ones. There are 42 bonuses, one roll each, and no rerolls. [How affixes work](docs/affixes.md)
+- *In 0.8.0* **Catalysts.** All those trees weren't felled for nothing. Earn 31 different catalysts by training skills and defeating enemies and bosses, then add them to your gear at the Mystic Forge. [Catalysts](docs/catalysts.md)
+- *In 0.8.0* **Megarares.** Turn gear into one of 17 famous items, such as the Venator Bow, Karil's Repeater or the Torva set. Each has its own powers and drawback, because legends come with strings attached. [Megarares](docs/megarares.md)
+- *Planned* **Another Megarare.** One more famous item is on its way, for a later update.
+- *In 0.8.0* **Enchanted enemies.** Leaders bring their packs, Runecrafting Anima Vents bite back, and the rare Loot Goblin is always one step ahead. Some enemies and bosses become tougher and gain special traits. [Enchanted enemies and bosses](docs/enchanted-enemies.md)
+- *In 0.8.0 (solo and hosts); Planned for guests and servers* **The Strange Gem.** A quiet stone beside the day/night clock from the start, explaining nothing. Hold it while your inventory is open for a peek, and it may occasionally answer. It won't stay asleep forever, and when it wakes, you choose whether to release what's inside. [The Strange Gem](docs/strange-gem.md)
+- *In 0.8.0* **Combat changes.** Once the Strange Gem wakes, hitting an enemy's weakness does 25% more damage, and staffs can use their basic attacks while you run, so even a hasty retreat can be rude.
+- *In 0.8.0 (hosts); Planned for guests and dedicated servers* **Playing together.** Host a world for friends, who face the same enchanted dangers as you. In the finished mod, every player keeps their own gear, progress and Strange Gem, and carries them between worlds. [Multiplayer](docs/multiplayer.md)
+- *Planned* **More ways to play.** PC Game Pass, controller support and PvP are all part of the road to 1.0. [Roadmap](docs/roadmap.md)
+
+## A quiet start
+
+*In 0.8.0* Your adventure begins as the game you know, apart from three little signs:
+
+- The Dormant Strange Gem sits beside the day/night clock.
+- Training skills, reaching skill milestones and finishing Agility courses can still earn catalysts. A short notice tells you what you got.
+- Masterwork and Vestige gear you craft rolls a bonus from the skill catalysts.
+
+It won't stay asleep forever. When the gem wakes, enchanted enemies start appearing at the normal rate, and the rest of the mod opens up.
 
 ## Pack your things
 
 1. The mod will be available on its CurseForge page, which is not yet live. See the [install guide](docs/install.md) for how to install it by hand.
-2. Load your world and press **F3**, or open the pause menu and choose **Affix Ascension**, just under **Settings**.
-3. Close the menu with **Close** or by pressing **F3** again. Esc doesn't close it.
+2. *In 0.8.0* Start a **fresh character**: 0.8.0 uses a new save format and doesn't carry over bonuses from earlier versions. Look beside the day/night clock for the Strange Gem. While it's Dormant, open your inventory and hold the gem for a peek.
+3. Once the gem wakes, open your inventory and click the gem to open the menu on the **Strange Gem** tab. You can also press **F3**, or open the pause menu and choose **Affix Ascension**, just under **Settings**.
+4. Close the menu with **Close** or by pressing **F3** again. Esc doesn't close it.
 
 ## Guides
 

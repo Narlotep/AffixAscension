@@ -11,7 +11,7 @@ Something went awry on your adventure? Tell us what happened below.
 Issues on this repository are public. Please don't attach your save files, and remove personal details from logs and screenshots before you post them.
 
 **Mod version**
-Shown on the Settings page of the Affix Ascension menu, for example Version 0.7.16.
+Use the version you installed, for example Version 0.8.0. Once the Strange Gem wakes, it's also shown on the Settings page of the Affix Ascension menu.
 
 **Game version**
 

@@ -2,12 +2,45 @@
 
 [← Front page](../README.md)
 
-The road through Ashenfall still has some way to go. Here's what's planned on the way to version 1.0:
+This page gathers everything the finished mod is meant to include that isn't fully built yet, and where each part stands. The rest of the wiki describes the mod we're building towards, with a marker on each feature: *In 0.8.0* for what's in the current build, and *Planned* for what isn't built yet. Plans can change. Version 1.0 has no release date yet.
 
-1. **Multiplayer:** full co-op and dedicated-server play, with each player's progress carried between worlds.
-2. **Group play:** settings for hosts and server owners, and limits suited to groups.
-3. **More ways to play:** PC Game Pass, PvP and controller support.
-4. **Other mods:** compatibility checks with mods players use alongside Affix Ascension.
-5. **Balancing and version 1.0.**
+## Now: sharpening the adventure
 
-The Strange Gem and the Megarares will continue to be shaped by player feedback. Plans can change.
+*In 0.8.0* The current version, **0.8.0 (Test build)**, brings the quiet start, the [Strange Gem](strange-gem.md) and the [changes in its changelog](../CHANGELOG.md).
+
+*Planned* We plan to tune the Megarares and the Strange Gem with feedback from players, and to continue the Megarare redesign. Another Megarare is planned for a later update too.
+
+## Next: co-op and dedicated servers
+
+*In 0.8.0 (hosts); Planned for guests and dedicated servers* Hosted co-op works for the host today: friends who join face the host's enchanted enemies and boss traits. Multiplayer comes first on the road ahead. The plan is for every friend in the party to get their own share of the adventure:
+
+- *Planned* Each player will have their own bonuses, catalysts and Megarares, and use the Mystic Forge for their own gear.
+- *Planned* Everyone near a kill will roll their own catalysts and Megarare pieces.
+- *Planned* Each player will have their own Strange Gem, affecting enemies near that player, within limits that keep the whole world from turning into a monster convention. Hosts and server owners will be able to adjust those limits.
+- *Planned* Friends who join, and players on dedicated servers, are planned to get Megarare effects such as the Zaryte Crossbow's Killing Draw too.
+- *Planned* In co-op, a Megarare's kill effect is planned to go to the player who lands the final blow.
+- *Planned* Dedicated servers will get the same adventure as solo play, including the Strange Gem, and will use the same download as players. Server owners are planned to decide whether players can reveal explanations.
+- *Planned* Your character's progress will travel with you between solo play, hosted co-op and dedicated servers.
+- *Planned* Other players will see your Megarare looks and effects.
+- *Planned* Hosts and server owners will get gameplay settings, such as drop rates, while each player keeps their own display settings.
+
+## Where the Strange Gem is going
+
+*In 0.8.0 (solo and hosts); Planned for guests and servers* The gem is the way into Affix Ascension. It starts Dormant, a quiet stone beside the day/night clock. It won't stay asleep forever: when it wakes, the rest of the mod opens up, and the choice to activate it stays yours. In 0.8.0, this journey is built for solo play and hosting.
+
+*Planned* We plan to give every player their own gem in co-op and on dedicated servers, carry each character's gem between worlds, and let controller players use it too. Its remaining secrets will stay with the gem.
+
+## More ways to play
+
+All of these are *Planned* for 1.0:
+
+- **PC Game Pass.** Bring the mod to players who play through PC Game Pass as well as Steam.
+- **Controller support.** Open and use the menu and the Mystic Forge panel from the sofa. The order of controller support and PvP isn't decided yet.
+- **PvP.** Use your bonuses in fights between players, with limits, and take the bonuses of gear looted from another player's gravestone. See [Multiplayer](multiplayer.md#pvp).
+- **Other mods.** Check compatibility with other mods players use alongside Affix Ascension, with optional links to Mod Menu, LootBeams and an existing minimap.
+
+## Balancing and version 1.0
+
+*Planned* The goal for 1.0 is a mod that still builds on the vanilla game rather than displacing it, alone or with friends. Final balancing will draw on player feedback, and the wiki will make clear what each way of playing includes.
+
+The Strange Gem and the Megarares will continue to be shaped by player feedback.
