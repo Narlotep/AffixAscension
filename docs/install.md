@@ -6,6 +6,8 @@ Before you march into Ashenfall, a short stop at camp. This guide gets the mod i
 
 **Version 0.8.0 (Test build).** *In 0.8.0* These steps install the mod by hand on a **Steam PC**. Please use these steps rather than a mod manager. *Planned* PC Game Pass support is part of the road to 1.0.
 
+> **Check your UE4SS version first.** The mod needs **UE4SS 4.0 or newer**. Other mod authors report that the CurseForge app installs an older UE4SS (3.0.1) for Dragonwilds, which either won't start with the game or runs very slowly. If you use the CurseForge app, install UE4SS by hand as shown in step 2, even if the app says it's already installed.
+
 **Start a fresh character.** Version 0.8.0 uses a new save format. Bonuses, affixes and catalysts from earlier versions don't carry over.
 
 Gather these before you set off:
@@ -22,7 +24,7 @@ Gather these before you set off:
    2. Type `%LOCALAPPDATA%\RSDragonwilds` and press **Enter**.
    3. Right-click the **Saved** folder, click **Copy**, then paste it somewhere safe, such as your Documents folder.
 
-## 2. Install UE4SS (skip this if UE4SS is already installed)
+## 2. Install UE4SS (skip this only if you already have UE4SS 4.0 or newer)
 
 1. Download UE4SS from the [UE4SS releases page on GitHub](https://github.com/UE4SS-RE/RE-UE4SS/releases). The mod was made for **UE4SS for RSDragonwilds 4.0.0-44**.
 2. Open Steam, go to **Library**, right-click **RuneScape: Dragonwilds**, point to **Manage**, and click **Browse local files**. The game's folder opens.
