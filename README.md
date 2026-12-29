@@ -1,6 +1,8 @@
-# Affix Ascension
+<p align="center">
+  <img src="strange-gem.png" alt="The Strange Gem" width="200">
+</p>
 
-<!-- Logo placeholder: add the Strange Gem logo here once the final art is chosen. -->
+# Affix Ascension
 
 *Every drop could be the one.*
 
