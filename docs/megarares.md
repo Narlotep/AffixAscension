@@ -17,15 +17,15 @@ Hold back the piece of gear you've chosen and bring it to the Mystic Forge untou
 3. At the **Mystic Forge**, pick the Megarare on the item's **first ascension**. A Megarare only fits an item that was never ascended.
 4. You can add one regular catalyst at the same time.
 
-The forge warns you before a first ascension that would close the way to a Megarare. You can make Megarares once the [Strange Gem](strange-gem.md) wakes. Before then, the game's own forge still works, so keep the gear you've set aside for a legend unascended.
+The forge warns you before a first ascension if that ascension would stop you from turning the item into a Megarare. You can make Megarares once the [Strange Gem](strange-gem.md) wakes. Before then, the game's own forge still works, so keep the gear you've set aside for a legend unascended.
 
 ## How strong they are
 
 A famous name is a fine place to start, but these items grow into their reputation as your skills do.
 
 - Each Megarare needs the skill level in the table below. It starts at 60% strength there and grows to full strength at level 99. Its bonuses are always the same.
-- A finished Megarare takes no more catalysts. Ascending it further adds power only.
-- Megarares are meant to be iconic, not always the best. Three great rolls on another item can beat one.
+- You can't add any more catalysts to a finished Megarare, and ascending it further only makes it more powerful.
+- Megarares are meant to be iconic, not always the best. Three great rolls on another item can beat a Megarare.
 - Only Megarares look special, with a glow on the item or particles around you, making them easy to recognise. You can choose glow or particles in Settings.
 - *Planned* Other players will see your Megarare looks too; for now, you'll have to admire your own glow.
 
@@ -39,7 +39,7 @@ Choose your legend below, and read the last column before you fall in love. The 
 | Fighter Torso | Fallen Hoplite's Chest | Penance Horn | Attack 40 | Faster, stronger melee hits that cost less stamina, and cheaper dodges. Consecutive melee hits build up extra melee damage | Costs almost all of its defence, and some health |
 | Dharok's Greataxe | Thane's Authority | Dharok's Whetstone | Attack 40 | More melee damage, critical chance and damage to staggered enemies. More damage the more health you are missing. Counts as crushing too | Attacks are slower |
 | Emberlight | Shadow Sword | Tormented Synapse | Attack 40 | Faster melee attacks. More damage to undead and demons. Hits build up burning, and a burning enemy that dies leaves fire behind | Attacks cost more stamina |
-| Graceful Legs | Fallen Hoplite's Tassets | Graceful Thread | Agility 40 | Much faster sprinting, +25% run speed, higher jumps, more air control, less sprint stamina and more carry weight. Fall damage is reduced by up to 75%. A dash in the air, and a crash when you land after a jump | Costs almost all of its defence |
+| Graceful Legs | Fallen Hoplite's Tassets | Graceful Thread | Agility 40 | You sprint much faster and use less stamina while sprinting. You also get +25% run speed, higher jumps, more control in the air and more carry weight. Fall damage is reduced by up to 75%. A dash in the air, and a crash when you land after a jump | Costs almost all of its defence |
 | Karil's Repeater | Shadow Crossbow | Repeater Mechanism | Ranged 65 | Reloads far faster, gives bolts back more often and does a little more ranged damage. Hits can fire an instant bonus bolt. Consecutive hits speed up reloading further | Lower single-shot burst than the Zaryte or Twisted Bow |
 | Voidwaker | Imaru's Talon | Voidwaker Gem | Attack 70 | Special attacks recharge twice as fast. On a kill, an abyssal burst hurts nearby enemies, and the kill heals more. Its special hits harder and bursts too. Both bursts can finish enemies at full health | Weak on a single target |
 | Elysian Spirit Shield | Disgleiried Shield | Elysian Sigil | Attack, Ranged or Magic 70 | Less damage taken and more one-handed damage. Sometimes a hit on you does less, and you get some health back | No extra defence |
@@ -55,7 +55,7 @@ Choose your legend below, and read the last column before you fall in love. The 
 
 An armour set's own effect only works while all three pieces are worn. The percentages in the table are at full strength.
 
-**Killing Draw.** The Zaryte Crossbow's burst does 25% of the weak-point hit at full strength, growing with your Ranged level from 15% at level 70. It can happen at most once every 2 seconds. Critical hits alone don't set it off. If the burst finishes the enemy you shot, that kill counts as yours. *In 0.8.0 (solo and hosts); Planned for guests and servers* Killing Draw works when you play alone and when you host co-op; friends who join you, and players on dedicated servers, are planned to get it with full co-op.
+**Killing Draw.** The Zaryte Crossbow's burst does 25% of the weak-point hit at full strength, growing with your Ranged level from 15% at level 70. It can happen at most once every 2 seconds. Critical hits alone don't set it off. If the burst finishes the enemy you shot, that kill counts as yours. *In 0.8.0 (solo and hosts); Planned for guests and servers* Killing Draw works when you play alone and when you host co-op. Friends who join you and players on dedicated servers will get it with full co-op.
 
 ### Whispers from the forge
 

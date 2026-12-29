@@ -24,7 +24,7 @@ Enemies gain health in co-op as they do in the normal game. Once a friend joins,
 
 Someone has to lay down the rules of the expedition. Meanwhile, each player keeps their own display settings, such as labels and effects.
 
-*Planned* Gameplay settings for hosts and server owners are on the way, when whoever leads the expedition will control such things as drop rates, limits on enchanted enemies and PvP strength.
+*Planned* Hosts and server owners will get gameplay settings, so whoever leads the expedition can control things like drop rates, limits on enchanted enemies and PvP strength.
 
 ## Crossbows in multiplayer
 
@@ -40,7 +40,7 @@ Once a friend has joined a hosted world, the host's crossbows reload at normal s
 
 *Planned* PvP is part of the finished mod, so save your grudge against your friends a little longer.
 
-Bonuses will work against other players in Friendly Fire worlds and in duels with the Player Duels mod, at close to full strength with a few PvP limits. The host or server owner will be able to adjust the overall strength of PvP bonuses with one setting.
+Your bonuses will work against other players in Friendly Fire worlds and in duels with the Player Duels mod. They'll have close to their full strength, with a few limits for PvP. The host or server owner will be able to adjust the overall strength of PvP bonuses with one setting.
 
 - Killing a player or knocking one out in a duel will trigger on-kill effects.
 - Mind your aim: in a Friendly Fire world, area effects will hit anyone nearby, following the game's friendly fire rules. In a duel, they will only hit the two duellists.

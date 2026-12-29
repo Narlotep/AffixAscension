@@ -4,7 +4,7 @@
 
 Something in Ashenfall is watching. You'll know when it wakes.
 
-*In 0.8.0 (solo and hosts); Planned for guests and servers* The Strange Gem's journey, from Dormant to waking to Activate, is in the current build for solo play and hosting.
+*In 0.8.0 (solo and hosts); Planned for guests and servers* The current build includes the Strange Gem for solo play and hosting: it starts Dormant, then wakes, and you can choose to **Activate** it.
 
 From the start, a quiet little gemstone sits just to the left of the day/night clock. It explains nothing and asks for nothing, which is exactly the sort of behaviour that should make you suspicious. Open your inventory and hold the mouse button on it for a peek. It may occasionally answer. It won't stay asleep forever. Whether you release what's inside is up to you.
 
@@ -14,4 +14,4 @@ When the gem wakes, enchanted enemies start to appear at the normal rate. Open y
 
 During the breather after [Reset Position](enchanted-enemies.md#reset-position-a-breather), the top right of the menu shows the time left.
 
-*Planned* In multiplayer, each player will have their own Strange Gem, so everyone can cause their own trouble: each will affect enemies near that player, within the world's limits on enchanted enemies. Each character's gem will travel with them between worlds. The gem has more of its story to tell, and its remaining secrets stay with it.
+*Planned* In multiplayer, each player will have their own Strange Gem, so everyone can cause their own trouble. Each gem will affect enemies near its owner, within the world's limits on enchanted enemies. Each character's gem will travel with them between worlds. The gem has more of its story to tell, and its remaining secrets stay with it.
