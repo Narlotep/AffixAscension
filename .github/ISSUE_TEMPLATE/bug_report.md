@@ -6,10 +6,10 @@ labels: bug
 assignees: ""
 ---
 
-Issues on this repository can be seen by anyone who can see the repository. Please don't attach your save files, and remove personal details from logs and screenshots before you post them.
+Issues on this repository are public. Please don't attach your save files, and remove personal details from logs and screenshots before you post them.
 
 **Mod version**
-Shown on the Settings page of the Affix Ascension menu, for example Version 0.7.15.
+Shown on the Settings page of the Affix Ascension menu, for example Version 0.7.16.
 
 **Game version**
 
