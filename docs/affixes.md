@@ -46,6 +46,7 @@ Stacking bonuses has a ceiling. There's a limit to how much hero you can fit int
 Check the item before you put it on, and settle any generous impulses first.
 
 - Bonuses can't be rerolled, removed or replaced. Whatever you roll, that's the story you tell.
+- Not your roll? Craft another. Every new piece rolls fresh.
 - Gear here is loyal: an item belongs to the first character who wears or ascends it. You can give an item away before that. Afterwards, another character can use it, but without its bonuses.
 - *Planned* One exception is part of [PvP](multiplayer.md#pvp): whoever loots gear from another player's gravestone will get its bonuses, finders keepers.
 - Point at an item to see its bonuses on the item card, or open **Your gear** in the menu for the total.

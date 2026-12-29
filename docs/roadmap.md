@@ -8,19 +8,19 @@ This page shows what's still left to build for the finished mod and how far alon
 
 *In 0.8.0* The current version, **0.8.0 (Test build)**, brings the quiet start, the [Strange Gem](strange-gem.md) and the [changes in its changelog](../CHANGELOG.md).
 
-*Planned* We plan to tune the Megarares and the Strange Gem with feedback from players, and to continue the Megarare redesign. Another Megarare is planned for a later update too.
+*Planned* We plan to tune the Legends and the Strange Gem with feedback from players, and to continue the Legend redesign. Another Legend is planned for a later update too.
 
 ## Next: co-op and dedicated servers
 
 *In 0.8.0 (hosts); Planned for guests and dedicated servers* Hosted co-op works for the host today: friends who join face the host's enchanted enemies and boss traits. Multiplayer comes first on the road ahead. The plan is for every friend in the party to get their own share of the adventure:
 
-- *Planned* Each player will have their own bonuses, catalysts and Megarares, and use the Mystic Forge for their own gear.
-- *Planned* Everyone near a kill will roll their own catalysts and Megarare pieces.
+- *Planned* Each player will have their own bonuses, catalysts and Legends, and use the Mystic Forge for their own gear.
+- *Planned* Everyone near a kill will roll their own catalysts and Legend pieces.
 - *Planned* Each player will have their own Strange Gem, affecting enemies near that player, within limits that keep the whole world from turning into a monster convention. Hosts and server owners will be able to adjust those limits.
-- *Planned* Friends who join and players on dedicated servers will get Megarare effects such as the Zaryte Crossbow's Killing Draw too.
+- *Planned* Friends who join and players on dedicated servers will get Legend effects such as the Zaryte Crossbow's Killing Draw too.
 - *Planned* Dedicated servers will get the same adventure as solo play, including the Strange Gem, and will use the same download as players. Server owners will decide whether players can reveal explanations.
 - *Planned* Your character's progress will travel with you between solo play, hosted co-op and dedicated servers.
-- *Planned* Other players will see your Megarare looks and effects.
+- *Planned* Other players will see your Legend looks and effects.
 - *Planned* Hosts and server owners will get gameplay settings, such as drop rates, while each player keeps their own display settings.
 
 ## Where the Strange Gem is going
@@ -40,10 +40,10 @@ All of these are *Planned* for 1.0:
 
 ## After the gear is done
 
-*Planned* Reasons to keep hunting once your kit is finished: repeatable hunts built on the late game you already know, not longer grinds.
+*Planned* Reasons to keep playing once your kit is finished: repeatable challenges built on the late game you already know, not longer grinds.
 
 ## Balancing and version 1.0
 
 *Planned* The goal for 1.0 is a mod that still builds on the vanilla game rather than displacing it, alone or with friends. Final balancing will draw on player feedback, and the wiki will make clear what each way of playing includes.
 
-The Strange Gem and the Megarares will continue to be shaped by player feedback.
+The Strange Gem and the Legends will continue to be shaped by player feedback.
