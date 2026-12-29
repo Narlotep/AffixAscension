@@ -38,6 +38,10 @@ All of these are *Planned* for 1.0:
 - **PvP.** Use your bonuses in fights between players, with limits, and take the bonuses of gear looted from another player's gravestone. See [Multiplayer](multiplayer.md#pvp).
 - **Other mods.** We'll check that Affix Ascension works with other mods players use alongside it. There will also be optional connections to Mod Menu, LootBeams and an existing minimap.
 
+## After the gear is done
+
+*Planned* Reasons to keep hunting once your kit is finished: repeatable hunts built on the late game you already know, not longer grinds.
+
 ## Balancing and version 1.0
 
 *Planned* The goal for 1.0 is a mod that still builds on the vanilla game rather than displacing it, alone or with friends. Final balancing will draw on player feedback, and the wiki will make clear what each way of playing includes.

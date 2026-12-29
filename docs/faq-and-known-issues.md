@@ -8,6 +8,10 @@ Every quest raises a question or two. Here are the ones you're likely to bring b
 
 Look beside the day/night clock for the Strange Gem. The start of your adventure is quiet on purpose. At first, you'll only notice the mod from the gem, the catalysts you earn from skills, skill milestones and Agility, and the bonuses on Masterwork and Vestige gear you craft. The gem won't stay asleep forever. See [The Strange Gem](strange-gem.md).
 
+## I haven't had a drop in ages. Is something broken?
+
+Probably not. Megarare pieces and whole catalysts are rare on purpose. Some rewards always come, though: every boss kill gives a regular catalyst, a Mythic always drops one, and a long run of skilling without one ends with a guaranteed catalyst. If one of those doesn't arrive, that's worth reporting. See [Reporting a problem](#reporting-a-problem).
+
 ## Which platforms does the mod support?
 
 *In 0.8.0* The install guide covers the Steam PC version. *Planned* PC Game Pass support is part of the road to 1.0.
