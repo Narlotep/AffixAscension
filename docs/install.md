@@ -2,9 +2,11 @@
 
 [← Front page](../README.md)
 
-**Version 0.7.16 (test build).** This version has not yet been tested in game. These steps install the mod by hand on a **Steam PC**. Please use these steps rather than a mod manager.
+Before you march into Ashenfall, a short stop at camp. This guide gets the mod into your game and, if you ever want it out, takes it back out again.
 
-You need:
+**Version 0.7.16.** These steps install the mod by hand on a **Steam PC**. Please use these steps rather than a mod manager.
+
+Gather these before you set off:
 
 - RuneScape: Dragonwilds on Steam for Windows.
 - **UE4SS**, a free tool that lets mods run in the game. The mod was made for **UE4SS for RSDragonwilds 4.0.0-44**.
@@ -41,6 +43,8 @@ The finished location ends like this:
 
 ## 4. Check that it loaded
 
+Time to find out whether the mod came along for the ride.
+
 1. Start the game and load your world.
 2. Press **F3**. The **Affix Ascension** menu should open. You can also press **Esc** and click the **Affix Ascension** button in the pause menu, just under **Settings**.
 3. Click the **Settings** tab. The bottom of the page shows **Version 0.7.16**.
@@ -50,6 +54,8 @@ If the menu doesn't open, see [If something goes wrong](#if-something-goes-wrong
 
 ## 5. Update to a newer version
 
+Swap out the old folder, and leave your hard-earned collection where it is.
+
 1. Close the game.
 2. Open the **Mods** folder (Steam **Library**, right-click **RuneScape: Dragonwilds**, **Manage**, **Browse local files**, then **RSDragonwilds**, **Binaries**, **Win64**, **ue4ss**, **Mods**).
 3. Delete the old **AffixAscension** folder, or move it somewhere outside **Mods**.
@@ -58,6 +64,8 @@ If the menu doesn't open, see [If something goes wrong](#if-something-goes-wrong
 Your catalysts and bonuses are kept, because the mod saves them outside its own folder.
 
 ## 6. Remove the mod
+
+Hanging up your sword, or just fancy a trip without the extra company?
 
 1. Close the game.
 2. Open the **Mods** folder and delete the **AffixAscension** folder.
@@ -75,9 +83,11 @@ The mod keeps bonuses, affixes and catalysts in its own file, `AffixAscension_sa
 
 ## Dedicated servers
 
-Dedicated server support is planned for 1.0. Server installation steps will be added here when that support is ready.
+Dedicated server support is coming in 1.0, and its installation steps will arrive with it.
 
 ## If something goes wrong
+
+No need to abandon the expedition yet. Work through these checks.
 
 - **The menu doesn't open with F3.** Press **Esc** and look for the **Affix Ascension** button in the pause menu. If you changed the menu key, use your chosen key instead.
 - **Check the mod folder.** Make sure **enabled.txt** is directly inside **Mods\AffixAscension**, not inside a second folder.

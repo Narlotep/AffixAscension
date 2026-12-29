@@ -2,7 +2,7 @@
 
 [← Front page](../README.md)
 
-On the way to version 1.0:
+The road through Ashenfall still has some way to go. Here's what's planned on the way to version 1.0:
 
 1. **Multiplayer:** full co-op and dedicated-server play, with each player's progress carried between worlds.
 2. **Group play:** settings for hosts and server owners, and limits suited to groups.

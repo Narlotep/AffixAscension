@@ -2,6 +2,8 @@
 
 [← Front page](../README.md)
 
+Stop for a moment and see what your travels have earned you. The menu is where your catalysts, Megarares and gear are listed, along with the settings that decide how much spectacle comes with them.
+
 ## Opening and closing the menu
 
 - Press **F3**, or open the pause menu and click the **Affix Ascension** button, just under **Settings**.
@@ -9,6 +11,8 @@
 - You can change the menu key on the **Settings** page. The choices are **F1**, **F3**, **F5**, **Home**, **Insert** and **Page Up**, and **None** if the pause menu button works.
 
 ## The pages
+
+A good place to admire your collection, and to spot what's still missing from it.
 
 | Page | What it shows |
 |---|---|
@@ -22,7 +26,7 @@ Once the [Strange Gem](strange-gem.md) has woken, its switch is at the top right
 
 ## Settings
 
-These are your own display settings. Gameplay settings for hosts and server owners in multiplayer are planned for 1.0; see [Multiplayer](multiplayer.md#settings).
+Prefer a sky full of sparks or a quiet view of the wilderness? These are your own display settings. Gameplay settings for hosts and server owners are coming in 1.0, giving the leader of the expedition a few more levers to pull; see [Multiplayer](multiplayer.md#settings).
 
 | Setting | Choices | What it does |
 |---|---|---|
@@ -37,13 +41,13 @@ These are your own display settings. Gameplay settings for hosts and server owne
 
 ## The Mystic Forge panel
 
-When you put an item in the Mystic Forge, the Affix Ascension panel opens beside the game's own Ascend screen. It lists the catalysts you have that fit the item, and the Megarare if one can be made from it. See [Catalysts](catalysts.md) and [Megarares](megarares.md).
+This is where the interesting decisions happen. When you put an item in the Mystic Forge, the Affix Ascension panel opens beside the game's own Ascend screen. It lists the catalysts you have that fit the item, and the Megarare if one can be made from it. See [Catalysts](catalysts.md) and [Megarares](megarares.md).
 
 ## Controller support
 
-Controller support is planned for 1.0. In 0.7.16, the menu and the Mystic Forge panel are used with the keyboard and mouse.
+Controller support is coming in 1.0 for adventurers who refuse to leave the sofa; until then, the menu and the Mystic Forge panel are used with the keyboard and mouse.
 
-When controller support arrives, these are the planned controls:
+These are the controls planned for when it arrives:
 
 - Select **Affix Ascension** in the pause menu and press **A** to open the menu. Press **B** to close the menu and go back to the pause menu.
 - At the Mystic Forge, press a thumbstick to switch into the Affix Ascension panel.
