@@ -29,14 +29,14 @@ Version 0.8.0 is a test build, untested in game.
 This test build was the first with co-op.
 
 - **Co-op begins.** A hosted world switches to co-op when a friend joins, and friends see the host's enchanted enemies and boss traits.
-- **Switching between worlds.** The mod starts the right part of itself when you move between your world, a friend's world and a server.
+- **Switching between worlds.** Moving between your world, a friend's world and a server now switches the mod over properly without restarting the game.
 - **Co-op rules.** Once a friend joins, crossbows reload at normal speed for the rest of that visit, an Agility catalyst on a crossbow gives faster special recharge instead, and fewer enchanted enemies appear together.
 - **Mystic Forge saving.** The forge is more insistent about remembering its work: the mod checks that forge changes are saved and tries again if a save fails.
 
 ## 0.7.15 (Beta), 27 December 2026
 
 - **Strange Gem.** No longer such a fussy sleeper: it now wakes more reliably.
-- **Combat fixes.** Hits on you count once, short bonuses on the same stat add up, and Smite strikes the nearest enemy within 6 metres and shows its lightning there.
+- **Combat fixes.** A single hit no longer triggers Ahrim's or the Loot Goblin's damage refunds twice. Short bonuses on the same stat add up, and Smite strikes the nearest enemy within 6 metres and shows its lightning there.
 - **Boss traits.** A boss shows its trait under its health bar.
 - **After death.** Effects from worn gear start again when you come back.
 - **Looks and screens.** All 17 Megarares have their own look, the Catalysts page lists all 31 catalysts, and several screens are clearer.

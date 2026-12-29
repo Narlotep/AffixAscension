@@ -16,7 +16,7 @@ Only your finer equipment gets to try its luck.
 - **Crafted gear:** when you craft one of these items, it gets an affix. The best possible roll grows with your Artisan level, from 40% of the affix's range at level 1 to 75% at level 99.
 - **Crafted before the [Strange Gem](strange-gem.md) wakes:** the item rolls one of the bonuses a skill catalyst could give it, from the ten gathering and crafting skills, or Barbed (Attack), Precision (Ranged) and Arcane (Magic). You don't need the catalyst, all three catalyst slots stay free, and the bonus stays after the gem wakes.
 - **Crafted after the Strange Gem wakes:** the affix comes from the full set of 42 affixes, described under [Rarity](#rarity).
-- **Dropped gear:** once the Strange Gem wakes, enchanted enemies and bosses can drop Vestige gear with an affix. Tougher enemies drop better gear: Elites give affixes from the upper half of the range, and Mythics from the top quarter. Only dropped gear can reach the very best rolls. Power Level is the level the game gives a piece of gear; at Power Level 8, dropped gear has the Power Level 7 Vestiges.
+- **Dropped gear:** once the Strange Gem wakes, enchanted enemies and bosses can drop Vestige gear with an affix. Tougher enemies drop better gear: Elites give affixes from the upper half of the range, and Mythics from the top quarter. Only dropped gear can reach the very best rolls. Power Level is the level the game gives a piece of gear. Power Level 8 enemies drop the same Vestige gear as Power Level 7 enemies.
 - Plain gear, tools, ammunition and jewellery don't get affixes.
 
 ## Rarity
@@ -39,7 +39,7 @@ Stacking bonuses has a ceiling. There's a limit to how much hero you can fit int
 - Bonuses of the same kind add together across all the gear you're wearing, up to a limit.
 - Stamina savings stop at 45%.
 - The chance to apply one status (Bleed, Cold, Poison or Slow) from affixes and catalysts together stops at 60%.
-- Status amplifiers strengthen Bleed, Cold, Poison or Slow. If you wear more than one amplifier for the same status, only the strongest one counts. Amplifiers from affixes go up to 2 times.
+- Status amplifiers strengthen Bleed, Cold, Poison or Slow. If you wear more than one amplifier for the same status, only the strongest one counts. Affix amplifiers roll from 1.5 to 2 times. At 2 times, Bleed, Cold and Poison deal twice as much damage per second, and Cold and Slow last twice as long.
 
 ## Permanent, and tied to one character
 

@@ -14,7 +14,7 @@ Fight, fish, cook or mine your way to a collection. Even a peaceful afternoon by
 - **Skill milestones.** Reaching level 25, 50, 75 or 99 in a skill gives its catalyst. Attack gives Barbed, Ranged gives Precision and Magic gives Arcane. Construction has one milestone, at level 50. You won't get a catalyst for any milestone your character had already passed before you first used the mod with that character.
 - **Enchanted enemies.** Elites drop catalysts more often than other enchanted enemies, and Mythics always drop one. A Leader gives two.
 - **Bosses.** Every boss kill gives one regular catalyst, and bosses are the main source of Megarare pieces.
-- **Marks of grace.** Finishing an Agility course gives 3 marks for gold, 2 for silver or 1 for bronze. Spend 15 on an Agility catalyst or 90 on the Graceful Thread, from the **Catalysts** or **Megarares** page.
+- **Marks of grace.** Finishing an Agility course gives 3 marks for gold, 2 for silver or 1 for bronze. Buy an Agility catalyst for 15 marks on the **Catalysts** page, or the Graceful Thread for 90 marks on the **Megarares** page.
 
 ### Before the Strange Gem wakes
 
@@ -30,7 +30,7 @@ Take your time choosing. Nothing is committed until you ascend.
 2. In the Affix Ascension panel beside the game's Ascend screen, pick a catalyst that fits the item.
 3. Press the game's **Ascend** button. Nothing is used until you ascend.
 
-A regular item can hold up to **three** catalysts, usually one per ascension. **The last ascension, to Power Level 8, fills every open slot.** Power Level is the level the game gives a piece of gear. When you make a Megarare on an item's first ascension, you can add one regular catalyst at the same time.
+A regular item can hold up to **three** catalysts, usually one per ascension. **The last ascension, to Power Level 8, lets you choose catalysts for all remaining slots.** Each must be a different catalyst that you own and that fits the item. Nothing fills automatically, and any slot you leave empty stays empty for good. Power Level is the level the game gives a piece of gear. When you make a Megarare on an item's first ascension, you can add one regular catalyst at the same time.
 
 ## The 31 catalysts
 
@@ -56,7 +56,7 @@ A few examples:
 
 - **Woodcutting:** years of swinging an axe weren't wasted. On a weapon, your attacks cost less stamina; on armour, you can carry more.
 - **Fishing:** patience pays. A bigger special bar on a weapon, or health every 5 seconds on armour.
-- **Construction:** free building on armour. Those pieces give nothing back when removed.
+- **Construction:** free building on armour. Removing a building you placed for free gives no materials back.
 - **Precision:** more weak point damage, on a weapon or on ranged armour.
 - **Last Stand:** personal space, enforced. On armour, below 25% health, a blast around you staggers nearby enemies. Ready again after 2 minutes.
 - **Smite:** a thunderous objection to being hit. On a shield, blocks and parries can strike the nearest enemy within 6 metres with lightning.
