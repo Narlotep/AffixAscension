@@ -13,8 +13,8 @@ Fight, fish, cook or mine your way to a collection. Even a peaceful afternoon by
 - **Skills.** Woodcutting, Mining, Fishing, Farming, Cooking, Artisan, Construction, Runecrafting, Agility and Prayer each give their own catalyst as you earn experience. Higher levels give better chances, and a long run without one ends with a guaranteed catalyst. Construction is the exception: its chance stays the same at every level.
 - **Skill milestones.** Reaching level 25, 50, 75 or 99 in a skill gives its catalyst. Attack gives Barbed, Ranged gives Precision and Magic gives Arcane. Construction has one milestone, at level 50. You won't get a catalyst for any milestone your character had already passed before you first used the mod with that character.
 - **Enchanted enemies.** Elites drop catalysts more often than other enchanted enemies, and Mythics always drop one. A Leader gives two.
-- **Bosses.** Every boss kill gives one regular catalyst, and bosses are the main source of Megarare pieces.
-- **Marks of grace.** Finishing an Agility course gives 3 marks for gold, 2 for silver or 1 for bronze. Buy an Agility catalyst for 15 marks on the **Catalysts** page, or the Graceful Thread for 90 marks on the **Megarares** page.
+- **Bosses.** Every boss kill gives one regular catalyst, and bosses are the main source of Legend pieces.
+- **Marks of grace.** Finishing an Agility course gives 3 marks for gold, 2 for silver or 1 for bronze. Buy an Agility catalyst for 15 marks on the **Catalysts** page, or the Graceful Thread for 90 marks on the **Legends** page.
 
 ### Before the Strange Gem wakes
 
@@ -24,11 +24,11 @@ Skills, skill milestones (including Attack, Ranged and Magic) and Agility course
 
 Shiny and strong aren't always the same sword. Here's where each kind of gear fits.
 
-- *In 0.8.0* **Ordinary gear** is what you craft or find, used as it is. Masterwork and Vestige gear can carry one random [affix](affixes.md), picked by luck. If you might turn a piece into a Megarare later, leave it unascended.
-- *In 0.8.0* **Catalysed gear** is ordinary gear with bonuses you choose yourself, added as you ascend it. A regular item has room for more catalysts than a Megarare and doesn't come with a Megarare's drawback. With catalysts that work well together, it can sometimes beat a Megarare.
-- *In 0.8.0* **[Megarares](megarares.md)** are famous items made from one specific piece of gear, on its first ascension. You can add one regular catalyst at the same time. Each Megarare does something catalysts can't, and each has a drawback, so it shines in some fights and not in others.
+- *In 0.8.0* **Ordinary gear** is what you craft or find, used as it is. Masterwork and Vestige gear can carry one random [affix](affixes.md), picked by luck. If you might turn a piece into a Legend later, leave it unascended.
+- *In 0.8.0* **Catalysed gear** is ordinary gear with bonuses you choose yourself, added as you ascend it. A regular item has room for more catalysts than a Legend and doesn't come with a Legend's drawback. With catalysts that work well together, it can sometimes beat a Legend.
+- *In 0.8.0* **[Legends](legends.md)** are famous items made from one specific piece of gear, on its first ascension. You can add one regular catalyst at the same time. Each Legend does something catalysts can't, and each has a drawback, so it shines in some fights and not in others.
 
-Each item takes one path for good: catalyse it, or turn it into a Megarare on its first ascension. Across your outfit you can mix all three, wearing a Megarare in one slot and ordinary or catalysed gear in the others.
+Each item takes one path for good: catalyse it, or turn it into a Legend on its first ascension. Across your outfit you can mix all three, wearing a Legend in one slot and ordinary or catalysed gear in the others.
 
 ## Using catalysts at the Mystic Forge
 
@@ -40,7 +40,7 @@ Take your time choosing. Nothing is committed until you ascend.
 2. In the Affix Ascension panel beside the game's Ascend screen, pick a catalyst that fits the item.
 3. Press the game's **Ascend** button. Nothing is used until you ascend.
 
-A regular item can hold up to **three** catalysts, usually one per ascension. **The last ascension, to Power Level 8, lets you choose catalysts for all remaining slots.** Each must be a different catalyst that you own and that fits the item. Nothing fills automatically, and any slot you leave empty stays empty for good. Power Level is the level the game gives a piece of gear. When you make a Megarare on an item's first ascension, you can add one regular catalyst at the same time.
+A regular item can hold up to **three** catalysts, usually one per ascension. **The last ascension, to Power Level 8, lets you choose catalysts for all remaining slots.** Each must be a different catalyst that you own and that fits the item. Nothing fills automatically, and any slot you leave empty stays empty for good. Power Level is the level the game gives a piece of gear. When you make a Legend on an item's first ascension, you can add one regular catalyst at the same time.
 
 ## The 31 catalysts
 

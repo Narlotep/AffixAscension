@@ -10,7 +10,7 @@ Look beside the day/night clock for the Strange Gem. The start of your adventure
 
 ## I haven't had a drop in ages. Is something broken?
 
-Probably not. Megarare pieces and whole catalysts are rare on purpose. Some rewards always come, though: every boss kill gives a regular catalyst, a Mythic always drops one, and a long run of skilling without one ends with a guaranteed catalyst. If one of those doesn't arrive, that's worth reporting. See [Reporting a problem](#reporting-a-problem).
+Probably not. Legend pieces and whole catalysts are rare on purpose. Some rewards always come, though: every boss kill gives a regular catalyst, a Mythic always drops one, and a long run of skilling without one ends with a guaranteed catalyst. If one of those doesn't arrive, that's worth reporting. See [Reporting a problem](#reporting-a-problem).
 
 ## Which platforms does the mod support?
 
@@ -24,9 +24,9 @@ Version 0.8.0 is for fresh characters only. It uses a new save format, so earlie
 
 Explanations are hidden to begin with. Go to the **Strange Gem** tab and click the eye button to the right of **Activate** or the **On**/**Off** switch. Click it again to restore the mystery.
 
-## Why does my Megarare still show its old name?
+## Why does my Legend still show its old name?
 
-The Megarare name shows on the item card, the tooltip and the mod's menu. Pickup messages and the item lying in the world show the original item name. The item keeps its original model, with the Megarare's glow or particles. It's a famous item with a rather modest disguise.
+The Legend name shows on the item card, the tooltip and the mod's menu. Pickup messages and the item lying in the world show the original item name. The item keeps its original model, with the Legend's glow or particles. It's a famous item with a rather modest disguise.
 
 ## Can I reroll an affix or remove a catalyst?
 
@@ -34,7 +34,7 @@ No. Bonuses are permanent, and the Mystic Forge doesn't do returns.
 
 ## Why don't the bonuses on an item work for me?
 
-The item belongs to the first character who wore or ascended it. Another character can use the item, but without its bonuses. Its bonuses won't change hands just because the item did. *Planned* Gravestone looting is part of [PvP](multiplayer.md#pvp): a player who loots the item from that character's gravestone will get its bonuses, which should make gravestones rather popular. A Megarare also needs its skill level before its bonuses wake.
+The item belongs to the first character who wore or ascended it. Another character can use the item, but without its bonuses. Its bonuses won't change hands just because the item did. *Planned* Gravestone looting is part of [PvP](multiplayer.md#pvp): a player who loots the item from that character's gravestone will get its bonuses, which should make gravestones rather popular. A Legend also needs its skill level before its bonuses wake.
 
 ## The menu won't close with Esc
 

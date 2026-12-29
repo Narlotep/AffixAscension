@@ -8,15 +8,15 @@ Adventuring is more fun with friends, especially when it's one of them drawing t
 
 ## Your own gear and progress
 
-The host keeps their own bonuses and gets the catalysts and Megarare pieces from enchanted enemies and bosses. Friends who join a hosted world face the same enchanted dangers, but the mod doesn't yet give them their own co-op bonuses or loot.
+The host keeps their own bonuses and gets the catalysts and Legend pieces from enchanted enemies and bosses. Friends who join a hosted world face the same enchanted dangers, but the mod doesn't yet give them their own co-op bonuses or loot.
 
 *Planned* In the finished mod, the rest of the party will get their share of the spoils too:
 
-- *Planned* Each player will have their own bonuses, catalysts and Megarares, and use the Mystic Forge for their own gear.
+- *Planned* Each player will have their own bonuses, catalysts and Legends, and use the Mystic Forge for their own gear.
 - *Planned* Your character will carry its bonuses between solo play, hosted co-op and dedicated servers.
-- *Planned* The mod will roll catalysts and Megarare pieces separately for everyone near a kill. Gear on the ground will go to whoever picks it up first. See [loot](enchanted-enemies.md#loot).
+- *Planned* The mod will roll catalysts and Legend pieces separately for everyone near a kill. Gear on the ground will go to whoever picks it up first. See [loot](enchanted-enemies.md#loot).
 - *Planned* Each player will have their own [Strange Gem](strange-gem.md), which affects enemies near that player.
-- *Planned* Other players will see your Megarare glows and effects, so save the grand entrance for later.
+- *Planned* Other players will see your Legend glows and effects, so save the grand entrance for later.
 
 Enemies gain health in co-op as they do in the normal game. Once a friend joins, fewer enchanted enemies appear together.
 
@@ -32,7 +32,7 @@ Crossbows keep a level playing field when there's company in a hosted world.
 
 *In 0.8.0 (hosts)* Once a friend has joined a hosted world, all of the host's crossbows reload at normal speed for the rest of that visit. Karil's Repeater keeps its other bonuses, and an Agility catalyst on a crossbow gives faster special recharge instead. Faster reloading returns when you play alone.
 
-*In 0.8.0 (hosts); Planned for guests and servers* The Zaryte Crossbow's [Killing Draw](megarares.md#the-17-megarares) works for the host, but not yet for friends who join.
+*In 0.8.0 (hosts); Planned for guests and servers* The Zaryte Crossbow's [Killing Draw](legends.md#the-17-legends) works for the host, but not yet for friends who join.
 
 *Planned* Dedicated servers will use matching crossbow rules.
 
