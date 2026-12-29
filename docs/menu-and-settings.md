@@ -22,7 +22,7 @@ A good place to admire your collection, and to spot what's still missing from it
 | **Progress** | Your skill milestones and the catalyst each one gives |
 | **Settings** | The settings below |
 
-Once the [Strange Gem](strange-gem.md) has woken, its switch is at the top right.
+Once the [Strange Gem](strange-gem.md) appears, its switch is at the top right. It can make enchanted enemies more common, and you choose when.
 
 ## Settings
 
@@ -32,7 +32,7 @@ Prefer a sky full of sparks or a quiet view of the wilderness? These are your ow
 |---|---|---|
 | **Item card** | On, Off | Shows the bonuses of an item, and a Megarare's drawback, when you point at it. When off, the bonuses still work, and a short version shows in the game's own tooltip |
 | **Enemy labels** | On, Off | The name above an enchanted enemy in its tier colour, with each trait in its own colour below. When off, glow and size still tell you which ones they are |
-| **Messages** | On, Off | Short lines when something drops, wakes up or is forged. "SIT, NOOB!" and the count of a Skulled boss always show |
+| **Messages** | On, Off | Short lines when something drops, wakes up or is forged. The Reset Position message and the count of a Skulled boss always show |
 | **Effects** | Full, Reduced, Off | Full shows everything. Reduced shows one look on each item and enemy. Off shows no looks and no gold numbers. What can hurt you always shows |
 | **Megarare look** | Glow, Particles | Glow is on the armour and weapon itself. Particles are around you instead |
 | **Key for this menu** | See above | Opens and closes the menu, on the page you left |

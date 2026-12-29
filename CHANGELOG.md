@@ -15,7 +15,7 @@ This test build, the first with co-op, has not yet been tested in game. The last
 
 ## 0.7.15 (Beta), 27 December 2026
 
-- **Strange Gem.** No longer a fussy sleeper: it now wakes when an Elite or Mythic you helped fight is defeated, however it dies.
+- **Strange Gem.** No longer such a fussy sleeper: it now wakes more reliably.
 - **Combat fixes.** Hits on you count once, short bonuses on the same stat add up, and Smite strikes the nearest enemy within 6 metres and shows its lightning there.
 - **Boss traits.** A boss shows its trait under its health bar.
 - **After death.** Effects from worn gear start again when you come back.
@@ -23,7 +23,7 @@ This test build, the first with co-op, has not yet been tested in game. The last
 
 ## 0.7.14 (Beta), 27 December 2026
 
-- **Loot Goblin.** Chasing it became a little less hopeless. You have 2 minutes to defeat it, longer while you keep hitting it. Its packs match the Power Level of the enemy that brought it in.
+- **Loot Goblin.** Chasing it became a little less hopeless.
 - **Raid packs** were removed.
 
 ## 0.7.13 (Beta), 26 December 2026
