@@ -2,9 +2,13 @@
 
 [← Front page](../README.md)
 
+Two swords can look exactly alike and go on to have very different careers.
+
 An affix is one small random bonus on a piece of gear. Each item gets at most one.
 
 ## Which gear gets an affix
+
+Only your finer equipment gets to try its luck.
 
 - Only **Masterwork and Vestige weapons, armour and shields** get an affix.
 - **Crafted gear:** when you craft one of these items, it gets an affix. The best possible roll grows with your Artisan level, from 40% of the affix's range at level 1 to 75% at level 99.
@@ -12,6 +16,8 @@ An affix is one small random bonus on a piece of gear. Each item gets at most on
 - Plain gear, tools, ammunition and jewellery don't get affixes.
 
 ## Rarity
+
+Most rolls are the sensible sort. A few are the reason you keep checking every drop.
 
 | Band | How often | Examples |
 |---|---|---|
@@ -24,6 +30,8 @@ Which affixes can roll depends on the item and its combat style. For example, fa
 
 ## Limits
 
+Stacking bonuses has a ceiling. There's a limit to how much hero you can fit into one outfit.
+
 - Bonuses of the same kind from all your worn gear add up only to a limit.
 - Stamina savings stop at 45%.
 - The chance to apply one status (Bleed, Cold, Poison or Slow) from affixes and catalysts together stops at 60%.
@@ -31,7 +39,9 @@ Which affixes can roll depends on the item and its combat style. For example, fa
 
 ## Permanent, and tied to one character
 
-- Bonuses can't be rerolled, removed or replaced.
-- An item belongs to the first character who wears or ascends it. You can give an item away before that. Afterwards, another character can use it, but without its bonuses.
-- An exception is planned for 1.0 as part of [PvP](multiplayer.md#pvp): the player who loots gear from another player's gravestone will get its bonuses.
+Check the item before you put it on, and settle any generous impulses first.
+
+- Bonuses can't be rerolled, removed or replaced. Whatever you roll, that's the story you tell.
+- Gear here is loyal: an item belongs to the first character who wears or ascends it. You can give an item away before that. Afterwards, another character can use it, but without its bonuses.
+- One exception is coming in 1.0 as part of [PvP](multiplayer.md#pvp): whoever loots gear from another player's gravestone will get its bonuses, finders keepers.
 - Point at an item to see its bonuses on the item card, or open **Your gear** in the menu for the total.
