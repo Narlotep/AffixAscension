@@ -2,9 +2,13 @@
 
 [← Front page](../README.md)
 
+Every adventurer wants a weapon people have heard of. Fame, as usual, asks for something in return.
+
 Megarares are famous RuneScape items you can make from one specific piece of gear. There are 17, each with its own powers and drawback.
 
 ## Making a Megarare
+
+Hold back the piece of gear you've chosen and bring it to the Mystic Forge untouched. Legends don't like being built on someone else's half-finished work.
 
 1. Find the Megarare's own catalyst. Most come from bosses, as pieces. **50 pieces make one catalyst**, and a boss can rarely drop the whole catalyst at once. For an armour set, one catalyst drop gives a catalyst for each piece. The Graceful Thread comes from Agility.
 2. Get the matching normal item, and don't ascend it yet.
@@ -15,12 +19,17 @@ The forge warns you before a first ascension that would close the way to a Megar
 
 ## How strong they are
 
+A famous name is a fine place to start, but these items grow into their reputation as your skills do.
+
 - Each Megarare needs the skill level in the table below. It starts at 60% strength there and grows to full strength at level 99. Its bonuses are always the same.
 - A finished Megarare takes no more catalysts. Ascending it further adds power only.
 - Megarares are meant to be iconic, not always the best. Three great rolls on another item can beat one.
-- Only Megarares look special, with a glow on the item or particles around you, making them easy to recognise. In multiplayer, planned for 1.0, other players will see these looks too. You can choose glow or particles in Settings.
+- Only Megarares look special, with a glow on the item or particles around you, making them easy to recognise. You can choose glow or particles in Settings.
+- Coming in 1.0, other players will see your Megarare looks too; for now, you'll have to admire your own glow.
 
 ## The 17 Megarares
+
+Choose your legend below, and read the last column before you fall in love. The Fighter Torso throws protection aside for a faster fight, Dharok's Greataxe hits harder the worse off you are, and Dinh's Bulwark would rather be a wall than run.
 
 | Megarare | Made from | Catalyst | Skill needed | What it does | Drawback |
 |---|---|---|---|---|---|

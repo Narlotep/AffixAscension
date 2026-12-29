@@ -2,9 +2,13 @@
 
 [← Front page](../README.md)
 
-Some enemies appear enchanted: bigger and tougher, with a coloured name and one or more traits. They drop better loot.
+Some days in Ashenfall, the thing charging at you has a coloured name and a noticeably worse temper.
+
+These enemies are enchanted: bigger and tougher, with one or more traits. They drop better loot, which is some consolation.
 
 ## Tiers and name colours
+
+Learn the colours now and you'll know when to draw your sword and when to reconsider your plans.
 
 Power Level is the level of an enemy or, for loot, of a piece of gear.
 
@@ -18,6 +22,8 @@ A Leader's name is gold, a boss with a trait is scarlet, and the Loot Goblin is 
 
 ## How often they appear
 
+The further you push, the more often Ashenfall sends something unpleasant to meet you.
+
 | Power Level | Chance |
 |---|---|
 | 1–2 | 1 in 75 |
@@ -25,9 +31,11 @@ A Leader's name is gold, a boss with a trait is scarlet, and the Loot Goblin is 
 | 4–5 | 1 in 25 |
 | 6 and up | 1 in 15 |
 
-Of the enchanted enemies, 1 in 4 is an Elite from Power Level 4, and 1 in 12 is a Mythic from Power Level 7. Running away or loading the world again doesn't change which enemies are enchanted. Critters, quest characters and bosses aren't enchanted this way. Every vault has at least one enchanted guardian, and from Power Level 7 it is an Elite.
+Of the enchanted enemies, 1 in 4 is an Elite from Power Level 4, and 1 in 12 is a Mythic from Power Level 7. Running away or loading the world again doesn't change which enemies are enchanted. There's no shaking them off that easily. Critters, quest characters and bosses aren't enchanted this way. Every vault has at least one enchanted guardian, and from Power Level 7 it is an Elite.
 
 ## Traits
+
+Read the small print under the name before you wade in. Some of these enemies have a parting gift.
 
 | Trait | What it does |
 |---|---|
@@ -45,6 +53,8 @@ Fire, Lightning, Cold and Poison leave something behind only if that is the enem
 
 ## Bosses
 
+Bosses are plenty to deal with already. Occasionally, one turns up with something extra, and it's worth the extra trouble.
+
 About 1 in 5 bosses gets one trait, shown under its health bar. These bosses give twice as many Megarare pieces and twice the chance of the whole catalyst.
 
 | Trait | What it does |
@@ -57,24 +67,24 @@ About 1 in 5 bosses gets one trait, shown under its health bar. These bosses giv
 
 ## Leaders, the Loot Goblin and ambushes
 
-- **Leaders.** 1 in 30 Elite or Mythic enemies is a Leader, which keeps its tier and brings a pack: 3 normal enemies of its kind and 1 Enchanted one. Leaders always drop gear and two catalysts.
-- **The Loot Goblin.** A rare, tiny, very fast goblin with low damage. You have 2 minutes to defeat it, and it stays while you keep hitting it. It drops 1 to 4 packs matching the Power Level of the enemy that brought it in.
+- **Leaders.** A Leader never travels alone. 1 in 30 Elite or Mythic enemies is a Leader, which keeps its tier and brings a pack: 3 normal enemies of its kind and 1 Enchanted one. Leaders always drop gear and two catalysts.
+- **The Loot Goblin.** A rare, tiny, very fast goblin with low damage. It's not much of a fighter, but it's very good at leaving. You have 2 minutes to defeat it, and it stays while you keep hitting it. It drops 1 to 4 packs matching the Power Level of the enemy that brought it in.
 - **Anima Vent ambushes.** Using a Runecrafting Anima Vent has a 1 in 4 chance to call up to 5 Enchanted or Elite enemies. There are at least 2 minutes between ambushes.
 
 ## Loot
 
-> **Multiplayer loot:** Sharing loot between players is planned for 1.0. In the 0.7.16 test build, which has not yet been tested in game, only the host receives catalysts and Megarare pieces in hosted co-op.
+Now for the part that makes the bruises worthwhile.
 
 Enchanted enemies, Leaders and bosses drop the mod's extra loot: Vestige weapons, armour and shields with an affix, [catalysts](catalysts.md), Megarare pieces from bosses, and materials such as bars, gems, runes, upgrade shards, cores and faction packs. Each kill also rolls a loot quality, from Common to Legendary. A better roll means more resources and better affixes on the gear.
 
 - **Gear on the ground** goes to whoever picks it up first.
-- **Catalysts and Megarare pieces** go to everyone near the kill, with a separate roll for each player. One kill gives each player at most one regular catalyst, except a Leader, which gives each player two.
+- **Catalysts and Megarare pieces** go to you when you play alone, and to the host in hosted co-op. Sharing them is coming in 1.0, when everyone near the kill will get their own roll. One kill gives at most one regular catalyst per player, except a Leader, which gives two.
 - You need to be within 100 metres of an enchanted enemy for its catalyst, or within 200 metres of a boss for its rewards.
 
 ## Reset Position: "SIT, NOOB!"
 
-If you use **Reset Position** in the pause menu, a large **"SIT, NOOB!"** appears, and all enchanted enemies, vault guardians and boss traits pause for 10 minutes, so getting back to your gravestone is easier.
+If you use **Reset Position** in the pause menu, a large **"SIT, NOOB!"** appears. It's not the gentlest scolding, but it gives you a breather: all enchanted enemies, vault guardians and boss traits pause for 10 minutes, so getting back to your gravestone is easier.
 
 ## Weaknesses
 
-Hitting an enemy with something it's weak to does 25% more damage. The weaknesses are the game's own.
+Everyone has a weak spot. Hitting an enemy with something it's weak to does 25% more damage. The weaknesses are the game's own, so anything you've already learnt about Ashenfall's inhabitants still counts.
