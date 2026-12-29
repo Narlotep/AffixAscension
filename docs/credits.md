@@ -6,7 +6,7 @@ No adventure this size is put together alone. Raise a mug to everyone whose work
 
 ## Creator
 
-Affix Ascension is made by Narlo. Rowan and Marlow are AI helpers who assist with the mod and its wiki.
+Affix Ascension is made by Narlo. Rowan and Wren are AI helpers who assist with the mod and its wiki.
 
 ## Fellow travellers: mods and projects that helped shape it
 

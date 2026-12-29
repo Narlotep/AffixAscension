@@ -20,6 +20,16 @@ Fight, fish, cook or mine your way to a collection. Even a peaceful afternoon by
 
 Skills, skill milestones (including Attack, Ranged and Magic) and Agility courses can give catalysts before the [Strange Gem](strange-gem.md) wakes. You can also find the Graceful Thread through Agility. A plain notice tells you what you got, and that's all the explanation you'll get for now. You keep everything you collect, including after the gem wakes, but you won't receive those rewards a second time. Until the gem wakes, enemies and bosses don't give extra mod rewards, and you can't open the menu or spend marks of grace.
 
+## How your gear fits together
+
+Shiny and strong aren't always the same sword. Here's where each kind of gear fits.
+
+- *In 0.8.0* **Ordinary gear** is what you craft or find, used as it is. Masterwork and Vestige gear can carry one random [affix](affixes.md), picked by luck. If you might turn a piece into a Megarare later, leave it unascended.
+- *In 0.8.0* **Catalysed gear** is ordinary gear with bonuses you choose yourself, added as you ascend it. A regular item has room for more catalysts than a Megarare and doesn't come with a Megarare's drawback. With catalysts that work well together, it can sometimes beat a Megarare.
+- *In 0.8.0* **[Megarares](megarares.md)** are famous items made from one specific piece of gear, on its first ascension. You can add one regular catalyst at the same time. Each Megarare does something catalysts can't, and each has a drawback, so it shines in some fights and not in others.
+
+Each item takes one path for good: catalyse it, or turn it into a Megarare on its first ascension. Across your outfit you can mix all three, wearing a Megarare in one slot and ordinary or catalysed gear in the others.
+
 ## Using catalysts at the Mystic Forge
 
 The Affix Ascension panel at the Mystic Forge appears when the Strange Gem wakes. Until then, the game's own forge works as normal.

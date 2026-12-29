@@ -94,6 +94,8 @@ To remove the mod's saved bonuses and settings completely:
 
 The mod keeps bonuses, affixes and catalysts in its own file, `AffixAscension_save_4.json`, in `%LOCALAPPDATA%\RSDragonwilds\Saved`. They are not in the game's own save. If you back up, copy or restore your saves, include this file too. If it is deleted, the bonuses are lost and the items become normal items.
 
+*In 0.8.0* Each time the mod saves this file, it checks the new copy before putting it in place, and if the file is later found damaged, the mod loads the backup copy it keeps.
+
 ## Dedicated servers
 
 The dedicated server downloads, `AffixAscensionServer-0.8.0.zip` and `AffixAscensionServer-0.8.0-release.zip`, are not for use yet. Don't install them on a server. *Planned* Dedicated servers will use the same download as players, and their installation steps will arrive with that support.

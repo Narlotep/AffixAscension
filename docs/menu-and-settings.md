@@ -49,7 +49,7 @@ Prefer a sky full of sparks or a quiet view of the wilderness? These are your ow
 |---|---|---|
 | **Item card** | On, Off | Shows the bonuses of an item, and a Megarare's drawback, when you point at it. When off, the bonuses still work, and a short version shows in the game's own tooltip |
 | **Enemy labels** | On, Off | Shows an enchanted enemy's name above it in its tier colour, with each trait below in its own colour. When off, you can still recognise enchanted enemies by their glow and size |
-| **Messages** | On, Off | Short lines when something drops, wakes up or is forged, and the Strange Gem's occasional lines. You'll always see the Reset Position message, the hit count for a Skulled boss and the one-time banner when the Strange Gem wakes |
+| **Messages** | On, Off | Short lines when something drops, wakes up or is forged, and the Strange Gem's occasional lines. You'll always see the hit count for a Skulled boss and the one-time banner when the Strange Gem wakes. |
 | **Effects** | Full, Reduced, Off | Full shows everything. Reduced usually shows one lasting effect on each item and enemy, though a few items, such as the Trident, keep a little more. Off shows no looks and no gold numbers. What can hurt you always shows |
 | **Megarare look** | Glow, Particles | Glow is on the armour and weapon itself. Particles are around you instead |
 

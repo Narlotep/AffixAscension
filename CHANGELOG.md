@@ -12,12 +12,12 @@ Version 0.8.0 is a test build, untested in game.
 - **A quiet start.** The game stays as you know it until the Strange Gem wakes, with three exceptions: the Dormant gem beside the day/night clock, catalysts from training skills and Agility courses, and skill-catalyst bonuses on crafted Masterwork and Vestige gear.
 - **The Strange Gem.** Open your inventory and hold the Dormant gem for a peek; every so often it has something short to say. It won't stay asleep forever. When it wakes, a one-time banner appears, enchanted enemies begin to appear at the normal rate, and the menu and the Mystic Forge panel open up.
 - **A new first menu tab: Strange Gem.** After waking, click the gem in your inventory to open it. **Activate** doubles how often enchanted enemies appear, and afterwards a switch turns that **On** or **Off**. An eye button shows or hides explanations on the Catalysts, Megarares and Progress pages; explanations are hidden to begin with.
-- **Zaryte Crossbow: Killing Draw.** A weak-point hit sets off a burst that hurts up to 4 enemies within 2.5 metres, including the one you shot, for up to 25% of that hit, depending on your Ranged level. At most once every 2 seconds. Works in solo play and for the player hosting co-op. If the burst finishes the enemy you shot, that kill counts as yours.
+- **Zaryte Crossbow: Killing Draw.** A weak-point hit sets off a burst that hurts several nearby enemies, including the one you shot, for part of that hit's damage, growing stronger with your Ranged level. There is a short pause before it can happen again. Works in solo play and for the player hosting co-op. If the burst finishes the enemy you shot, that kill counts as yours.
 - **Megarare balance.**
   - Elysian Spirit Shield keeps its healing after a hit and no longer makes dodges cheaper.
-  - Venator Bow keeps +18% ranged damage and its bouncing hits, and loses its faster draws and returning arrows.
-  - Trident of the Swamp keeps +24% water and +24% earth damage, and no longer lowers the stamina cost of spells.
-  - Graceful Legs keeps +25% run speed and its other movement bonuses.
+  - Venator Bow keeps its extra ranged damage and its bouncing hits, and loses its faster draws and returning arrows.
+  - Trident of the Swamp keeps its extra water and earth damage, and no longer lowers the stamina cost of spells.
+  - Graceful Legs keeps its faster running and its other movement bonuses.
   - Tumeken's Shadow shows its sunbeam on magic critical hits only while you wear any three pieces of light armour.
   - Voidwaker's bursts can now finish enemies that were at full health.
 - **Agility medals.** Gold and silver runs now give the proper 3 and 2 marks of grace.
