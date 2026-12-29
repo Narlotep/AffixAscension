@@ -28,6 +28,6 @@ There's room in Ashenfall for more than one mod. Affix Ascension is designed to 
 
 Optional connections and PvP support will make Ashenfall a little more neighbourly. Optional connections will add display settings to Mod Menu, show Affix Ascension's enemies on an existing minimap mod, and use LootBeams for its drops. PvP duels will work with Player Duels. Other mod creators can add a page to the menu with **menu.add_page**.
 
-The default menu key is **F3**. Players can change it in Settings. The menu is available once the Strange Gem wakes.
+The menu opens only from the Strange Gem in the inventory, once the gem wakes. It adds no button to the game's pause menu.
 
 The source code is not published here. All rights reserved.
