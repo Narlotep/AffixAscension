@@ -6,7 +6,11 @@ Something in Ashenfall is watching. You'll know when it wakes.
 
 *In 0.8.0 (solo and hosts); Planned for guests and servers* The current build includes the Strange Gem for solo play and hosting: it starts Dormant, then wakes, and you can choose to **Activate** it.
 
-From the start, a quiet little gemstone sits just to the left of the day/night clock. It explains nothing and asks for nothing, which is exactly the sort of behaviour that should make you suspicious. Open your inventory and hold the mouse button on it for a peek. It may occasionally answer. It won't stay asleep forever. Whether you release what's inside is up to you.
+From the start, a quiet little gemstone sits just to the left of the day/night clock. It explains nothing and asks for nothing, which is exactly the sort of behaviour that should make you suspicious. Open your inventory and hold the mouse button on it for a peek.
+
+Click the Strange Gem and you might get some excellent advice, or nothing at all. At the right time, though, it can change the whole game.
+
+It won't stay asleep forever. Whether you release what's inside is up to you.
 
 It doesn't make the world dangerous. It gives the player permission to make it more dangerous.
 
