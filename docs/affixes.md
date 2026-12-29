@@ -13,10 +13,10 @@ An affix is one small random bonus on a piece of gear. Each item gets at most on
 Only your finer equipment gets to try its luck.
 
 - Only **Masterwork and Vestige weapons, armour and shields** get an affix.
-- **Crafted gear:** when you craft one of these items, it gets an affix. The best possible roll grows with your Artisan level, from 40% of the affix's range at level 1 to 75% at level 99.
+- **Crafted gear:** when you craft one of these items, it gets an affix. The best possible roll grows with your Artisan level
 - **Crafted before the [Strange Gem](strange-gem.md) wakes:** the item rolls one of the bonuses a skill catalyst could give it, from the ten gathering and crafting skills, or Barbed (Attack), Precision (Ranged) and Arcane (Magic). You don't need the catalyst, all three catalyst slots stay free, and the bonus stays after the gem wakes.
 - **Crafted after the Strange Gem wakes:** the affix comes from the full set of 42 affixes, described under [Rarity](#rarity).
-- **Dropped gear:** once the Strange Gem wakes, enchanted enemies and bosses can drop Vestige gear with an affix. Tougher enemies drop better gear: Elites give affixes from the upper half of the range, and Mythics from the top quarter. Only dropped gear can reach the very best rolls. Power Level is the level the game gives a piece of gear. Power Level 8 enemies drop the same Vestige gear as Power Level 7 enemies.
+- **Dropped gear:** once the Strange Gem wakes, enchanted enemies and bosses can drop Vestige gear with an affix. Tougher enemies drop better gear: Elites give stronger affixes, and Mythics give stronger ones still. Only dropped gear can reach the very best rolls. Power Level is the level the game gives a piece of gear. Power Level 8 enemies drop the same Vestige gear as Power Level 7 enemies.
 - Plain gear, tools, ammunition and jewellery don't get affixes.
 
 ## Rarity
@@ -37,9 +37,9 @@ Which affixes can roll depends on the item and its combat style. For example, fa
 Stacking bonuses has a ceiling. There's a limit to how much hero you can fit into one outfit.
 
 - Bonuses of the same kind add together across all the gear you're wearing, up to a limit.
-- Stamina savings stop at 45%.
-- The chance to apply one status (Bleed, Cold, Poison or Slow) from affixes and catalysts together stops at 60%.
-- Status amplifiers strengthen Bleed, Cold, Poison or Slow. If you wear more than one amplifier for the same status, only the strongest one counts. Affix amplifiers roll from 1.5 to 2 times. At 2 times, Bleed, Cold and Poison deal twice as much damage per second, and Cold and Slow last twice as long.
+- Stamina savings have a limit of their own.
+- The chance to apply one status (Bleed, Cold, Poison or Slow) from affixes and catalysts together has a limit, however much you stack.
+- Status amplifiers strengthen Bleed, Cold, Poison or Slow. If you wear more than one amplifier for the same status, only the strongest one counts. Affix amplifiers roll with different strengths. They make Bleed, Cold and Poison deal more damage over time, and make Cold and Slow last longer.
 
 ## Permanent, and tied to one character
 

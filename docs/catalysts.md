@@ -10,7 +10,7 @@ Luck picks your affix. Catalysts are bonuses you choose yourself. You collect th
 
 Fight, fish, cook or mine your way to a collection. Even a peaceful afternoon by the water can pay off.
 
-- **Skills.** Woodcutting, Mining, Fishing, Farming, Cooking, Artisan, Construction, Runecrafting, Agility and Prayer each give their own catalyst as you earn experience. Higher levels give better chances, and a long run without one ends with a guaranteed catalyst.
+- **Skills.** Woodcutting, Mining, Fishing, Farming, Cooking, Artisan, Construction, Runecrafting, Agility and Prayer each give their own catalyst as you earn experience. Higher levels give better chances, and a long run without one ends with a guaranteed catalyst. Construction is the exception: its chance stays the same at every level.
 - **Skill milestones.** Reaching level 25, 50, 75 or 99 in a skill gives its catalyst. Attack gives Barbed, Ranged gives Precision and Magic gives Arcane. Construction has one milestone, at level 50. You won't get a catalyst for any milestone your character had already passed before you first used the mod with that character.
 - **Enchanted enemies.** Elites drop catalysts more often than other enchanted enemies, and Mythics always drop one. A Leader gives two.
 - **Bosses.** Every boss kill gives one regular catalyst, and bosses are the main source of Megarare pieces.
@@ -42,24 +42,24 @@ Some come from a day's honest work, and some from whatever disagreed with you ab
 | From enemies | Runic, Devout, Precision, Ambush, Barbed, Arcane, Valor, Wellspring, Warding, Recoil, Kinship, Last Stand, Guthan, Karil, Ahrim, Smite |
 | On a kill (one per weapon) | Flamewaker, Voidstorm, Quakefall, Tidebreaker, Gravebloom |
 
-The five on-kill catalysts cause a damaging effect around an enemy when you kill it, at most once every 5 seconds. They only go on weapons, and a weapon can hold only one of them.
+The five on-kill catalysts cause a damaging effect around an enemy when you kill it, with a short pause before they can trigger again. They only go on weapons, and a weapon can hold only one of them.
 
 - **Flamewaker:** your last fire spell strikes where the enemy died.
-- **Voidstorm:** lightning jumps to up to 3 enemies.
+- **Voidstorm:** lightning jumps to several enemies.
 - **Quakefall:** the ground erupts and staggers nearby enemies.
-- **Tidebreaker:** a wave slows nearby enemies for 4 seconds.
-- **Gravebloom:** a flower grows on the fallen enemy and explodes 2 seconds later. A touching tribute, if a short-lived one.
+- **Tidebreaker:** a wave slows nearby enemies for a short time.
+- **Gravebloom:** a flower grows on the fallen enemy and explodes a moment later. A touching tribute, if a short-lived one.
 
 A catalyst adapts to whatever you put it on, doing different things on a weapon, on armour and on a shield. Shields take every catalyst armour can, plus Valor. Some only fit certain gear: for example, Artisan and Construction only go on armour. The same catalyst can't go on one item twice.
 
 A few examples:
 
 - **Woodcutting:** years of swinging an axe weren't wasted. On a weapon, your attacks cost less stamina; on armour, you can carry more.
-- **Fishing:** patience pays. A bigger special bar on a weapon, or health every 5 seconds on armour.
+- **Fishing:** patience pays. A bigger special bar on a weapon, or health from time to time on armour.
 - **Construction:** free building on armour. Removing a building you placed for free gives no materials back.
 - **Precision:** more weak point damage, on a weapon or on ranged armour.
-- **Last Stand:** personal space, enforced. On armour, below 25% health, a blast around you staggers nearby enemies. Ready again after 2 minutes.
-- **Smite:** a thunderous objection to being hit. On a shield, blocks and parries can strike the nearest enemy within 6 metres with lightning.
+- **Last Stand:** personal space, enforced. On armour, when your health is low, a blast around you staggers nearby enemies. After that, it needs a while before it's ready again.
+- **Smite:** a thunderous objection to being hit. On a shield, blocks and parries can call lightning down on the nearest enemy, if it's close by.
 
 Want a look before you commit the whole hoard? Click the eye button on the **Strange Gem** tab to see what each catalyst does on each kind of item.
 

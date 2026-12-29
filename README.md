@@ -8,7 +8,7 @@
 
 *A RuneScape: Dragonwilds mod by Narlo*
 
-Somewhere in Ashenfall, a Loot Goblin is running off with something you want. Affix Ascension turns Masterwork and Vestige gear into a gamble, skill levels into rewards, and some of the things trying to kill you into something much worse, and much more worth killing.
+Somewhere in Ashenfall, a tiny Loot Goblin is picking a fight over something you want. Affix Ascension turns Masterwork and Vestige gear into a gamble, skill levels into rewards, and some of the things trying to kill you into something much worse, and much more worth killing.
 
 Hunt for gear with rare bonuses, forge famous RuneScape items, and take on tougher enchanted enemies that drop better loot. The finished mod is designed for playing alone, hosting a world for friends, joining a friend's world or playing on a dedicated server.
 
@@ -28,7 +28,7 @@ Affix Ascension aims to **make the hunt matter**: give exploration a reason, pro
 - Complexity should live beneath the experience, not on top of it.
 - Mystery should reward curiosity. Rarity should create identity. Discovery should create stories.
 
-*Make every expedition worth taking.*
+*Make every journey worth taking.*
 
 ## What you're letting loose on Ashenfall
 
@@ -36,9 +36,9 @@ Affix Ascension aims to **make the hunt matter**: give exploration a reason, pro
 - *In 0.8.0* **Catalysts.** All those trees weren't felled for nothing. Earn 31 different catalysts by training skills and defeating enemies and bosses, then add them to your gear at the Mystic Forge. [Catalysts](docs/catalysts.md)
 - *In 0.8.0* **Megarares.** Turn gear into one of 17 famous items, such as the Venator Bow, Karil's Repeater or the Torva set. Each has its own powers and drawback, because legends come with strings attached. [Megarares](docs/megarares.md)
 - *Planned* **Another Megarare.** One more famous item is on its way, for a later update.
-- *In 0.8.0* **Enchanted enemies.** Leaders bring their packs, Runecrafting Anima Vents bite back, and the rare Loot Goblin is always one step ahead. Some enemies and bosses become tougher and gain special traits. [Enchanted enemies and bosses](docs/enchanted-enemies.md)
+- *In 0.8.0* **Enchanted enemies.** Leaders bring their packs, Runecrafting Anima Vents bite back, and the rare Loot Goblin stands its ground and fights back. Some enemies and bosses become tougher and gain special traits. [Enchanted enemies and bosses](docs/enchanted-enemies.md)
 - *In 0.8.0 (solo and hosts); Planned for guests and servers* **The Strange Gem.** A quiet stone beside the day/night clock from the start, explaining nothing. Hold it while your inventory is open for a peek. At the right time, it can change the whole game. It won't stay asleep forever, and when it wakes, you choose whether to release what's inside. [The Strange Gem](docs/strange-gem.md)
-- *In 0.8.0* **Combat changes.** Once the Strange Gem wakes, hitting an enemy's weakness does 25% more damage, and staffs can use their basic attacks while you run, so even a hasty retreat can be rude.
+- *In 0.8.0* **Combat changes.** Once the Strange Gem wakes, hitting an enemy's weakness does more damage, and staffs can use their basic attacks while you run, so even a hasty retreat can be rude.
 - *In 0.8.0 (hosts); Planned for guests and dedicated servers* **Playing together.** Host a world for friends, who face the same enchanted dangers as you. In the finished mod, every player keeps their own gear, progress and Strange Gem, and carries them between worlds. [Multiplayer](docs/multiplayer.md)
 - *Planned* **More ways to play.** PC Game Pass, controller support and PvP are all part of the road to 1.0. [Roadmap](docs/roadmap.md)
 

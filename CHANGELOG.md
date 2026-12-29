@@ -2,7 +2,7 @@
 
 [← Front page](README.md)
 
-Every expedition leaves a journal. These are the changes you would notice while playing, newest first.
+Every adventure leaves a journal. These are the changes you would notice while playing, newest first.
 
 ## 0.8.0 (Test build), 29 December 2026
 
