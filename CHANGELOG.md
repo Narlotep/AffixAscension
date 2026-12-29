@@ -6,6 +6,8 @@ Changes you would notice while playing, newest first.
 
 ## 0.7.16 (Test build), December 2026
 
+This test build, the first with co-op, has not yet been tested in game. The last version played in game was 0.7.12.
+
 - **Co-op begins.** A hosted world switches to co-op when a friend joins, and friends see the host's enchanted enemies and boss traits.
 - **Switching between worlds.** The mod starts the right part of itself when you move between your world, a friend's world and a server.
 - **Co-op rules.** Once a friend joins, crossbows reload at normal speed for the rest of that visit, an Agility catalyst on a crossbow gives faster special recharge instead, and fewer enchanted enemies appear together.

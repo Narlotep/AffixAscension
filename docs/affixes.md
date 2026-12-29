@@ -8,7 +8,7 @@ An affix is one small random bonus on a piece of gear. Each item gets at most on
 
 - Only **Masterwork and Vestige weapons, armour and shields** get an affix.
 - **Crafted gear:** when you craft one of these items, it gets an affix. The best possible roll grows with your Artisan level, from 40% of the affix's range at level 1 to 75% at level 99.
-- **Dropped gear:** enchanted enemies and bosses can drop Vestige gear with an affix. Tougher enemies drop better gear: Elites give affixes from the upper half of the range, and Mythics from the top quarter. Only dropped gear can reach the very best rolls. At Power Level 8, dropped gear has the Power Level 7 Vestiges.
+- **Dropped gear:** enchanted enemies and bosses can drop Vestige gear with an affix. Tougher enemies drop better gear: Elites give affixes from the upper half of the range, and Mythics from the top quarter. Only dropped gear can reach the very best rolls. Power Level is the level the game gives a piece of gear; at Power Level 8, dropped gear has the Power Level 7 Vestiges.
 - Plain gear, tools, ammunition and jewellery don't get affixes.
 
 ## Rarity
@@ -27,11 +27,11 @@ Which affixes can roll depends on the item and its combat style. For example, fa
 - Bonuses of the same kind from all your worn gear add up only to a limit.
 - Stamina savings stop at 45%.
 - The chance to apply one status (Bleed, Cold, Poison or Slow) from affixes and catalysts together stops at 60%.
-- If you wear more than one amplifier for the same status, only the strongest one counts. Amplifiers from affixes go up to 2 times.
+- Status amplifiers strengthen Bleed, Cold, Poison or Slow. If you wear more than one amplifier for the same status, only the strongest one counts. Amplifiers from affixes go up to 2 times.
 
 ## Permanent, and tied to one character
 
 - Bonuses can't be rerolled, removed or replaced.
 - An item belongs to the first character who wears or ascends it. You can give an item away before that. Afterwards, another character can use it, but without its bonuses.
-- The exception is taking gear from another player's gravestone: that player gets its bonuses. See [PvP](multiplayer.md#pvp).
+- An exception is planned for 1.0 as part of [PvP](multiplayer.md#pvp): the player who loots gear from another player's gravestone will get its bonuses.
 - Point at an item to see its bonuses on the item card, or open **Your gear** in the menu for the total.

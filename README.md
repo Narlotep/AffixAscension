@@ -4,9 +4,9 @@
 
 *A RuneScape: Dragonwilds mod by Narlo*
 
-Hunt for gear with rare bonuses, forge famous RuneScape items, and take on tougher enchanted enemies that drop better loot. Play alone, host a world for friends, or join a dedicated server.
+Hunt for gear with rare bonuses, forge famous RuneScape items, and take on tougher enchanted enemies that drop better loot. The mod is designed for playing alone, hosting a world for friends or joining a dedicated server.
 
-Affix Ascension builds on the game you know, giving your skills, exploration and fights more depth. It is in active development, and some features are still being finished.
+**Affix Ascension is in active development.** It builds on the game you know, giving your skills, exploration and fights more depth. Version 0.7.16 is a test build that has not yet been tested in game; the last version played in game was 0.7.12. Full co-op, dedicated servers, PvP and controller support are planned for version 1.0, which has no release date yet; see the [roadmap](docs/roadmap.md).
 
 ## What it adds
 
@@ -19,9 +19,9 @@ Affix Ascension builds on the game you know, giving your skills, exploration and
 
 ## Getting started
 
-1. Install the mod by hand using the [install guide](docs/install.md).
+1. The mod will be available on its CurseForge page, which is not yet live. See the [install guide](docs/install.md) for how to install it by hand.
 2. Load your world and press **F3**, or open the pause menu and choose **Affix Ascension**, just under **Settings**.
-3. Close the menu with **Close** or by pressing **F3** again.
+3. Close the menu with **Close** or by pressing **F3** again. Esc doesn't close it.
 
 ## Guides
 
