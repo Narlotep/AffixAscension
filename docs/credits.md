@@ -23,7 +23,7 @@ Affix Ascension is its own code. Where it learned from another project, it learn
 
 ## Tools and references
 
-- **The UE4SS team (UE4SS-RE).** UE4SS is the tool that lets Lua mods like this one run in the game.
+- **The UE4SS team ([UE4SS-RE](https://github.com/UE4SS-RE/RE-UE4SS/releases)).** UE4SS is the tool that lets Lua mods like this one run in the game.
 - **UE4SS for RSDragonwilds, by UE4SS-RE and uploaded by KZekai.** This is the UE4SS build for this game that the mod is made for and that the [install guide](install.md) uses.
 - **The RuneScape: Dragonwilds Wiki.** Its boss pages gave the return times used to decide how many Megarare catalyst pieces each boss gives, and its notes on the Construction cape helped with the Construction catalyst.
 

@@ -2,13 +2,13 @@
 
 [← Front page](../README.md)
 
-**Version 0.7.16.** These steps install the mod by hand on a **Steam PC**. Please use these steps rather than a mod manager.
+**Version 0.7.16 (test build).** This version has not yet been tested in game. These steps install the mod by hand on a **Steam PC**. Please use these steps rather than a mod manager.
 
 You need:
 
 - RuneScape: Dragonwilds on Steam for Windows.
 - **UE4SS**, a free tool that lets mods run in the game. The mod was made for **UE4SS for RSDragonwilds 4.0.0-44**.
-- The Affix Ascension download. The download for this version is named `AffixAscension-0.7.16-release.zip`.
+- The Affix Ascension download. The download for this version is named `AffixAscension-0.7.16-release.zip`. It will be available on the mod's CurseForge page, which is not yet live. This guide will link to that page once it is ready.
 
 ## 1. Before you start
 
@@ -20,7 +20,7 @@ You need:
 
 ## 2. Install UE4SS (skip this if UE4SS is already installed)
 
-1. Download **UE4SS for RSDragonwilds** (4.0.0-44).
+1. Download UE4SS from the [UE4SS releases page on GitHub](https://github.com/UE4SS-RE/RE-UE4SS/releases). The mod was made for **UE4SS for RSDragonwilds 4.0.0-44**.
 2. Open Steam, go to **Library**, right-click **RuneScape: Dragonwilds**, point to **Manage**, and click **Browse local files**. The game's folder opens.
 3. Open the folder **RSDragonwilds**, then **Binaries**, then **Win64**. This folder holds the game's program file.
 4. Open the downloaded UE4SS zip and follow the README that comes with it. The UE4SS files go into this **Win64** folder.
@@ -73,8 +73,12 @@ To remove the mod's saved bonuses and settings completely:
 
 The mod keeps bonuses, affixes and catalysts in its own file, `AffixAscension_save_3.json`, in `%LOCALAPPDATA%\RSDragonwilds\Saved`. They are not in the game's own save. If you back up, copy or restore your saves, include this file too. If it is deleted, the bonuses are lost and the items become normal items.
 
+## Dedicated servers
+
+Dedicated server support is planned for 1.0. Server installation steps will be added here when that support is ready.
+
 ## If something goes wrong
 
 - **The menu doesn't open with F3.** Press **Esc** and look for the **Affix Ascension** button in the pause menu. If you changed the menu key, use your chosen key instead.
 - **Check the mod folder.** Make sure **enabled.txt** is directly inside **Mods\AffixAscension**, not inside a second folder.
-- **Check the log.** The mod writes `AffixAscension.log` inside **Mods\AffixAscension**. UE4SS writes `UE4SS.log` inside the **ue4ss** folder. If you report a problem, these logs help. See [FAQ and known issues](faq-and-known-issues.md).
+- **Check the log.** The mod writes `AffixAscension.log` inside **Mods\AffixAscension**. UE4SS writes `UE4SS.log` inside the **ue4ss** folder. If you report a problem, these logs help. See [Reporting a problem](faq-and-known-issues.md#reporting-a-problem).
