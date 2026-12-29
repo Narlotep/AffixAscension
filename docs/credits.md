@@ -29,7 +29,7 @@ The kit and the maps behind the adventure.
 
 - **The UE4SS team ([UE4SS-RE](https://github.com/UE4SS-RE/RE-UE4SS/releases)).** UE4SS is the tool that lets Lua mods like this one run in the game.
 - **UE4SS for RSDragonwilds, by UE4SS-RE and uploaded by KZekai.** This is the UE4SS build for this game that the mod is made for and that the [install guide](install.md) uses.
-- **The RuneScape: Dragonwilds Wiki.** Its boss pages explained how soon or how easily each boss can be fought again, through respawns, summons or raids. That helped decide how many Megarare catalyst pieces each boss gives. Its notes on the Construction cape helped with the Construction catalyst.
+- **The RuneScape: Dragonwilds Wiki.** Its boss pages explained how soon or how easily each boss can be fought again, through respawns, summons or raids. That helped decide how many Legend catalyst pieces each boss gives. Its notes on the Construction cape helped with the Construction catalyst.
 
 ## The game
 

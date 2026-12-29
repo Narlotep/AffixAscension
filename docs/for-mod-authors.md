@@ -7,7 +7,7 @@ Welcome behind the curtain, fellow tinkerer. Here's how Affix Ascension is built
 - Affix Ascension is a UE4SS Lua mod. It uses no C++ and no custom game files (no pak files), and it doesn't need RuneSchema.
 - The Steam PC version is made for Steam build 27443598 with UE4SS 4.0.0-44. The unfinished dedicated-server code uses UE4SS 3.0.1.
 - The mod's code uses one **AffixAscension** folder for solo play, co-op hosts, guests and dedicated servers. At present, dedicated servers are packaged separately, and those downloads are not for use yet. *Planned* Players and servers will share a single download, with server installation steps to match.
-- The mod stores bonuses as records on vanilla items, in its own save file. A Megarare keeps the vanilla model and adds a glow or particles.
+- The mod stores bonuses as records on vanilla items, in its own save file. A Legend keeps the vanilla model and adds a glow or particles.
 - Most bonuses use the game's own effect system. When an item comes off, the mod applies the opposite amount.
 
 ## Shared game data changed at runtime
@@ -18,7 +18,7 @@ If your mod and ours reach for the same levers, this is where you're likely to b
 - **Staff casting while running.** The 16 basic staff attacks can be used at running speed. Wands are untouched.
 - **Crossbow reload.** In solo play, while you're holding a crossbow with a reload bonus, the mod shortens the reload time for that type of crossbow and restores it afterwards. For a co-op host in 0.8.0, crossbows keep the normal reload time; an Agility catalyst on a crossbow gives faster special recharge instead. *Planned* The same behaviour will apply across all multiplayer.
 - **Unused game effects.** The mod changes the defaults of three effects the game does not otherwise use, to apply Healing received, Damage taken and Ranged damage.
-- **Megarare glow.** Another mod that uses the same overlay or material slot can clash with the glow.
+- **Legend glow.** Another mod that uses the same overlay or material slot can clash with the glow.
 
 ## Other mods
 

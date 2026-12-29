@@ -11,9 +11,9 @@ Version 0.8.0 is a test build, untested in game.
 - **Fresh characters only.** This version uses a new save format. Catalysts and bonuses from earlier versions don't carry over, so start a new character. Your display settings stay as they were. See the [install guide](docs/install.md#5-update-to-a-newer-version).
 - **A quiet start.** The game stays as you know it until the Strange Gem wakes, with three exceptions: the Dormant gem beside the day/night clock, catalysts from training skills and Agility courses, and skill-catalyst bonuses on crafted Masterwork and Vestige gear.
 - **The Strange Gem.** Open your inventory and hold the Dormant gem for a peek; every so often it has something short to say. It won't stay asleep forever. When it wakes, a one-time banner appears, enchanted enemies begin to appear at the normal rate, and the menu and the Mystic Forge panel open up.
-- **A new first menu tab: Strange Gem.** After waking, click the gem in your inventory to open it. **Activate** doubles how often enchanted enemies appear, and afterwards a switch turns that **On** or **Off**. An eye button shows or hides explanations on the Catalysts, Megarares and Progress pages; explanations are hidden to begin with.
+- **A new first menu tab: Strange Gem.** After waking, click the gem in your inventory to open it. **Activate** doubles how often enchanted enemies appear, and afterwards a switch turns that **On** or **Off**. An eye button shows or hides explanations on the Catalysts, Legends and Progress pages; explanations are hidden to begin with.
 - **Zaryte Crossbow: Killing Draw.** A weak-point hit sets off a burst that hurts several nearby enemies, including the one you shot, for part of that hit's damage, growing stronger with your Ranged level. There is a short pause before it can happen again. Works in solo play and for the player hosting co-op. If the burst finishes the enemy you shot, that kill counts as yours.
-- **Megarare balance.**
+- **Legend balance.**
   - Elysian Spirit Shield keeps its healing after a hit and no longer makes dodges cheaper.
   - Venator Bow keeps its extra ranged damage and its bouncing hits, and loses its faster draws and returning arrows.
   - Trident of the Swamp keeps its extra water and earth damage, and no longer lowers the stamina cost of spells.
@@ -39,7 +39,7 @@ This test build was the first with co-op.
 - **Combat fixes.** A single hit no longer triggers Ahrim's or the Loot Goblin's damage refunds twice. Short bonuses on the same stat add up, and Smite strikes the nearest enemy within 6 metres and shows its lightning there.
 - **Boss traits.** A boss shows its trait under its health bar.
 - **After death.** Effects from worn gear start again when you come back.
-- **Looks and screens.** All 17 Megarares have their own look, the Catalysts page lists all 31 catalysts, and several screens are clearer.
+- **Looks and screens.** All 17 Legends have their own look, the Catalysts page lists all 31 catalysts, and several screens are clearer.
 
 ## 0.7.14 (Beta), 27 December 2026
 

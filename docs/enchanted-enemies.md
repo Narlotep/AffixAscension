@@ -52,7 +52,7 @@ An enemy with Fire, Lightning, Cold or Poison leaves that effect behind only if 
 
 Bosses are plenty to deal with already. Occasionally, one turns up with something extra, and it's worth the extra trouble.
 
-Some bosses get one trait, shown under their health bar. These bosses give more Megarare pieces and a better chance of the whole catalyst.
+Some bosses get one trait, shown under their health bar. These bosses give more Legend pieces and a better chance of the whole catalyst.
 
 | Trait | What it does |
 |---|---|
@@ -72,10 +72,10 @@ Some bosses get one trait, shown under their health bar. These bosses give more 
 
 Now for the part that makes the bruises worthwhile.
 
-Enchanted enemies, Leaders and bosses drop the mod's extra loot: Vestige weapons, armour and shields with an affix, [catalysts](catalysts.md), Megarare pieces from bosses, and materials such as bars, gems, runes, upgrade shards, cores and faction packs. Each kill also rolls a loot quality, from Common to Legendary. A better roll means more resources and better affixes on the gear.
+Enchanted enemies, Leaders and bosses drop the mod's extra loot: Vestige weapons, armour and shields with an affix, [catalysts](catalysts.md), Legend pieces from bosses, and materials such as bars, gems, runes, upgrade shards, cores and faction packs. Each kill also rolls a loot quality, from Common to Legendary. A better roll means more resources and better affixes on the gear.
 
 - **Gear on the ground** goes to whoever picks it up first.
-- *In 0.8.0 (solo and hosts); Planned for guests and servers* **Catalysts and Megarare pieces** go to you when you play alone, and to the host in hosted co-op. In the finished mod, everyone near the kill will get their own roll. One kill gives at most one regular catalyst per player, except a Leader, which gives two.
+- *In 0.8.0 (solo and hosts); Planned for guests and servers* **Catalysts and Legend pieces** go to you when you play alone, and to the host in hosted co-op. In the finished mod, everyone near the kill will get their own roll. One kill gives at most one regular catalyst per player, except a Leader, which gives two.
 - To get an enchanted enemy's catalyst, stay near the fight. Boss rewards reach further, but you still need to be somewhere near the boss.
 
 ## Reset Position: a breather
