@@ -22,9 +22,9 @@ Enemies gain health in co-op as they do in the normal game. Once a friend joins,
 
 ## Settings
 
-Someone has to lay down the rules of the expedition. Meanwhile, each player keeps their own display settings, such as labels and effects.
+Someone has to lay down the rules of the road. Meanwhile, each player keeps their own display settings, such as labels and effects.
 
-*Planned* Hosts and server owners will get gameplay settings, so whoever leads the expedition can control things like drop rates, limits on enchanted enemies and PvP strength.
+*Planned* Hosts and server owners will get gameplay settings, so whoever leads the party can control things like drop rates, limits on enchanted enemies and PvP strength.
 
 ## Crossbows in multiplayer
 

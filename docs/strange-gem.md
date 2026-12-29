@@ -14,7 +14,7 @@ It won't stay asleep forever. Whether you release what's inside is up to you.
 
 It doesn't make the world dangerous. It gives the player permission to make it more dangerous.
 
-When the gem wakes, enchanted enemies start to appear at the normal rate. Open your inventory and click the gem to visit the **Strange Gem** tab, the first page of the Affix Ascension menu. **Activate** doubles how often enchanted enemies appear. After that, switch the gem **Off** for the normal amount or **On** again when you feel brave. See [Menu and settings](menu-and-settings.md#the-strange-gem-tab).
+When the gem wakes, enchanted enemies start to appear at the normal rate. Open your inventory and click the gem to visit the **Strange Gem** tab, the first page of the Affix Ascension menu. **Activate** makes enchanted enemies appear more often. After that, switch the gem **Off** for the normal amount or **On** again when you feel brave. See [Menu and settings](menu-and-settings.md#the-strange-gem-tab).
 
 During the breather after [Reset Position](enchanted-enemies.md#reset-position-a-breather), the top right of the menu shows the time left.
 

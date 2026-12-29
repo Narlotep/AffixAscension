@@ -34,8 +34,8 @@ A good place to admire your collection, and to spot what's still missing from it
 
 A small stone, now with an office of its own.
 
-- **Activate.** When the gem has just woken, enchanted enemies appear at the normal rate. Click **Activate** to make them appear twice as often. The line beneath the button always tells you what it does.
-- **On and Off.** After you activate the gem, the button becomes a switch. **Off** returns enchanted enemies to the normal amount, and **On** doubles them again. Switching it off doesn't undo anything else that waking opened up.
+- **Activate.** When the gem has just woken, enchanted enemies appear at the normal rate. Click **Activate** to make them appear more often. The line beneath the button always tells you what it does.
+- **On and Off.** After you activate the gem, the button becomes a switch. **Off** returns enchanted enemies to the normal amount, and **On** makes them appear more often again. Switching it off doesn't undo anything else that waking opened up.
 - **Occasional lines.** Opening this tab, by any route, may now and then bring a short line beneath the gem. Turn these off with **Messages** in Settings.
 - **Eye button.** The small eye to the right of **Activate** or the switch has no text label. Explanations start hidden. Click the eye to show the details of catalysts and Megarares and the explanations on the **Progress** page, and click it again to hide them. Hidden explanations show "Sealed. Open the eye to read." The mod remembers your choice.
 
@@ -43,7 +43,7 @@ During the breather after [Reset Position](enchanted-enemies.md#reset-position-a
 
 ## Settings
 
-Prefer a sky full of sparks or a quiet view of the wilderness? These are your own display settings. *Planned* Gameplay settings for hosts and server owners are on the way, giving the leader of the expedition a few more levers to pull; see [Multiplayer](multiplayer.md#settings).
+Prefer a sky full of sparks or a quiet view of the wilderness? These are your own display settings. *Planned* Gameplay settings for hosts and server owners are on the way, giving whoever leads the party a few more levers to pull; see [Multiplayer](multiplayer.md#settings).
 
 | Setting | Choices | What it does |
 |---|---|---|
