@@ -56,8 +56,8 @@ It won't stay asleep forever. When the gem wakes, enchanted enemies start appear
 
 1. The mod will be available on its CurseForge page, which is not yet live. See the [install guide](docs/install.md) for how to install it by hand.
 2. *In 0.8.0* Start a **fresh character**: 0.8.0 uses a new save format and doesn't carry over bonuses from earlier versions. Look beside the day/night clock for the Strange Gem. While it's Dormant, open your inventory and hold the gem for a peek.
-3. Once the gem wakes, open your inventory and click the gem to open the menu on the **Strange Gem** tab. You can also press **F3**, or open the pause menu and choose **Affix Ascension**, just under **Settings**.
-4. Close the menu with **Close** or by pressing **F3** again. Esc doesn't close it.
+3. Once the gem wakes, open your inventory and click the gem to open the menu on the **Strange Gem** tab. The gem is the only way in.
+4. Close the menu with **Close** at the bottom right. Esc doesn't close it.
 
 ## Guides
 

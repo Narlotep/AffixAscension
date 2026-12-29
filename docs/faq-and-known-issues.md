@@ -34,7 +34,7 @@ The item belongs to the first character who wore or ascended it. Another charact
 
 ## The menu won't close with Esc
 
-That's intended; Esc has plenty to do elsewhere. Close it with **Close** or the menu key (**F3** by default). *Planned* With controller support, **B** on a controller will close the menu too.
+That's intended; Esc has plenty to do elsewhere. Close it with **Close** at the bottom right. *Planned* With controller support, **B** on a controller will close the menu too.
 
 ## My bonuses disappeared after restoring a backup
 

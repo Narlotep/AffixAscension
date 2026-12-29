@@ -8,13 +8,12 @@ Stop for a moment and see what your travels have earned you. The menu is where y
 
 ## Opening and closing the menu
 
-The menu opens only after the [Strange Gem](strange-gem.md) wakes. Before that, the menu key does nothing and the pause menu has no **Affix Ascension** button. A gem is entitled to a little privacy.
+The menu opens only after the [Strange Gem](strange-gem.md) wakes. Before that, the gem keeps the door shut. A gem is entitled to a little privacy.
 
 - Open your inventory and click the Strange Gem beside the day/night clock. The menu opens on the **Strange Gem** tab. If the mod has a ["Which bonus?"](faq-and-known-issues.md#the-mod-asks-which-bonus) question for you, that question comes first.
-- You can also press **F3**, or open the pause menu and click the **Affix Ascension** button, just under **Settings**. Either way, the menu opens on the page you left, or on **Strange Gem** the first time.
+- The gem is the only way in. The game's pause menu stays exactly as the game made it.
 - Before the gem wakes, holding it in your inventory only gives you a peek. While you play, and on other screens such as the map or crafting, the gem is display-only.
-- Close it with **Close** at the bottom right, or by pressing the menu key again. Esc doesn't close it.
-- You can change the menu key on the **Settings** page. The choices are **F1**, **F3**, **F5**, **Home**, **Insert** and **Page Up**, and **None** if the pause menu button works.
+- Close it with **Close** at the bottom right. Esc doesn't close it.
 
 ## The pages
 
@@ -51,7 +50,6 @@ Prefer a sky full of sparks or a quiet view of the wilderness? These are your ow
 | **Messages** | On, Off | Short lines when something drops, wakes up or is forged, and the Strange Gem's occasional lines. You'll always see the Reset Position message, the hit count for a Skulled boss and the one-time banner when the Strange Gem wakes |
 | **Effects** | Full, Reduced, Off | Full shows everything. Reduced usually shows one lasting effect on each item and enemy, though a few items, such as the Trident, keep a little more. Off shows no looks and no gold numbers. What can hurt you always shows |
 | **Megarare look** | Glow, Particles | Glow is on the armour and weapon itself. Particles are around you instead |
-| **Key for this menu** | See above | Opens and closes the menu, on the page you left |
 
 **Back to the starting settings** puts everything back. The bottom of the page shows the mod's version.
 
@@ -65,5 +63,5 @@ This is where the interesting decisions happen. Once the Strange Gem wakes, putt
 
 These are the controls planned for when it arrives:
 
-- Select **Affix Ascension** in the pause menu and press **A** to open the menu. Press **B** to close the menu and go back to the pause menu.
+- Opening the menu from the Strange Gem, and pressing **B** to close it.
 - At the Mystic Forge, press a thumbstick to switch into the Affix Ascension panel.

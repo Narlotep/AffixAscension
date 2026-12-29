@@ -53,13 +53,13 @@ Time to find out whether the mod came along for the ride.
 2. Look just to the left of the day/night clock. The Dormant Strange Gem should be there.
 3. Open your inventory, then press and hold the gem. Its picture should change while you hold it and go back when you let go.
 
-Before the Strange Gem wakes, **F3** does nothing and the pause menu doesn't show **Affix Ascension**. That's intended.
+Before the Strange Gem wakes, clicking it only gives you a peek, and the menu stays closed. That's intended.
 
 Once the gem wakes:
 
-1. Open your inventory and click the Strange Gem. The **Affix Ascension** menu should open on the **Strange Gem** tab. You can also press **F3**, or press **Esc** and click the **Affix Ascension** button in the pause menu, just under **Settings**.
+1. Open your inventory and click the Strange Gem. The **Affix Ascension** menu should open on the **Strange Gem** tab.
 2. Click the **Settings** tab. The bottom of the page shows **Version 0.8.0**.
-3. Click **Close** at the bottom right, or press **F3** again, to close the menu. Esc does not close it.
+3. Click **Close** at the bottom right to close the menu. Esc does not close it.
 
 If the menu doesn't open, see [If something goes wrong](#if-something-goes-wrong).
 
@@ -102,6 +102,6 @@ The dedicated server downloads, `AffixAscensionServer-0.8.0.zip` and `AffixAscen
 
 No need to abandon the expedition yet. Work through these checks.
 
-- **The menu doesn't open.** Before the Strange Gem wakes, the menu stays closed. Afterwards, open your inventory and click the gem, or press **Esc** and look for the **Affix Ascension** button in the pause menu. If you changed the menu key, use your chosen key instead.
+- **The menu doesn't open.** Before the Strange Gem wakes, the menu stays closed. Afterwards, open your inventory and click the gem. The menu has no button in the pause menu.
 - **Check the mod folder.** Make sure **enabled.txt** is directly inside **Mods\AffixAscension**, not inside a second folder.
 - **Check the log.** The mod writes `AffixAscension.log` inside **Mods\AffixAscension**. UE4SS writes `UE4SS.log` inside the **ue4ss** folder. If you report a problem, these logs help. See [Reporting a problem](faq-and-known-issues.md#reporting-a-problem).
