@@ -7,7 +7,7 @@ Megarares are famous RuneScape items you can make from one specific piece of gea
 ## Making a Megarare
 
 1. Find the Megarare's own catalyst. Most come from bosses, as pieces. **50 pieces make one catalyst**, and a boss can rarely drop the whole catalyst at once. For an armour set, one catalyst drop gives a catalyst for each piece. The Graceful Thread comes from Agility.
-2. Get the matching vanilla item, and don't ascend it yet.
+2. Get the matching normal item, and don't ascend it yet.
 3. At the **Mystic Forge**, pick the Megarare on the item's **first ascension**. A Megarare only fits an item that was never ascended.
 4. You can add one regular catalyst at the same time.
 
@@ -18,7 +18,7 @@ The forge warns you before a first ascension that would close the way to a Megar
 - Each Megarare needs the skill level in the table below. It starts at 60% strength there and grows to full strength at level 99. Its bonuses are always the same.
 - A finished Megarare takes no more catalysts. Ascending it further adds power only.
 - Megarares are meant to be iconic, not always the best. Three great rolls on another item can beat one.
-- Only Megarares look special, with a glow on the item or particles around you, so other players can recognise them. You can choose glow or particles in Settings.
+- Only Megarares look special, with a glow on the item or particles around you, making them easy to recognise. In multiplayer, planned for 1.0, other players will see these looks too. You can choose glow or particles in Settings.
 
 ## The 17 Megarares
 

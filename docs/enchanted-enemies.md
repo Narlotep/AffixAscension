@@ -6,6 +6,8 @@ Some enemies appear enchanted: bigger and tougher, with a coloured name and one 
 
 ## Tiers and name colours
 
+Power Level is the level of an enemy or, for loot, of a piece of gear.
+
 | Tier | Colour | Traits | Extra health | From Power Level |
 |---|---|---|---|---|
 | Enchanted | Blue | 1 | 1.5 times | 1 |
@@ -60,6 +62,8 @@ About 1 in 5 bosses gets one trait, shown under its health bar. These bosses giv
 - **Anima Vent ambushes.** Using a Runecrafting Anima Vent has a 1 in 4 chance to call up to 5 Enchanted or Elite enemies. There are at least 2 minutes between ambushes.
 
 ## Loot
+
+> **Multiplayer loot:** Sharing loot between players is planned for 1.0. In the 0.7.16 test build, which has not yet been tested in game, only the host receives catalysts and Megarare pieces in hosted co-op.
 
 Enchanted enemies, Leaders and bosses drop the mod's extra loot: Vestige weapons, armour and shields with an affix, [catalysts](catalysts.md), Megarare pieces from bosses, and materials such as bars, gems, runes, upgrade shards, cores and faction packs. Each kill also rolls a loot quality, from Common to Legendary. A better roll means more resources and better affixes on the gear.
 
