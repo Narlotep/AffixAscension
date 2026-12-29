@@ -1,81 +1,76 @@
-# Enchanted enemies
+# Enchanted enemies and bosses
 
-[← Front page](https://github.com/Narlotep/AffixAscension/blob/main/README.md)
+[← Front page](../README.md)
 
-**Beta 0.7.15.** This page explains enchanted enemies: the kinds, their name colours, their traits, how often they appear, and what they drop.
+Some enemies appear enchanted: bigger and tougher, with a coloured name and one or more traits. They drop better loot.
 
-## Kinds and name colours
+## Tiers and name colours
 
-Some normal enemies spawn **enchanted**. You can spot them because they are bigger, and their name is shown in colour with their traits listed below it.
+| Tier | Colour | Traits | Extra health | From Power Level |
+|---|---|---|---|---|
+| Enchanted | Blue | 1 | 1.5 times | 1 |
+| Elite | Amber | 2 | 2.5 times | 4 |
+| Mythic | Magenta | 3 | 4 times | 7 |
 
-| Kind | Name colour | What it is | Where |
-|---|---|---|---|
-| Enchanted | Blue | One trait | Any Power Level |
-| Elite | Amber | Two traits | From Power Level 4 |
-| Mythic | Magenta | Three traits | From Power Level 7 |
-| Leader | Gold | An Elite or Mythic that leads a pack | Wherever Elites and Mythics appear |
-| Boss with a trait | Scarlet | One boss trait | Any boss |
-| Loot Goblin | Green | A rare, small, fast goblin that drops loot packs | Near hostile enemies |
+A Leader's name is gold, a boss with a trait is scarlet, and the Loot Goblin is emerald green. Each trait is listed under the name in its own colour.
 
-Leaders, bosses with a trait and the Loot Goblin are described on [Bosses and special encounters](https://github.com/Narlotep/AffixAscension/blob/main/docs/bosses-and-encounters.md).
+## How often they appear
+
+| Power Level | Chance |
+|---|---|
+| 1–2 | 1 in 75 |
+| 3 | 1 in 40 |
+| 4–5 | 1 in 25 |
+| 6 and up | 1 in 15 |
+
+Of the enchanted enemies, 1 in 4 is an Elite from Power Level 4, and 1 in 12 is a Mythic from Power Level 7. Running away or loading the world again doesn't change which enemies are enchanted. Critters, quest characters and bosses aren't enchanted this way. Every vault has at least one enchanted guardian, and from Power Level 7 it is an Elite.
 
 ## Traits
 
 | Trait | What it does |
 |---|---|
-| Swift | Moves and attacks faster. |
-| Tough | Has more health and is even bigger than other enchanted enemies. |
-| Regen | Slowly gets health back, except right after it is hit. |
-| Fire | Its hits can set you on fire. When it dies, it can leave burning ground behind for 4 seconds. |
-| Lightning | Its hits can shock you. When it dies, lightning can strike the place where it fell after a moment. |
-| Cold | Its hits can chill you, which halves your stamina and makes it come back more slowly. When it dies, it can burst with cold. |
-| Poison | Its hits can poison you. When it dies, it can leave a poison cloud behind for 5 seconds. |
-| Bleed | Its hits can make you bleed. |
-| Explosive | Explodes shortly after it dies and hurts you if you are close. |
+| Swift | Moves and attacks 30% faster |
+| Tough | Much more health, and bigger |
+| Regen | Slowly heals, but not right after a hit |
+| Fire | Hits can set you on fire; leaves burning ground |
+| Lightning | Hits can shock you; lightning strikes where it died |
+| Cold | Hits can make you Cold, which halves your stamina and slows its recovery; leaves a burst of cold |
+| Poison | Hits can poison you; leaves a poison cloud |
+| Bleed | Hits can make you bleed |
+| Explosive | Explodes shortly after it dies |
 
-Apart from their traits, enchanted enemies fight the same way as normal, just harder. A trait that an enemy already has, such as fire on a fire enemy, isn't added to it.
+Fire, Lightning, Cold and Poison leave something behind only if that is the enemy's first trait. An enemy never gets a trait it already has by itself.
 
-## How often they appear
+## Bosses
 
-Enchanted enemies are rare early on and more common later:
+About 1 in 5 bosses gets one trait, shown under its health bar. These bosses give twice as many Megarare pieces and twice the chance of the whole catalyst.
 
-| Power Level of the enemy | Chance it is enchanted |
+| Trait | What it does |
 |---|---|
-| Power Level 1–2 | About 1 in 75 |
-| Power Level 3 | About 1 in 40 |
-| Power Level 4–5 | About 1 in 25 |
-| Power Level 6 and up | About 1 in 15 |
+| Skulled | Three hits that hurt, and you are dead. A full block or a parry doesn't count. A skull above your head counts the hits |
+| Enraged | Gets faster and hits harder as it loses health |
+| Vampiric | Heals when it hurts you. A full block or a parry gives it nothing |
+| Commander | Calls for help as it loses health. The enemies it calls drop nothing |
+| Volatile | The ground explodes, under it and under you. Move when you see the mark |
 
-- In starter areas (Power Level 1–3), no more than 2 enchanted enemies stay active within 60 metres of you.
-- Elites start to appear from Power Level 4, and Mythics from Power Level 7.
-- Every vault has at least one enchanted guardian, and from Power Level 7 that guardian is an Elite.
+## Leaders, the Loot Goblin and ambushes
 
-## The Strange Orb
-
-The Strange Orb wakes the first time an Elite or Mythic you've helped fight is defeated, so normally after the starter areas. Since 0.7.15, it also wakes when that kill comes from a status effect or a blast, or is noticed late. From then on, a switch at the top right of the menu, labelled **Strange Orb**, lets you put it to sleep or wake it again. While it is awake, enchanted enemies appear twice as often, and the switch says "Twice as many enchanted". Switch it so it says "Asleep: normal amount" to go back to normal.
-
-## Reset Position
-
-Using **Reset Position** in the pause menu shows "SIT, NOOB!" and turns enchanted enemies off for 10 minutes, so getting back to your gravestone is easier.
-
-## Weaknesses
-
-Hitting an enemy with something it is weak to does 25% more damage. These are the game's own weaknesses.
+- **Leaders.** 1 in 30 Elite or Mythic enemies is a Leader, which keeps its tier and brings a pack: 3 normal enemies of its kind and 1 Enchanted one. Leaders always drop gear and two catalysts.
+- **The Loot Goblin.** A rare, tiny, very fast goblin with low damage. You have 2 minutes to defeat it, and it stays while you keep hitting it. It drops 1 to 4 packs matching the Power Level of the enemy that brought it in.
+- **Anima Vent ambushes.** Using a Runecrafting Anima Vent has a 1 in 4 chance to call up to 5 Enchanted or Elite enemies. There are at least 2 minutes between ambushes.
 
 ## Loot
 
-| Kind | Chance of Vestige gear with an affix | Chance of a catalyst | Catalysts when one drops |
-|---|---|---|---|
-| Enchanted | 50% | 25% | 1 |
-| Elite | 75% | 50% | 1 |
-| Mythic | 100% | 100% | 1 |
-| Leader | 100% | 100% | 2 |
+Enchanted enemies, Leaders and bosses drop the mod's extra loot: Vestige weapons, armour and shields with an affix, [catalysts](catalysts.md), Megarare pieces from bosses, and materials such as bars, gems, runes, upgrade shards, cores and faction packs. Each kill also rolls a loot quality, from Common to Legendary. A better roll means more resources and better affixes on the gear.
 
-- The gear is Vestige gear with an [affix](https://github.com/Narlotep/AffixAscension/blob/main/docs/bonuses.md). Tougher tiers drop better rewards.
-- Enchanted enemies, Elites, Mythics, Leaders and bosses can also drop extra resources and packs.
-- Packs from Enchanted enemies and Elites can be any of the game's loot packs, such as the Goblin Pack or the Garou Pack. Mythics and Leaders usually drop one of these packs: Garou Pack, Zogre Pack, Zamorakian Warrior Pack, Zamorakian Mage Pack or Kot Pack. Sometimes their pack instead matches their Power Level, as in the table on [Bosses and special encounters](https://github.com/Narlotep/AffixAscension/blob/main/docs/bosses-and-encounters.md#packs-by-power-level).
-- Normal enemies keep their normal drops. The mod doesn't add catalysts or anything else to them.
+- **Gear on the ground** goes to whoever picks it up first.
+- **Catalysts and Megarare pieces** go to everyone near the kill, with a separate roll for each player. One kill gives each player at most one regular catalyst, except a Leader, which gives each player two.
+- You need to be within 100 metres of an enchanted enemy for its catalyst, or within 200 metres of a boss for its rewards.
 
----
+## Reset Position: "SIT, NOOB!"
 
-Describes version 0.7.15.
+If you use **Reset Position** in the pause menu, a large **"SIT, NOOB!"** appears, and all enchanted enemies, vault guardians and boss traits pause for 10 minutes, so getting back to your gravestone is easier.
+
+## Weaknesses
+
+Hitting an enemy with something it's weak to does 25% more damage. The weaknesses are the game's own.
