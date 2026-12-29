@@ -4,6 +4,22 @@
 
 Every quest raises a question or two. Here are the ones you're likely to bring back from Ashenfall, plus a few quirks we already know about.
 
+## Is the mod working? Everything seems normal
+
+Look beside the day/night clock for the Strange Gem. The start of your adventure is quiet on purpose: only the gem, catalysts earned from skills, skill milestones and Agility and bonuses on crafted Masterwork and Vestige gear give the mod away. The gem won't stay asleep forever. See [The Strange Gem](strange-gem.md).
+
+## Which platforms does the mod support?
+
+*In 0.8.0* The install guide covers the Steam PC version. *Planned* PC Game Pass support is part of the road to 1.0.
+
+## Can I keep my character from an earlier version?
+
+Version 0.8.0 is for fresh characters only. It uses a new save format, so earlier catalysts and bonuses don't carry over. Back up your saves and start a new character. Your earlier mod save file is left where it is.
+
+## Why are some details in the menu sealed?
+
+Explanations are hidden to begin with. Go to the **Strange Gem** tab and click the eye button to the right of **Activate** or the **On**/**Off** switch. Click it again to restore the mystery.
+
 ## Why does my Megarare still show its old name?
 
 The Megarare name shows on the item card, the tooltip and the mod's menu. Pickup messages and the item lying in the world show the original item name. The item keeps its original model, with the Megarare's glow or particles. It's a famous item with a rather modest disguise.
@@ -14,15 +30,15 @@ No. Bonuses are permanent, and the Mystic Forge doesn't do returns.
 
 ## Why don't the bonuses on an item work for me?
 
-The item belongs to the first character who wore or ascended it. Another character can use the item, but without its bonuses. Its bonuses won't change hands just because the item did. Gravestone looting is coming in 1.0 as part of [PvP](multiplayer.md#pvp): a player who loots the item from that character's gravestone will get its bonuses, which should make gravestones rather popular. A Megarare also needs its skill level before its bonuses wake.
+The item belongs to the first character who wore or ascended it. Another character can use the item, but without its bonuses. Its bonuses won't change hands just because the item did. *Planned* Gravestone looting is part of [PvP](multiplayer.md#pvp): a player who loots the item from that character's gravestone will get its bonuses, which should make gravestones rather popular. A Megarare also needs its skill level before its bonuses wake.
 
 ## The menu won't close with Esc
 
-That's intended; Esc has plenty to do elsewhere. Close it with **Close** or the menu key (**F3** by default). Controller support is coming in 1.0, when **B** on a controller will close the menu too.
+That's intended; Esc has plenty to do elsewhere. Close it with **Close** or the menu key (**F3** by default). *Planned* With controller support, **B** on a controller will close the menu too.
 
 ## My bonuses disappeared after restoring a backup
 
-Did the mod's own file travel with your backup? The mod keeps bonuses in its own file, **AffixAscension_save_3.json**, beside your game saves. Restoring or copying saves needs this file too. See the [install guide](install.md).
+Did the mod's own file travel with your backup? The mod keeps bonuses in its own file, **AffixAscension_save_4.json**, beside your game saves. Restoring or copying saves needs this file too. See the [install guide](install.md).
 
 ## The mod asks "Which bonus?"
 
@@ -43,6 +59,6 @@ If the adventure goes wrong for reasons that can't possibly be blamed on your ow
 
 Open this repository's [GitHub Issues](https://github.com/Narlotep/AffixAscension/issues) page, click **New issue** and choose **Bug report**.
 
-Include the version shown at the bottom of the **Settings** page, what you did, what you expected, and what happened. If you can, add the **AffixAscension.log** file from the **AffixAscension** folder.
+Include the version you installed (once the Strange Gem wakes, it's shown at the bottom of the **Settings** page), what you did, what you expected, and what happened. If you can, add the **AffixAscension.log** file from the **AffixAscension** folder.
 
 Please don't post your save files or anything that shows your computer's folders or your account details.
