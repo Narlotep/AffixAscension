@@ -16,7 +16,7 @@ If your mod and ours reach for the same levers, this is where you're likely to b
 
 - **Prayer duration cap.** The maximum prayer duration is raised from 1.0 to 2.0, unless it is already higher.
 - **Staff casting while running.** The 16 basic staff attacks can be used at running speed. Wands are untouched.
-- **Crossbow reload.** In solo play, while a crossbow with a reload bonus is held, the mod shortens that crossbow type's reload time and restores it afterwards. For a co-op host in 0.8.0, crossbows keep the normal reload time; an Agility catalyst on a crossbow gives faster special recharge instead. *Planned* The same behaviour will apply across all multiplayer.
+- **Crossbow reload.** In solo play, while you're holding a crossbow with a reload bonus, the mod shortens the reload time for that type of crossbow and restores it afterwards. For a co-op host in 0.8.0, crossbows keep the normal reload time; an Agility catalyst on a crossbow gives faster special recharge instead. *Planned* The same behaviour will apply across all multiplayer.
 - **Unused game effects.** The mod changes the defaults of three effects the game does not otherwise use, to apply Healing received, Damage taken and Ranged damage.
 - **Megarare glow.** Another mod that uses the same overlay or material slot can clash with the glow.
 

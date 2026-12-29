@@ -35,7 +35,7 @@ The further you push, the more often Ashenfall sends something unpleasant to mee
 | 4–5 | 1 in 25 |
 | 6 and up | 1 in 15 |
 
-Of the enchanted enemies, 1 in 4 is an Elite from Power Level 4, and 1 in 12 is a Mythic from Power Level 7. Running away or loading the world again doesn't change which enemies are enchanted. There's no shaking them off that easily. Critters, quest characters and bosses aren't enchanted this way. Every vault has at least one enchanted guardian, and from Power Level 7 it is an Elite.
+From Power Level 4, 1 in 4 enchanted enemies is an Elite. From Power Level 7, 1 in 12 is a Mythic. Running away or loading the world again doesn't change which enemies are enchanted. There's no shaking them off that easily. Critters, quest characters and bosses aren't enchanted this way. Every vault has at least one enchanted guardian, and from Power Level 7 it is an Elite.
 
 ## Traits
 
@@ -53,7 +53,7 @@ Read the small print under the name before you wade in. Some of these enemies ha
 | Bleed | Hits can make you bleed |
 | Explosive | Explodes shortly after it dies |
 
-Fire, Lightning, Cold and Poison leave something behind only if that is the enemy's first trait. An enemy never gets a trait it already has by itself.
+An enemy with Fire, Lightning, Cold or Poison leaves that effect behind only if it's the enemy's first trait. An enemy won't gain a trait it already has naturally.
 
 ## Bosses
 
@@ -83,7 +83,7 @@ Enchanted enemies, Leaders and bosses drop the mod's extra loot: Vestige weapons
 
 - **Gear on the ground** goes to whoever picks it up first.
 - *In 0.8.0 (solo and hosts); Planned for guests and servers* **Catalysts and Megarare pieces** go to you when you play alone, and to the host in hosted co-op. In the finished mod, everyone near the kill will get their own roll. One kill gives at most one regular catalyst per player, except a Leader, which gives two.
-- You need to be within 100 metres of an enchanted enemy for its catalyst, or within 200 metres of a boss for its rewards.
+- To get an enchanted enemy's catalyst, you need to be within 100 metres of it. To get a boss's rewards, you need to be within 200 metres of the boss.
 
 ## Reset Position: a breather
 

@@ -12,13 +12,13 @@ Affix Ascension is made by Narlo. Rowan and Marlow are AI helpers who assist wit
 
 Other modders showed us what was possible, and we're grateful they shared their work.
 
-Affix Ascension is its own code. Where it learned from another project, it learned which of the game's own features to use, or took an idea. No files from these projects are included.
+Affix Ascension is its own code. Where we learnt from another project, we took an idea or found out which of the game's own features to use. None of the files from these projects are included.
 
 | Mod or project | Author | What it helped with |
 |---|---|---|
-| Arcane Wilds | zolantris | Stopping, slowing and throwing enemies, and showing numbers in the world, use the same game features that Arcane Wilds uses (MIT licence). |
+| Arcane Wilds | zolantris | Affix Ascension uses the same game features as Arcane Wilds to stop, slow and throw enemies and to show numbers in the world (MIT licence). |
 | RuneSchema | The RSDW Modding Community (published by gh0sted5456-us) | Changing a character's stats directly works the way it does in RuneSchema (MIT licence). Affix Ascension does not need RuneSchema to run. |
-| [Skill-Scaled Damage](https://www.curseforge.com/runescape-dragonwilds/ue4ss-mods/skill-scaled-damage) | ViceroyCombs | Showing its extra damage in gold gave the idea for the gold numbers that show what your gear adds to a hit. |
+| [Skill-Scaled Damage](https://www.curseforge.com/runescape-dragonwilds/ue4ss-mods/skill-scaled-damage) | ViceroyCombs | Its gold numbers for extra damage inspired the gold numbers that show what your gear adds to a hit. |
 | Mod Menu | Maxxfilth | Showed that a mod can add its own button to the game's pause menu, which is how the **Affix Ascension** button works. |
 | RSDragonwilds class names | Kein | A list of the game's class and field names, which helped find how the game reports that an enemy is weak to a hit (MIT licence). |
 | RSDW Dev Kit | RSDWArchive | Lists of the game's functions and fields, used to find names such as the ones for crafting and for items. |

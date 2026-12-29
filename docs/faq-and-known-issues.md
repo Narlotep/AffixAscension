@@ -6,7 +6,7 @@ Every quest raises a question or two. Here are the ones you're likely to bring b
 
 ## Is the mod working? Everything seems normal
 
-Look beside the day/night clock for the Strange Gem. The start of your adventure is quiet on purpose: only the gem, catalysts earned from skills, skill milestones and Agility and bonuses on crafted Masterwork and Vestige gear give the mod away. The gem won't stay asleep forever. See [The Strange Gem](strange-gem.md).
+Look beside the day/night clock for the Strange Gem. The start of your adventure is quiet on purpose. At first, you'll only notice the mod from the gem, the catalysts you earn from skills, skill milestones and Agility, and the bonuses on Masterwork and Vestige gear you craft. The gem won't stay asleep forever. See [The Strange Gem](strange-gem.md).
 
 ## Which platforms does the mod support?
 
@@ -38,7 +38,7 @@ That's intended; Esc has plenty to do elsewhere. Close it with **Close** or the 
 
 ## My bonuses disappeared after restoring a backup
 
-Did the mod's own file travel with your backup? The mod keeps bonuses in its own file, **AffixAscension_save_4.json**, beside your game saves. Restoring or copying saves needs this file too. See the [install guide](install.md).
+Did the mod's own file travel with your backup? The mod keeps bonuses in its own file, **AffixAscension_save_4.json**, beside your game saves. Whenever you restore or copy your saves, include this file too. See the [install guide](install.md).
 
 ## The mod asks "Which bonus?"
 
@@ -59,6 +59,6 @@ If the adventure goes wrong for reasons that can't possibly be blamed on your ow
 
 Open this repository's [GitHub Issues](https://github.com/Narlotep/AffixAscension/issues) page, click **New issue** and choose **Bug report**.
 
-Include the version you installed (once the Strange Gem wakes, it's shown at the bottom of the **Settings** page), what you did, what you expected, and what happened. If you can, add the **AffixAscension.log** file from the **AffixAscension** folder.
+Include the version you installed, what you did, what you expected, and what happened. Once the Strange Gem wakes, you can find the version at the bottom of the **Settings** page. If you can, add the **AffixAscension.log** file from the **AffixAscension** folder.
 
 Please don't post your save files or anything that shows your computer's folders or your account details.
