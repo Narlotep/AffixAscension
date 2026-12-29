@@ -6,13 +6,17 @@ Two swords can look exactly alike and go on to have very different careers.
 
 An affix is one small random bonus on a piece of gear. Each item gets at most one.
 
+*In 0.8.0* Affixes are in the current build, including the skill-catalyst bonuses on gear crafted before the Strange Gem wakes.
+
 ## Which gear gets an affix
 
 Only your finer equipment gets to try its luck.
 
 - Only **Masterwork and Vestige weapons, armour and shields** get an affix.
 - **Crafted gear:** when you craft one of these items, it gets an affix. The best possible roll grows with your Artisan level, from 40% of the affix's range at level 1 to 75% at level 99.
-- **Dropped gear:** enchanted enemies and bosses can drop Vestige gear with an affix. Tougher enemies drop better gear: Elites give affixes from the upper half of the range, and Mythics from the top quarter. Only dropped gear can reach the very best rolls. Power Level is the level the game gives a piece of gear; at Power Level 8, dropped gear has the Power Level 7 Vestiges.
+- **Crafted before the [Strange Gem](strange-gem.md) wakes:** the affix is one that a skill catalyst would give to that item. It comes from the ten gathering and crafting skill catalysts, plus Barbed (Attack), Precision (Ranged) and Arcane (Magic), among those that fit. No catalyst is used up, and all three catalyst slots stay free. The item keeps that affix after the gem wakes.
+- **Crafted after the Strange Gem wakes:** the affix comes from the full set of 42 affixes, described under [Rarity](#rarity).
+- **Dropped gear:** once the Strange Gem wakes, enchanted enemies and bosses can drop Vestige gear with an affix. Tougher enemies drop better gear: Elites give affixes from the upper half of the range, and Mythics from the top quarter. Only dropped gear can reach the very best rolls. Power Level is the level the game gives a piece of gear; at Power Level 8, dropped gear has the Power Level 7 Vestiges.
 - Plain gear, tools, ammunition and jewellery don't get affixes.
 
 ## Rarity
@@ -43,5 +47,5 @@ Check the item before you put it on, and settle any generous impulses first.
 
 - Bonuses can't be rerolled, removed or replaced. Whatever you roll, that's the story you tell.
 - Gear here is loyal: an item belongs to the first character who wears or ascends it. You can give an item away before that. Afterwards, another character can use it, but without its bonuses.
-- One exception is coming in 1.0 as part of [PvP](multiplayer.md#pvp): whoever loots gear from another player's gravestone will get its bonuses, finders keepers.
+- *Planned* One exception is part of [PvP](multiplayer.md#pvp): whoever loots gear from another player's gravestone will get its bonuses, finders keepers.
 - Point at an item to see its bonuses on the item card, or open **Your gear** in the menu for the total.

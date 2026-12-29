@@ -6,6 +6,8 @@ Every adventurer wants a weapon people have heard of. Fame, as usual, asks for s
 
 Megarares are famous RuneScape items you can make from one specific piece of gear. There are 17, each with its own powers and drawback.
 
+*In 0.8.0* All 17 Megarares are in the current build. *Planned* Another Megarare is on its way, and the Megarares will keep being tuned with player feedback.
+
 ## Making a Megarare
 
 Hold back the piece of gear you've chosen and bring it to the Mystic Forge untouched. Legends don't like being built on someone else's half-finished work.
@@ -15,7 +17,7 @@ Hold back the piece of gear you've chosen and bring it to the Mystic Forge untou
 3. At the **Mystic Forge**, pick the Megarare on the item's **first ascension**. A Megarare only fits an item that was never ascended.
 4. You can add one regular catalyst at the same time.
 
-The forge warns you before a first ascension that would close the way to a Megarare.
+The forge warns you before a first ascension that would close the way to a Megarare. You can make Megarares once the [Strange Gem](strange-gem.md) wakes. Before then, the game's own forge still works, so keep the gear you've set aside for a legend unascended.
 
 ## How strong they are
 
@@ -25,7 +27,7 @@ A famous name is a fine place to start, but these items grow into their reputati
 - A finished Megarare takes no more catalysts. Ascending it further adds power only.
 - Megarares are meant to be iconic, not always the best. Three great rolls on another item can beat one.
 - Only Megarares look special, with a glow on the item or particles around you, making them easy to recognise. You can choose glow or particles in Settings.
-- Coming in 1.0, other players will see your Megarare looks too; for now, you'll have to admire your own glow.
+- *Planned* Other players will see your Megarare looks too; for now, you'll have to admire your own glow.
 
 ## The 17 Megarares
 
@@ -33,25 +35,27 @@ Choose your legend below, and read the last column before you fall in love. The 
 
 | Megarare | Made from | Catalyst | Skill needed | What it does | Drawback |
 |---|---|---|---|---|---|
-| Trident of the Swamp | Disgleiried Staff | Magic Fang | Magic 40 | More earth and water damage, spells cost less stamina. On a kill, the last earth spell strikes, and nearby enemies stagger and slow. Hits can poison | Less damage to a single target than Tumeken's Shadow |
+| Trident of the Swamp | Disgleiried Staff | Magic Fang | Magic 40 | More earth (+24%) and water (+24%) damage. On a kill, the last earth spell strikes, and nearby enemies stagger and slow. Hits can poison | Less damage to a single target than Tumeken's Shadow |
 | Fighter Torso | Fallen Hoplite's Chest | Penance Horn | Attack 40 | Faster, stronger melee hits that cost less stamina, and cheaper dodges. Consecutive melee hits build up extra melee damage | Costs almost all of its defence, and some health |
 | Dharok's Greataxe | Thane's Authority | Dharok's Whetstone | Attack 40 | More melee damage, critical chance and damage to staggered enemies. More damage the more health you are missing. Counts as crushing too | Attacks are slower |
 | Emberlight | Shadow Sword | Tormented Synapse | Attack 40 | Faster melee attacks. More damage to undead and demons. Hits build up burning, and a burning enemy that dies leaves fire behind | Attacks cost more stamina |
-| Graceful Legs | Fallen Hoplite's Tassets | Graceful Thread | Agility 40 | Much faster sprinting, higher jumps, more air control, less sprint stamina and more carry weight. Fall damage is reduced by up to 75%. A dash in the air, and a crash when you land after a jump | Costs almost all of its defence |
+| Graceful Legs | Fallen Hoplite's Tassets | Graceful Thread | Agility 40 | Much faster sprinting, +25% run speed, higher jumps, more air control, less sprint stamina and more carry weight. Fall damage is reduced by up to 75%. A dash in the air, and a crash when you land after a jump | Costs almost all of its defence |
 | Karil's Repeater | Shadow Crossbow | Repeater Mechanism | Ranged 65 | Reloads far faster, gives bolts back more often and does a little more ranged damage. Hits can fire an instant bonus bolt. Consecutive hits speed up reloading further | Lower single-shot burst than the Zaryte or Twisted Bow |
-| Voidwaker | Imaru's Talon | Voidwaker Gem | Attack 70 | Special attacks recharge twice as fast. On a kill, an abyssal burst hurts nearby enemies, and the kill heals more. Its special hits harder and bursts too | Weak on a single target |
-| Elysian Spirit Shield | Disgleiried Shield | Elysian Sigil | Attack, Ranged or Magic 70 | Less damage taken, more one-handed damage, cheaper dodges. Sometimes a hit on you does less, and you get some health back | No extra defence |
+| Voidwaker | Imaru's Talon | Voidwaker Gem | Attack 70 | Special attacks recharge twice as fast. On a kill, an abyssal burst hurts nearby enemies, and the kill heals more. Its special hits harder and bursts too. Both bursts can finish enemies at full health | Weak on a single target |
+| Elysian Spirit Shield | Disgleiried Shield | Elysian Sigil | Attack, Ranged or Magic 70 | Less damage taken and more one-handed damage. Sometimes a hit on you does less, and you get some health back | No extra defence |
 | Elder Chaos set | Zamorak robes | Abyssal Thread | Magic 70 | More magic damage, faster magic attacks, spells cost less stamina. With the whole set, magic hits can call lightning on nearby enemies | Costs a third of its defence |
-| Zaryte Crossbow | Disgleiried Crossbow | Nihil Horn | Ranged 70 | More ranged damage, bolts back more often, enchanted bolts trigger more often. Hits can freeze, and the next hit shatters the freeze | Needs enchanted bolts to be at its best |
-| Venator Bow | Undead Ranger's Bow | Venator Shard | Ranged 75 | More ranged damage, faster draws, arrows back more often. Hits bounce to other enemies within 12 metres, up to 5 bounces | Needs two or more enemies nearby to shine |
+| Zaryte Crossbow | Disgleiried Crossbow | Nihil Horn | Ranged 70 | More ranged damage, bolts back more often, enchanted bolts trigger more often. Hits can freeze, and the next hit shatters the freeze. Killing Draw: a weak-point hit bursts, hurting up to 4 enemies within 2.5 metres, including the one you shot | Needs enchanted bolts to be at its best |
+| Venator Bow | Undead Ranger's Bow | Venator Shard | Ranged 75 | +18% ranged damage. Hits bounce to other enemies within 12 metres, up to 5 bounces | Needs two or more enemies nearby to shine |
 | Sanguinesti Staff | Subjugation Staff | Sanguine Vial | Magic 75 | More magic damage, spells cost less stamina, more magic critical chance. Magic hits can heal you | Less raw damage than Tumeken's Shadow |
 | Torva set | Obsidian set | Bandosian Components | Attack 85 | More health and defence, cheaper blocking, better healing. With the whole set, a block makes your next hit stronger | Dodging costs more stamina |
 | Masori set | Kalphite Carapace set | Armadylean Plate | Ranged 85 | More health, defence and ranged damage, faster draws and reloads, faster movement. With the whole set, a weak point hit makes your next draw or reload faster | Protects less than Torva |
-| Tumeken's Shadow | TokTz-Mej-Tal | Tumeken's Emblem | Magic 85 | More magic damage for each piece of light armour you wear, more magic critical chance, a chance to keep runes | Nearly useless without mage armour |
+| Tumeken's Shadow | TokTz-Mej-Tal | Tumeken's Emblem | Magic 85 | More magic damage for each piece of light armour you wear, more magic critical chance, a chance to keep runes. With any three pieces of light armour, magic critical hits show a sunbeam | Nearly useless without mage armour |
 | Twisted Bow | Hunter Stagbow | Twisted Limb | Ranged 85 | More ranged damage, critical chance and weak point damage. More damage to Elites, Mythics and bosses | Nothing extra against normal and Enchanted enemies |
 | Dinh's Bulwark | Black Shield | Dinh's Plate | Attack, Ranged or Magic 85 | More defence, less damage taken, cheaper blocking. A parry throws back nearby enemies, and the ones in front stagger and take damage | You are slower and carry less |
 
-An armour set's own effect only works while all three pieces are worn.
+An armour set's own effect only works while all three pieces are worn. The percentages in the table are at full strength.
+
+**Killing Draw.** The Zaryte Crossbow's burst does 25% of the weak-point hit at full strength, growing with your Ranged level from 15% at level 70. It can happen at most once every 2 seconds. Critical hits alone don't set it off. If the burst finishes the enemy you shot, that kill counts as yours. *In 0.8.0 (solo and hosts); Planned for guests and servers* Killing Draw works when you play alone and when you host co-op; friends who join you, and players on dedicated servers, are planned to get it with full co-op.
 
 ### Whispers from the forge
 

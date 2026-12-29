@@ -4,6 +4,8 @@
 
 Luck picks your affix. Catalysts are bonuses you choose yourself. You collect them, then add them to gear when you ascend it at the Mystic Forge. They don't take up space in your inventory, so carry as many as you like.
 
+*In 0.8.0* Catalysts are in the current build. Before the Strange Gem wakes, only the sources listed under [Before the Strange Gem wakes](#before-the-strange-gem-wakes) give them.
+
 ## Where catalysts come from
 
 Fight, fish, cook or mine your way to a collection. Even a peaceful afternoon by the water can pay off.
@@ -14,7 +16,13 @@ Fight, fish, cook or mine your way to a collection. Even a peaceful afternoon by
 - **Bosses.** Every boss kill gives one regular catalyst, and bosses are the main source of Megarare pieces.
 - **Marks of grace.** Finishing an Agility course gives 3 marks for gold, 2 for silver or 1 for bronze. Spend 15 on an Agility catalyst or 90 on the Graceful Thread, from the **Catalysts** or **Megarares** page.
 
+### Before the Strange Gem wakes
+
+Skills, skill milestones (including Attack, Ranged and Magic) and Agility courses can give catalysts before the [Strange Gem](strange-gem.md) wakes. You can also find the Graceful Thread through Agility. A plain notice tells you what you got, and that's all the explanation you'll get for now. Whatever you collect is kept for you. Enemies and bosses don't give extra mod rewards yet, and you can't open the menu or spend marks of grace until the gem wakes. Nothing you've already earned is paid out again when it wakes: it's yours already.
+
 ## Using catalysts at the Mystic Forge
+
+The Affix Ascension panel at the Mystic Forge appears when the Strange Gem wakes. Until then, the game's own forge works as normal.
 
 Take your time choosing. Nothing is committed until you ascend.
 
@@ -53,7 +61,7 @@ A few examples:
 - **Last Stand:** personal space, enforced. On armour, below 25% health, a blast around you staggers nearby enemies. Ready again after 2 minutes.
 - **Smite:** a thunderous objection to being hit. On a shield, blocks and parries can strike the nearest enemy within 6 metres with lightning.
 
-The menu shows what each catalyst does on each kind of item, if you'd like a look before you commit the whole hoard.
+The menu shows what each catalyst does on each kind of item once you click the eye button on the **Strange Gem** tab, if you'd like a look before you commit the whole hoard.
 
 ### Whispers from the forge
 

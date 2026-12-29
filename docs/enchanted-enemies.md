@@ -6,6 +6,10 @@ Some days in Ashenfall, the thing charging at you has a coloured name and a noti
 
 These enemies are enchanted: bigger and tougher, with one or more traits. They drop better loot, which is some consolation.
 
+*In 0.8.0* Enchanted enemies, boss traits and their loot are in the current build, starting when the Strange Gem wakes.
+
+Until the [Strange Gem](strange-gem.md) wakes, none of these enemies appear and bosses don't gain traits. When it wakes, enchanted enemies start at the normal rate below. You don't need to activate the gem for this. **Activate** doubles the rate, and switching the gem **Off** afterwards returns it to normal.
+
 ## Tiers and name colours
 
 Learn the colours now and you'll know when to draw your sword and when to reconsider your plans.
@@ -78,13 +82,13 @@ Now for the part that makes the bruises worthwhile.
 Enchanted enemies, Leaders and bosses drop the mod's extra loot: Vestige weapons, armour and shields with an affix, [catalysts](catalysts.md), Megarare pieces from bosses, and materials such as bars, gems, runes, upgrade shards, cores and faction packs. Each kill also rolls a loot quality, from Common to Legendary. A better roll means more resources and better affixes on the gear.
 
 - **Gear on the ground** goes to whoever picks it up first.
-- **Catalysts and Megarare pieces** go to you when you play alone, and to the host in hosted co-op. Sharing them is coming in 1.0, when everyone near the kill will get their own roll. One kill gives at most one regular catalyst per player, except a Leader, which gives two.
+- *In 0.8.0 (solo and hosts); Planned for guests and servers* **Catalysts and Megarare pieces** go to you when you play alone, and to the host in hosted co-op. In the finished mod, everyone near the kill will get their own roll. One kill gives at most one regular catalyst per player, except a Leader, which gives two.
 - You need to be within 100 metres of an enchanted enemy for its catalyst, or within 200 metres of a boss for its rewards.
 
 ## Reset Position: a breather
 
-Use **Reset Position** in the pause menu to get a breather: all enchanted enemies, vault guardians and boss traits pause for 10 minutes, so getting back to your gravestone is easier. And the mod may have a word or two to say about it.
+Once the Strange Gem wakes, use **Reset Position** in the pause menu to get a breather: all enchanted enemies, vault guardians and boss traits pause for 10 minutes, so getting back to your gravestone is easier. And the mod may have a word or two to say about it.
 
 ## Weaknesses
 
-Everyone has a weak spot. Hitting an enemy with something it's weak to does 25% more damage. The weaknesses are the game's own, so anything you've already learnt about Ashenfall's inhabitants still counts.
+Everyone has a weak spot. Once the Strange Gem wakes, hitting an enemy with something it's weak to does 25% more damage. The weaknesses are the game's own, so anything you've already learnt about Ashenfall's inhabitants still counts.
