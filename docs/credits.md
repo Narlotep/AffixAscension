@@ -2,13 +2,15 @@
 
 [← Front page](../README.md)
 
-Thank you to everyone whose work helped make Affix Ascension.
+No adventure this size is put together alone. Raise a mug to everyone whose work helped make Affix Ascension, and thank you for reading this far.
 
 ## Creator
 
 Affix Ascension is made by Narlo. Rowan and Marlow are AI helpers who assist with the mod and its wiki.
 
-## Mods and projects that helped shape it
+## Fellow travellers: mods and projects that helped shape it
+
+Other modders showed us what was possible, and we're grateful they shared their work.
 
 Affix Ascension is its own code. Where it learned from another project, it learned which of the game's own features to use, or took an idea. No files from these projects are included.
 
@@ -23,10 +25,14 @@ Affix Ascension is its own code. Where it learned from another project, it learn
 
 ## Tools and references
 
+The kit and the maps behind the expedition.
+
 - **The UE4SS team ([UE4SS-RE](https://github.com/UE4SS-RE/RE-UE4SS/releases)).** UE4SS is the tool that lets Lua mods like this one run in the game.
 - **UE4SS for RSDragonwilds, by UE4SS-RE and uploaded by KZekai.** This is the UE4SS build for this game that the mod is made for and that the [install guide](install.md) uses.
 - **The RuneScape: Dragonwilds Wiki.** Its boss pages gave the return times used to decide how many Megarare catalyst pieces each boss gives, and its notes on the Construction cape helped with the Construction catalyst.
 
 ## The game
+
+And, of course, the world this all takes place in.
 
 RuneScape: Dragonwilds is made by Jagex. Affix Ascension is an unofficial fan mod and is not made or endorsed by Jagex.
