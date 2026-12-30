@@ -30,6 +30,36 @@ Shiny and strong aren't always the same sword. Here's where each kind of gear fi
 
 Each item takes one path for good: catalyse it, or turn it into a Legend on its first ascension. Across your outfit you can mix all three, wearing a Legend in one slot and ordinary or catalysed gear in the others.
 
+## Example builds
+
+Two examples of how the pieces fit together. They're a starting point, not a recipe: neither has been tested in play, and neither is a best-in-slot build. The build you stumble into yourself is the one worth telling people about.
+
+### The Last Laugh
+
+*Some adventurers back away when things get ugly. This one takes it as encouragement.*
+
+Everything in this build is *In 0.8.0*.
+
+- **Playstyle.** A melee bruiser who fights hardest when hurt. You get up close, look for staggered enemies and decide for yourself when a few bruises become too many.
+- **Weapon.** [Dharok's Greataxe](legends.md), a Legend made from Thane's Authority. It needs **Attack 40** and grows stronger as your Attack level rises. It adds melee damage, critical chance and damage to staggered enemies, and hits harder the more health you're missing.
+- **Gear and affixes.** On your other Masterwork and Vestige gear, look for Melee damage, Critical chance and Weak-point damage where they can roll. Defence is a kinder choice if you bruise easily.
+- **Catalyst.** Add **Quakefall** when you make the Legend. A kill makes the ground erupt and stagger nearby enemies, giving the greataxe more staggered targets.
+- **Trade-offs.** The greataxe attacks more slowly, and you can't add more catalysts once it's made. Staying hurt also leaves less room for mistakes.
+- **How it should play.** An enemy drops, the ground erupts under its friends, and your next heavy swing lands on one that's still reeling. You'll want a sit-down afterwards.
+
+### A Polite Distance
+
+*For adventurers who prefer to make their introductions from across the field.*
+
+Everything in this build is *In 0.8.0*.
+
+- **Playstyle.** A careful ranged fighter who stays back, aims for weak points and uses each kill to slow whatever is coming closer.
+- **Weapon.** A regular Masterwork or Vestige ranged weapon. No Legend needed: a regular item holds more catalysts than a Legend and carries no drawback, so with strong catalysts it can hold its own against one. Shiny and strong aren't always the same thing.
+- **Gear and affixes.** Across your gear, look for Ranged damage and Weak-point damage where they can roll, along with Run speed, or Cold or Slow on hit.
+- **Catalysts.** **Precision** for more weak-point damage, **Woodcutting** so your attacks cost less stamina, and **Tidebreaker** so a kill sends out a wave that briefly slows nearby enemies. Fill every slot by your last ascension, because a slot left empty stays empty for good.
+- **Trade-offs.** No Legend's unique powers or special look. Luck picks each affix, and it can't be rerolled. Tidebreaker does nothing until you get a kill, then needs a short pause before it can trigger again.
+- **How it should play.** A well-aimed shot drops the boldest enemy, and the others wade through your wave while you take a few more steps back. Lovely weather for it.
+
 ## Using catalysts at the Mystic Forge
 
 The Affix Ascension panel at the Mystic Forge appears when the Strange Gem wakes. Until then, the game's own forge works as normal.

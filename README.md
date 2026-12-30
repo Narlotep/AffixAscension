@@ -65,7 +65,7 @@ A traveller's handbook for the road ahead, with no ambushes between its pages.
 
 - [Install guide](docs/install.md): installing, updating and removing the mod.
 - [How affixes work](docs/affixes.md): which gear gets an affix, rarity, and who can use a bonus.
-- [Catalysts](docs/catalysts.md): where catalysts come from and how to use them.
+- [Catalysts](docs/catalysts.md): where catalysts come from and how to use them, with [example builds](docs/catalysts.md#example-builds).
 - [Legends](docs/legends.md): all 17 Legends and what they do.
 - [Enchanted enemies and bosses](docs/enchanted-enemies.md): tiers, traits, special encounters and loot.
 - [The Strange Gem](docs/strange-gem.md): a small stone with very little to say for itself.
