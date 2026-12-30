@@ -10,7 +10,7 @@ Look beside the day/night clock for the Strange Gem. The start of your adventure
 
 ## I haven't had a drop in ages. Is something broken?
 
-Probably not. Legend pieces and whole catalysts are rare on purpose. Some rewards always come, though: every boss kill gives a regular catalyst, a Mythic always drops one, and a long run of skilling without one ends with a guaranteed catalyst. If one of those doesn't arrive, that's worth reporting. See [Reporting a problem](#reporting-a-problem).
+Probably not. Legend pieces and whole catalysts are rare on purpose. Some rewards always come, though: a long run of skilling without one ends with a guaranteed catalyst, and once the Strange Gem wakes, every boss kill gives a regular catalyst and a Mythic always drops one. If one of those doesn't arrive, that's worth reporting. See [Reporting a problem](#reporting-a-problem).
 
 ## Which platforms does the mod support?
 
