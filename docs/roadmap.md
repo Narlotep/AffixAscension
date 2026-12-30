@@ -12,7 +12,7 @@ This page shows what's still left to build for the finished mod and how far alon
 
 ## Next: co-op and dedicated servers
 
-*In 0.8.0 (hosts); Planned for guests and dedicated servers* Hosted co-op works for the host today: friends who join face the host's enchanted enemies and boss traits. Multiplayer comes first on the road ahead. The plan is for every friend in the party to get their own share of the adventure:
+*In 0.8.0 (hosts); Planned for guests and dedicated servers* Hosted co-op works for the host today: friends who join face the host's enchanted enemies and boss traits. Multiplayer is one of the biggest steps on the road ahead. The plan is for every friend in the party to get their own share of the adventure:
 
 - *Planned* Each player will have their own bonuses, catalysts and Legends, and use the Mystic Forge for their own gear.
 - *Planned* Everyone near a kill will roll their own catalysts and Legend pieces.
