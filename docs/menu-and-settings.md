@@ -61,9 +61,4 @@ This is where the interesting decisions happen. Once the Strange Gem wakes, putt
 
 ## Controller support
 
-*Planned* Controller support is part of the finished mod, for adventurers who refuse to leave the sofa; until then, the menu and the Mystic Forge panel are used with the keyboard and mouse.
-
-These are the controls planned for when it arrives:
-
-- Opening the menu from the Strange Gem, and pressing **B** to close it.
-- At the Mystic Forge, press a thumbstick to switch into the Affix Ascension panel.
+*Planned* With a controller, open your inventory and steer the highlight over to the Strange Gem; the Mystic Forge panel is just a nudge away from the game's Ascend screen. Until then, you'll need the keyboard and mouse, so the sofa can wait a little longer.
