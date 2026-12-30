@@ -22,7 +22,7 @@ Power Level is the level of an enemy or, for loot, of a piece of gear.
 | Elite | Amber | 2 | Tougher than Enchanted | 4 |
 | Mythic | Magenta | 3 | Toughest of the three | 7 |
 
-A Leader's name is gold, a boss with a trait is scarlet, and the Loot Goblin is emerald green. Each trait is listed under the name in its own colour.
+A Leader's name is gold, a boss with a trait is scarlet, and the Goblin Impling is emerald green. Each trait is listed under the name in its own colour.
 
 ## How often they appear
 
@@ -62,10 +62,10 @@ Some bosses get one trait, shown under their health bar. These bosses give more 
 | Commander | Calls for help as it loses health. The enemies it calls drop nothing |
 | Volatile | The ground explodes, under it and under you. Move when you see the mark |
 
-## Leaders, the Loot Goblin and ambushes
+## Leaders, the Goblin Impling and ambushes
 
 - **Leaders.** A Leader never travels alone. Rarely, an Elite or Mythic enemy is a Leader, which keeps its tier and brings a pack made up of normal enemies of its kind, plus an Enchanted one. Leaders always drop gear and two catalysts.
-- **The Loot Goblin.** A rare, tiny, very fast emerald green goblin. It stands its ground and fights back with quick, weak hits instead of running away. Beat the little menace to find out what it's carrying.
+- **The Goblin Impling.** A rare, tiny, very fast emerald green goblin. It stands its ground and fights back with quick, weak hits instead of running away. Beat the little menace to find out what it's carrying.
 - **Anima Vent ambushes.** Runecrafting Anima Vents sometimes bite back with a pack of Enchanted or Elite enemies when you use them. There's a pause between ambushes, so they don't follow straight on from each other.
 
 ## Loot

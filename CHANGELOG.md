@@ -36,21 +36,21 @@ This test build was the first with co-op.
 ## 0.7.15 (Beta), 27 December 2026
 
 - **Strange Gem.** No longer such a fussy sleeper: it now wakes more reliably.
-- **Combat fixes.** A single hit no longer triggers Ahrim's or the Loot Goblin's damage refunds twice. Short bonuses on the same stat add up, and Smite strikes the nearest enemy within 6 metres and shows its lightning there.
+- **Combat fixes.** A single hit no longer triggers Ahrim's or the Goblin Impling's damage refunds twice. Short bonuses on the same stat add up, and Smite strikes the nearest enemy within 6 metres and shows its lightning there.
 - **Boss traits.** A boss shows its trait under its health bar.
 - **After death.** Effects from worn gear start again when you come back.
 - **Looks and screens.** All 17 Legends have their own look, the Catalysts page lists all 31 catalysts, and several screens are clearer.
 
 ## 0.7.14 (Beta), 27 December 2026
 
-- **Loot Goblin.** Chasing it became a little less hopeless.
+- **Goblin Impling.** Chasing it became a little less hopeless.
 - **Raid packs** were removed.
 
 ## 0.7.13 (Beta), 26 December 2026
 
 - **42 affixes with rarity**, giving gear a few more ways to surprise you, including Bleed, Cold, Poison or Slow on hit, and stamina on a kill.
 - **Limits** on stamina savings and status effects.
-- **Loot Goblin** added, to the delight of pursuers. Enchanted enemies in starter areas now have limits.
+- **Goblin Impling** added, to the delight of pursuers. Enchanted enemies in starter areas now have limits.
 
 ## 0.7.12 (Beta), 26 December 2026
 
