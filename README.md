@@ -8,7 +8,7 @@
 
 *A RuneScape: Dragonwilds mod by Narlo*
 
-Affix Ascension is a fan-made expansion for RuneScape: Dragonwilds, built on the vanilla game, not over it. It's for anyone who reached the end of Ashenfall and wasn't quite ready to leave. The world you finished isn't finished with you.
+Affix Ascension is a fan-made mod for RuneScape: Dragonwilds, made by a few friends who love this game a little too much. We fell for its slow early days: wandering, learning as we went, never buried in options. Then we reached the end of Ashenfall and weren't quite ready to leave. So we built on the vanilla game, not over it, keeping that gentle start and saving the surprises for when you're ready. The world you finished isn't finished with you.
 
 Seek out gear with rare bonuses, forge famous RuneScape items, and take on tougher enchanted enemies that drop better loot. The finished mod is designed for playing alone, hosting a world for friends, joining a friend's world or playing on a dedicated server.
 
