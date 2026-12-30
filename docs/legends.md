@@ -55,6 +55,8 @@ Choose your Legend below, and read the last column before you fall in love. The 
 
 An armour set's own effect only works while all three pieces are worn.
 
+**Graceful, reworked.** *Planned* Graceful will fit any armour piece of any weight and take that piece's name: Graceful Hood, Graceful Top, Graceful Legs and so on. Only one Graceful piece works at a time, so choose where it earns its keep. It keeps its light feet and learns a few new tricks: your stamina comes back faster, a landing from a height hits harder the further you fell, and after a dodge or an air dash your next attack, with any weapon, comes faster and stronger. The piece still gives up almost all of its defence, which stings a lot more on plate than on cloth.
+
 **Killing Draw.** The Zaryte Crossbow's burst does part of the weak-point hit's damage, and it grows stronger with your Ranged level. There is a short pause before it can happen again. Critical hits alone don't set it off. If the burst finishes the enemy you shot, that kill counts as yours. *In 0.8.0 (solo and hosts); Planned for guests and servers* Killing Draw works when you play alone and when you host co-op. Friends who join you and players on dedicated servers will get it with full co-op.
 
 ### Whispers from the forge
@@ -62,7 +64,7 @@ An armour set's own effect only works while all three pieces are worn.
 - **Trident of the Swamp:** *Swamp not included. Smell included.*
 - **Fighter Torso:** *A dragon's horn, and a lot of shouting.*
 - **Dharok's Greataxe:** *One health. Big numbers. No regrets.*
-- **Graceful Legs:** *Featherfalling V. The ground is more of a suggestion.*
+- **Graceful Legs:** *Built for running on rooftops. The ground is more of a suggestion.*
 - **Voidwaker:** *Korasi's lawyers have been notified.*
 - **Elysian Spirit Shield:** *Costs a bank. Saves a life. Fair trade.*
 - **Zaryte Crossbow:** *Weak spot found. Please hold still.*
