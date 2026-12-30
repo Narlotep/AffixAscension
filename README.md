@@ -8,7 +8,7 @@
 
 *A RuneScape: Dragonwilds mod by Narlo*
 
-Somewhere in Ashenfall, a tiny Loot Goblin is picking a fight over something you want. Affix Ascension turns Masterwork and Vestige gear into a gamble, skill levels into rewards, and some of the things trying to kill you into something much worse, and much more worth killing.
+Affix Ascension is a fan-made expansion for RuneScape: Dragonwilds, built on the vanilla game, not over it. It's for anyone who reached the end of Ashenfall and wasn't quite ready to leave. The world you finished isn't finished with you.
 
 Seek out gear with rare bonuses, forge famous RuneScape items, and take on tougher enchanted enemies that drop better loot. The finished mod is designed for playing alone, hosting a world for friends, joining a friend's world or playing on a dedicated server.
 
@@ -18,9 +18,15 @@ Seek out gear with rare bonuses, forge famous RuneScape items, and take on tough
 
 ## Why this mod exists
 
-**Build on the vanilla experience; do not displace it. Extend the reasons to play rather than replacing the game players came to enjoy.**
+Dragonwilds has extreme potential, and this mod is some fans' attempt to reach for it.
 
-Picture Skyrim's sense of discovery, Old School RuneScape's earned progression and the Diablo II drop that makes your heart skip. Dragonwilds is a lovely place for that daydream, and after the last dragon falls, you may still wish the adventure had another chapter.
+**Early game.** It plays like the game you know. Maybe a dull stone sits by the clock. A catalyst turns up in your pack after a long day's fishing. Nothing asks for your attention, which is exactly when you should start listening.
+
+**Mid game.** At the right moment, something stirs. The wilds grow teeth, the Mystic Forge has more to offer, and gear starts arriving with opinions of its own.
+
+**Late game.** Legends worth chasing, Leaders worth tracking down and, *Planned*, repeatable challenges built on the late game you already know. Your kit becomes the story of your run.
+
+It isn't a numbers race, and it isn't another game wearing a Dragonwilds hat. It's more reasons to explore, experiment, chase and return.
 
 Affix Ascension aims to **make every drop matter**: give exploration a reason, progression a consequence and equipment an identity.
 
