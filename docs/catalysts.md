@@ -18,7 +18,7 @@ Fight, fish, cook or mine your way to a collection. Even a peaceful afternoon by
 
 ### Before the Strange Gem wakes
 
-Skills, skill milestones (including Attack, Ranged and Magic) and Agility courses can give catalysts before the [Strange Gem](strange-gem.md) wakes. You can also find the Graceful Thread through Agility. A plain notice tells you what you got, and that's all the explanation you'll get for now. You keep everything you collect, including after the gem wakes, but you won't receive those rewards a second time. Until the gem wakes, enemies and bosses don't give extra mod rewards, and you can't open the menu or spend marks of grace.
+Skills, skill milestones (including Attack, Ranged and Magic) and Agility courses can give catalysts before the [Strange Gem](strange-gem.md) wakes. Agility can also, rarely, hand you the Graceful Thread for free. A plain notice tells you what you got, and that's all the explanation you'll get for now. You keep everything you collect, including after the gem wakes, but you won't receive those rewards a second time. Until the gem wakes, enemies and bosses don't give extra mod rewards, and you can't open the menu or spend marks of grace.
 
 ## How your gear fits together
 
