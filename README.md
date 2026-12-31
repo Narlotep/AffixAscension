@@ -15,7 +15,7 @@ Seek out gear with rare bonuses, forge famous RuneScape items, and take on encha
 
 ## Why this mod exists
 
-Dragonwilds has extreme potential, and this mod is some fans' attempt to reach for it.
+Dragonwilds has extreme potential, and this mod is an attempt to reach for it.
 
 **Early game.** It plays like the game you know. Maybe a dull stone sits by the clock. A catalyst turns up in your pack after a long day's fishing. Nothing asks for your attention, which is exactly when you should start listening.
 
