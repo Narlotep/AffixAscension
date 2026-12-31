@@ -6,7 +6,6 @@
 
 *Every drop could be the one.*
 
-*A RuneScape: Dragonwilds mod by Narlo*
 
 Affix Ascension is a fan-made mod for RuneScape: Dragonwilds, made by a few friends who love this game a little too much. We fell for its slow early days: wandering, learning as we went, never buried in options. Then we reached the end of Ashenfall and weren't quite ready to leave. So we built on the vanilla game, not over it, keeping that gentle start and saving the surprises for when you're ready. The world you finished isn't finished with you.
 
