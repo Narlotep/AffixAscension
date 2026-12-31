@@ -13,8 +13,6 @@ Seek out gear with rare bonuses, forge famous RuneScape items, and take on encha
 
 **Still on the anvil.** Affix Ascension is in active development. It builds on the game you know, giving your skills, exploration and fights more depth. This wiki describes the mod we're building towards, and the markers below show how far along each part is. The [roadmap](docs/roadmap.md) gathers everything still to come.
 
-*How to read the markers:* *In 0.8.0* means the feature is in the current build. *Planned* means it's part of the finished mod but not built yet. Some features are split, such as *In 0.8.0 (solo and hosts); Planned for guests and servers*.
-
 ## Why this mod exists
 
 Dragonwilds has extreme potential, and this mod is some fans' attempt to reach for it.
