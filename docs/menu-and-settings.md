@@ -57,7 +57,7 @@ Prefer a sky full of sparks or a quiet view of the wilderness? These are your ow
 
 ## The Mystic Forge panel
 
-This is where the interesting decisions happen. Once the Strange Gem wakes, putting an item in the Mystic Forge opens the Affix Ascension panel beside the game's own Ascend screen. The panel lists your catalysts that fit the item, plus any Legend you can make from it. See [Catalysts](catalysts.md) and [Legends](legends.md).
+Once the Strange Gem wakes, putting an item in the Mystic Forge opens the Affix Ascension panel beside the game's own Ascend screen. The panel lists your catalysts that fit the item, plus any Legend you can make from it. See [Catalysts](catalysts.md) and [Legends](legends.md).
 
 ## Controller support
 
