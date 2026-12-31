@@ -2,7 +2,7 @@
 
 [← Front page](../README.md)
 
-Luck picks your affix. Catalysts are bonuses you choose yourself. You collect them, then add them to gear when you ascend it at the Mystic Forge. They don't take up space in your inventory, so carry as many as you like.
+Affixes are down to luck. Catalysts are bonuses you choose yourself. You collect them, then add them to gear when you ascend it at the Mystic Forge. They don't take up space in your inventory, so carry as many as you like.
 
 *In 0.8.0* Catalysts are in the current build. Before the Strange Gem wakes, only the sources listed under [Before the Strange Gem wakes](#before-the-strange-gem-wakes) give them.
 
@@ -22,7 +22,7 @@ Skills, skill milestones (including Attack, Ranged and Magic) and Agility course
 
 ## How your gear fits together
 
-Shiny and strong aren't always the same sword. Here's where each kind of gear fits.
+The shiniest piece of gear isn't always the strongest. Here's where each kind fits.
 
 - *In 0.8.0* **Ordinary gear** is what you craft or find, used as it is. Masterwork and Vestige gear can carry one random [affix](affixes.md), picked by luck. If you might turn a piece into a Legend later, leave it unascended.
 - *In 0.8.0* **Catalysed gear** is ordinary gear with bonuses you choose yourself, added as you ascend it. A regular item has room for more catalysts than a Legend and doesn't come with a Legend's drawback. With catalysts that work well together, it can sometimes beat a Legend.
@@ -54,7 +54,7 @@ Everything in this build is *In 0.8.0*.
 Everything in this build is *In 0.8.0*.
 
 - **Playstyle.** A careful ranged fighter who stays back, aims for weak points and uses each kill to slow whatever is coming closer.
-- **Weapon.** A regular Masterwork or Vestige ranged weapon. No Legend needed: a regular item holds more catalysts than a Legend and carries no drawback, so with strong catalysts it can hold its own against one. Shiny and strong aren't always the same thing.
+- **Weapon.** A regular Masterwork or Vestige ranged weapon. No Legend needed: a regular item holds more catalysts than a Legend and carries no drawback, so with strong catalysts it can hold its own against one.
 - **Gear and affixes.** Across your gear, look for Ranged damage and Weak-point damage where they can roll, along with Run speed, or Cold or Slow on hit.
 - **Catalysts.** **Precision** for more weak-point damage, **Woodcutting** so your attacks cost less stamina, and **Tidebreaker** so a kill sends out a wave that briefly slows nearby enemies. Fill every slot by your last ascension, because a slot left empty stays empty for good.
 - **Trade-offs.** No Legend's unique powers or special look. Luck picks each affix, and it can't be rerolled. Tidebreaker does nothing until you get a kill, then needs a short pause before it can trigger again.
