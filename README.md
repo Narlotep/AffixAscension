@@ -51,7 +51,7 @@ Affix Ascension aims to **make every drop matter**: give exploration a reason, p
 
 - The Dormant Strange Gem sits beside the day/night clock.
 - Training skills, reaching skill milestones and finishing Agility courses can still earn catalysts. A short notice tells you what you got.
-- Masterwork and Vestige gear you craft gets a random bonus of the kind a skill catalyst could give it.
+- Masterwork and Vestige gear you craft gets a random skill catalyst bonus.
 
 It won't stay asleep forever. When the gem wakes, enchanted enemies start appearing at the normal rate, and the rest of the mod opens up.
 
