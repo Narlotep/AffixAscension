@@ -2,7 +2,7 @@
 
 [← Front page](../README.md)
 
-No adventure this size is put together alone. Raise a mug to everyone whose work helped make Affix Ascension, and thank you for reading this far.
+We didn't make this on our own. Thank you to everyone whose work helped along the way.
 
 ## Creator
 
@@ -25,14 +25,12 @@ Affix Ascension is its own code. Where we learnt from another project, we took a
 
 ## Tools and references
 
-The kit and the maps behind the adventure.
+The tools and references we leant on while building the mod.
 
 - **The UE4SS team ([UE4SS-RE](https://github.com/UE4SS-RE/RE-UE4SS/releases)).** UE4SS is the tool that lets Lua mods like this one run in the game.
 - **UE4SS for RSDragonwilds, by UE4SS-RE and uploaded by KZekai.** This is the UE4SS build for this game that the mod is made for and that the [install guide](install.md) uses.
 - **The RuneScape: Dragonwilds Wiki.** Its boss pages explained how soon or how easily each boss can be fought again, through respawns, summons or raids. That helped decide how many Legend catalyst pieces each boss gives. Its notes on the Construction cape helped with the Construction catalyst.
 
 ## The game
-
-And, of course, the world this all takes place in.
 
 RuneScape: Dragonwilds is made by Jagex. Affix Ascension is an unofficial fan mod and is not made or endorsed by Jagex.
