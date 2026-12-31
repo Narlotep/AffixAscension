@@ -6,7 +6,6 @@
 
 *Every drop could be the one.*
 
-
 Affix Ascension is a fan-made mod for RuneScape: Dragonwilds, made by a few friends who love this game a little too much. We fell for its slow early days: wandering, learning as we went, never buried in options. Then we reached the end of Ashenfall and weren't quite ready to leave. So we built on the vanilla game, not over it, keeping that gentle start and saving the surprises for when you're ready. The world you finished isn't finished with you.
 
 Seek out gear with rare bonuses, forge famous RuneScape items, and take on enchanted enemies with tricks of their own. The finished mod is designed for playing alone, hosting a world for friends, joining a friend's world or playing on a dedicated server.
@@ -25,11 +24,11 @@ Dragonwilds has extreme potential, and this mod is an attempt to reach for it.
 
 It isn't a numbers race, and it isn't another game wearing a Dragonwilds hat. It's more reasons to explore, experiment, chase and return.
 
-Affix Ascension aims to **make every drop matter**: give exploration a reason, progression a consequence and equipment an identity.
+Affix Ascension aims to **make every drop matter**, so a trip out into Ashenfall is worth the walk and the gear you bring home says something about how you play.
 
 - We aren't trying to give players homework. We're trying to give them a reason to play another round.
-- Complexity should live beneath the experience, not on top of it.
-- Mystery should reward curiosity. Rarity should create identity. Discovery should create stories.
+- The fiddly parts stay behind the scenes, so playing stays simple.
+- If you're curious enough to poke around, there's something to find, and a rare drop is worth telling someone about.
 
 *Make every journey worth taking.*
 
