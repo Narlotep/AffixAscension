@@ -11,7 +11,7 @@ Affix Ascension is a fan-made mod for RuneScape: Dragonwilds, made by a few frie
 
 Seek out gear with rare bonuses, forge famous RuneScape items, and take on enchanted enemies with tricks of their own. The finished mod is designed for playing alone, hosting a world for friends, joining a friend's world or playing on a dedicated server.
 
-**Still on the anvil.** Affix Ascension is in active development. It builds on the game you know, giving your skills, exploration and fights more depth. This wiki describes the mod we're building towards, and the markers below show how far along each part is. The current version, **0.8.0**, is a test build fresh from the forge and is untested in game. Version 1.0 has no release date yet. The [roadmap](docs/roadmap.md) gathers everything still to come.
+**Still on the anvil.** Affix Ascension is in active development. It builds on the game you know, giving your skills, exploration and fights more depth. This wiki describes the mod we're building towards, and the markers below show how far along each part is. The [roadmap](docs/roadmap.md) gathers everything still to come.
 
 *How to read the markers:* *In 0.8.0* means the feature is in the current build. *Planned* means it's part of the finished mod but not built yet. Some features are split, such as *In 0.8.0 (solo and hosts); Planned for guests and servers*.
 
