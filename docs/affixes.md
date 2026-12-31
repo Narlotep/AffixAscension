@@ -43,7 +43,7 @@ Stacking bonuses has a ceiling. There's a limit to how much hero you can fit int
 
 ## Permanent, and tied to one character
 
-Check the item before you put it on, and settle any generous impulses first.
+Check the item before you put it on, and think twice before you give it away.
 
 - Bonuses can't be rerolled, removed or replaced. Whatever you roll, that's the story you tell.
 - Not your roll? Craft another. Every new piece rolls fresh.
