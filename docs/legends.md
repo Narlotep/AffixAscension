@@ -10,7 +10,7 @@ Legends are famous RuneScape items you can make from one specific piece of gear.
 
 ## Making a Legend
 
-Hold back the piece of gear you've chosen and bring it to the Mystic Forge untouched. Legends don't like being built on someone else's half-finished work.
+Keep the piece of gear you've chosen safe, and bring it to the Mystic Forge untouched. Legends don't like being built on someone else's half-finished work.
 
 1. Find the Legend's own catalyst. Most come from bosses, as pieces. **50 pieces make one catalyst**, and a boss can rarely drop the whole catalyst at once. For a three-piece armour set, you only need to collect 50 pieces once: they give a catalyst for each piece, and so does a rare whole-catalyst drop. The Graceful Thread comes from Agility.
 2. Get the matching normal item, and don't ascend it yet.
