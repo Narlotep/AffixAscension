@@ -12,9 +12,9 @@ Click the Strange Gem and you might get some excellent advice, or nothing at all
 
 It won't stay asleep forever. When it wakes, enchanted enemies start to appear at the normal rate, whether you activate it or not.
 
-Waking is the gem's doing. Making the world busier is yours: **Activate** makes enchanted enemies appear more often, and you can switch that off again.
+Waking is the gem's doing. Making the world busier is yours.
 
-When the gem wakes, enchanted enemies start to appear at the normal rate. Open your inventory and click the gem to visit the **Strange Gem** tab, the first page of the Affix Ascension menu. **Activate** makes enchanted enemies appear more often. After that, switch the gem **Off** for the normal amount or **On** again when you feel brave. See [Menu and settings](menu-and-settings.md#the-strange-gem-tab).
+Open your inventory and click the gem to visit the **Strange Gem** tab, the first page of the Affix Ascension menu. **Activate** makes enchanted enemies appear more often. After that, switch the gem **Off** for the normal amount or **On** again when you feel brave. See [Menu and settings](menu-and-settings.md#the-strange-gem-tab).
 
 During the breather after [Reset Position](enchanted-enemies.md#reset-position-a-breather), the top right of the menu shows the time left.
 
