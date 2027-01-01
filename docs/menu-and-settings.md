@@ -14,7 +14,7 @@ Click the Strange Gem and you might get some excellent advice, or nothing at all
 
 - Once the gem wakes, open your inventory and click the Strange Gem beside the day/night clock. The menu opens on the **Strange Gem** tab. If the mod has a ["Which bonus?"](faq-and-known-issues.md#the-mod-asks-which-bonus) question for you, that question comes first.
 - For now, the gem is the only way in. The mod doesn't add a button to the pause menu. *Planned* You'll also be able to open the Strange Gem from the pause menu.
-- Before the gem wakes, holding it in your inventory only gives you a peek. While you play, and on other screens such as the map or crafting, you can see the gem but not click it.
+- Before the gem wakes, clicking it in your inventory only gives you a peek. While you play, and on other screens such as the map or crafting, you can see the gem but not click it.
 - Close it with **Close** at the bottom right. For now, Esc doesn't close it. *Planned* Esc on the keyboard and **B** on a controller will close it.
 
 ## The pages

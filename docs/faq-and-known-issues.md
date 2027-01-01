@@ -30,7 +30,7 @@ The Legend name shows on the item card, the tooltip and the mod's menu. Pickup m
 
 ## Can I reroll an affix or remove a catalyst?
 
-No. Bonuses are permanent. The Mystic Forge doesn't do returns.
+No. Bonuses are permanent.
 
 ## Why don't the bonuses on an item work for me?
 

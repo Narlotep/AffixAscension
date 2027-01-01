@@ -12,7 +12,7 @@ An affix is one small random bonus on a piece of gear. Each item gets at most on
 - **Crafted gear:** when you craft one of these items, it gets an affix. The best possible roll grows with your Artisan level.
 - **Crafted before the [Strange Gem](strange-gem.md) wakes:** the item rolls one of the bonuses a skill catalyst could give it, from the ten gathering and crafting skills, or Barbed (Attack), Precision (Ranged) and Arcane (Magic). You don't need the catalyst, all three catalyst slots stay free, and the bonus stays after the gem wakes.
 - **Crafted after the Strange Gem wakes:** the affix comes from the full set of 42 affixes, described under [Rarity](#rarity).
-- **Dropped gear:** once the Strange Gem wakes, enchanted enemies and bosses can drop Vestige gear with an affix. Tougher enemies drop better gear: Elites give stronger affixes, and Mythics give stronger ones still. Only dropped gear can reach the very best rolls. Power Level is the level the game gives a piece of gear. Power Level 8 enemies drop the same Vestige gear as Power Level 7 enemies.
+- **Dropped gear:** once the Strange Gem wakes, enchanted enemies and bosses can drop Vestige gear with an affix. Tougher enemies drop better gear: Elites give stronger affixes, and Mythics give stronger ones still. Only dropped gear can reach the very best rolls.
 - Plain gear, tools, ammunition and jewellery don't get affixes.
 
 ## Rarity
