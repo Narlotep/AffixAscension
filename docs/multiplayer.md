@@ -6,6 +6,8 @@ Adventuring is more fun with friends, especially when it's one of them drawing t
 
 *In 0.8.0 (hosts); Planned for guests and dedicated servers* You can play with friends in a world you host. A hosted world switches to co-op automatically when a friend joins, without restarting the game, and friends see the host's enchanted enemies and boss traits. The dedicated server downloads are not for use yet. *Planned* Dedicated servers will have everything solo play has, including the Strange Gem, and will use the same download as players. We'll add server installation steps when they're supported; see the [install guide](install.md#dedicated-servers).
 
+For now, everyone in the world should install the mod. Co-op rewards arrive in a later version.
+
 ## Your own gear and progress
 
 The host keeps their own bonuses and gets the catalysts and Legend pieces from enchanted enemies and bosses. Friends who join a hosted world face the same enchanted enemies, but the mod doesn't yet give them their own co-op bonuses or loot.

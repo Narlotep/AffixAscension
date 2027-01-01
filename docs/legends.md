@@ -19,7 +19,7 @@ The forge warns you before a first ascension if that ascension would stop you fr
 
 ## How strong they are
 
-- Each Legend needs the skill level in the table below. It's weaker at that level and reaches full strength at level 99. Its bonuses are always the same.
+- Each Legend needs the skill level in the table below. It's weaker at that level and grows to full strength at level 99. Every copy of a Legend has the same bonuses, with no random roll.
 - You can't add any more catalysts to a finished Legend, and ascending it again only raises its power.
 - Legends are meant to be iconic, not always the best. A regular item with three strong catalysts can sometimes beat a Legend.
 - Only Legends have a special look: either a glow on the item or particles around you. You can choose which in Settings.
@@ -69,3 +69,8 @@ An armour set's own effect only works while all three pieces are worn.
 - **Emberlight:** *Demons down, lights on.*
 - **Twisted Bow:** *Scales with your opponent's hubris.*
 - **Dinh's Bulwark:** *Stand there. Look intimidating. Occasionally block.*
+- **Karil's Repeater:** *Reloading is for other crossbows.*
+- **Elder Chaos set:** *Dress for the damage you want.*
+- **Venator Bow:** *One arrow, several apologies.*
+- **Sanguinesti Staff:** *Every hit, a small donation.*
+- **Tumeken's Shadow:** *Bring sunscreen.*

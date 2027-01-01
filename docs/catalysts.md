@@ -92,6 +92,7 @@ A few examples:
 - **Fishing:** a bigger special bar on a weapon, or some health back from time to time on armour.
 - **Construction:** free building on armour. Removing a building you placed for free gives no materials back.
 - **Precision:** more weak-point damage, on a weapon or on ranged armour.
+- **Valor:** on a weapon, your special attack recharges faster; on a shield, blocking costs less stamina.
 - **Last Stand:** on armour, when your health is low, a blast around you staggers nearby enemies. It then takes a while to recharge.
 - **Smite:** on a shield, blocks and parries can call lightning down on the nearest enemy, if it's close by.
 
@@ -121,6 +122,10 @@ To see them all in game, click the eye button on the **Strange Gem** tab to see 
 - **Recoil:** *Stop hitting yourself.*
 - **Kinship:** *Sharing is caring. So is shark.*
 - **Last Stand:** *One health is still health.*
+- **Guthan:** *Dug up, dusted off, still swinging.*
+- **Karil:** *The crypt was dark. He still didn't miss.*
+- **Ahrim:** *Old robes, older grudges.*
+- **Smite:** *Block first. Let the sky finish the argument.*
 - **Flamewaker:** *Cloudy, with a chance of meteor.*
 - **Voidstorm:** *Lightning strikes twice. Then again.*
 - **Quakefall:** *Mind the gap.*
