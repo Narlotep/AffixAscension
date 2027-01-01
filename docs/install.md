@@ -49,7 +49,7 @@ The finished location ends like this:
 
 1. Start the game and begin with a fresh character.
 2. Look just to the left of the day/night clock. The Dormant Strange Gem should be there.
-3. Open your inventory, then press and hold the gem. Its picture should change while you hold it and go back when you let go.
+3. Open your inventory and click the gem for a peek.
 
 Before the Strange Gem wakes, clicking it only gives you a peek, and the menu stays closed. That's intended.
 

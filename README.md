@@ -10,7 +10,7 @@ Affix Ascension is a fan-made mod for RuneScape: Dragonwilds, made by a few frie
 
 Seek out gear with rare bonuses, forge famous RuneScape items, and fight enchanted enemies with special traits. The finished mod is designed for playing alone, hosting a world for friends, joining a friend's world or playing on a dedicated server.
 
-**Still in development.** This wiki describes the finished mod we're working towards, so not everything here is in the game yet. The markers below show how far along each part is, and the [roadmap](docs/roadmap.md) lists what's still to come.
+**Still in development.** This wiki describes the finished mod we're working towards, so not everything here is in the game yet. The markers below show how far along each part is, and the [roadmap](docs/roadmap.md) explains them and lists what's still to come.
 
 ## Why this mod exists
 
@@ -35,7 +35,7 @@ We don't want to turn Dragonwilds into a different game or a race for bigger num
 - *In 0.8.0* **Legends.** Turn gear into one of 17 famous items, such as the Venator Bow, Karil's Repeater or the Torva set. Each has its own powers and a drawback. [Legends](docs/legends.md)
 - *Planned* **Another Legend.** One more famous item is on its way, for a later update.
 - *In 0.8.0* **Enchanted enemies.** Some enemies and bosses become tougher and gain special traits. Leaders bring a pack with them, using a Runecrafting Anima Vent can trigger an ambush, and there's a rare Goblin Impling to find. [Enchanted enemies and bosses](docs/enchanted-enemies.md)
-- *In 0.8.0 (solo and hosts); Planned for guests and dedicated servers* **The Strange Gem.** A small stone that sits beside the day/night clock from the start. Hold it while your inventory is open for a peek. It won't stay asleep forever. When it wakes, enchanted enemies start to appear, and you can choose to make them appear more often. [The Strange Gem](docs/strange-gem.md)
+- *In 0.8.0 (solo and hosts); Planned for guests and dedicated servers* **The Strange Gem.** A small stone that sits beside the day/night clock from the start. Click it while your inventory is open for a peek. It won't stay asleep forever. When it wakes, enchanted enemies start to appear, and you can choose to make them appear more often. [The Strange Gem](docs/strange-gem.md)
 - *In 0.8.0* **Combat changes.** Once the Strange Gem wakes, hitting an enemy's weakness does more damage, and you can use basic staff attacks while running.
 - *In 0.8.0 (hosts); Planned for guests and dedicated servers* **Playing together.** Host a world for friends, and they'll face the same enchanted enemies as you. In the finished mod, every player keeps their own gear, progress and Strange Gem, and carries them between worlds. [Multiplayer](docs/multiplayer.md)
 - *Planned* **More ways to play.** PC Game Pass, controller support and PvP are all planned for 1.0. [Roadmap](docs/roadmap.md)
@@ -53,8 +53,8 @@ When the gem wakes, enchanted enemies start appearing at the normal rate, and th
 ## Getting started
 
 1. The mod will be available on its CurseForge page, which is not yet live. See the [install guide](docs/install.md) for how to install it by hand.
-2. *In 0.8.0* Start a **fresh character**: 0.8.0 uses a new save format and doesn't carry over bonuses from earlier versions. Look beside the day/night clock for the Strange Gem. While it's Dormant, open your inventory and hold the gem for a peek.
-3. Once the gem wakes, open your inventory and click the gem to open the menu on the **Strange Gem** tab. The gem is the only way in.
+2. *In 0.8.0* Start a **fresh character**: 0.8.0 uses a new save format and doesn't carry over bonuses from earlier versions. Look beside the day/night clock for the Strange Gem. While it's Dormant, open your inventory and click the gem for a peek.
+3. Once the gem wakes, open your inventory and click the gem to open the menu on the **Strange Gem** tab. For now, the gem is the only way in.
 4. Close the menu with **Close** at the bottom right. For now, Esc doesn't close it. *Planned* Esc on the keyboard and **B** on a controller will close it.
 
 ## Guides

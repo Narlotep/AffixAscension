@@ -6,7 +6,7 @@ Something in Ashenfall is watching. You'll know when it wakes.
 
 *In 0.8.0 (solo and hosts); Planned for guests and dedicated servers* The Strange Gem works in solo play and for co-op hosts. It starts Dormant, wakes later, and can then be **Activated**.
 
-From the start, there's a small gemstone just to the left of the day/night clock. The game won't tell you what it's for, which should make you suspicious. Open your inventory and hold the mouse button on it for a peek.
+From the start, there's a small gemstone just to the left of the day/night clock. The game won't tell you what it's for, which should make you suspicious. Open your inventory and click it for a peek.
 
 Click the Strange Gem and you might get some excellent advice, or nothing at all. At the right time, though, it can change the whole game.
 

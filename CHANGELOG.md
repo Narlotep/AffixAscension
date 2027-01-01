@@ -10,7 +10,7 @@ Version 0.8.0 is a test build and hasn't been tested in game yet.
 
 - **Fresh characters only.** This version uses a new save format. Catalysts and bonuses from earlier versions don't carry over, so start a new character. Your display settings stay as they were. See the [install guide](docs/install.md#5-update-to-a-newer-version).
 - **A quiet start.** The game stays as you know it until the Strange Gem wakes, with three exceptions: the Dormant gem beside the day/night clock, catalysts from training skills and Agility courses, and skill-catalyst bonuses on crafted Masterwork and Vestige gear.
-- **The Strange Gem.** Open your inventory and hold the Dormant gem for a peek; now and then it shows a short message. When it wakes, a one-time banner appears, enchanted enemies begin to appear at the normal rate, and the menu and the Mystic Forge panel open up.
+- **The Strange Gem.** Open your inventory and click the Dormant gem for a peek; now and then it shows a short message. When it wakes, a one-time banner appears, enchanted enemies begin to appear at the normal rate, and the menu and the Mystic Forge panel open up.
 - **A new first menu tab: Strange Gem.** After waking, click the gem in your inventory to open it. **Activate** doubles how often enchanted enemies appear, and afterwards a switch turns that **On** or **Off**. An eye button shows or hides explanations on the Catalysts, Legends and Progress pages; they're hidden to begin with.
 - **Zaryte Crossbow: Killing Draw.** A weak-point hit sets off a burst that hurts several nearby enemies, including the one you shot, for part of that hit's damage, growing stronger with your Ranged level. There is a short pause before it can happen again. Works in solo play and for the player hosting co-op. If the burst finishes the enemy you shot, that kill counts as yours.
 - **Legend balance.**
@@ -21,7 +21,7 @@ Version 0.8.0 is a test build and hasn't been tested in game yet.
   - Tumeken's Shadow shows its sunbeam on magic critical hits only while you wear any three pieces of light armour.
   - Voidwaker's bursts can now finish enemies that were at full health.
 - **Agility medals.** Gold and silver runs now give the proper 3 and 2 marks of grace.
-- **Display and co-op fixes.** The Dormant gem now reliably responds to clicks in the inventory and returns to its usual picture when you let go. Also fixed an error that friends joining a hosted world could get when opening the menu or the pause menu.
+- **Display and co-op fixes.** The Dormant gem now reliably responds to clicks in the inventory. Also fixed an error that friends joining a hosted world could get when opening the menu or the pause menu.
 - **Dedicated servers.** The dedicated server downloads are not for use yet. Don't install them; dedicated server support is planned for 1.0.
 
 ## 0.7.16 (Test build), December 2026
