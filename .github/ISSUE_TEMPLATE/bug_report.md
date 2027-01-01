@@ -6,7 +6,7 @@ labels: bug
 assignees: ""
 ---
 
-Something went awry on your adventure? Tell us what happened below.
+Thanks for reporting a problem. Tell us what happened below.
 
 Issues on this repository are public. Please don't attach your save files, and remove personal details from logs and screenshots before you post them.
 
