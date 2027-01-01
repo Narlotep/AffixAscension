@@ -2,15 +2,15 @@
 
 [← Front page](../README.md)
 
-Before you march into Ashenfall, a short stop at camp. This guide gets the mod into your game and, if you ever want it out, takes it back out again.
+How to install, update and remove the mod.
 
-**Version 0.8.0 (Test build).** *In 0.8.0* These steps install the mod by hand on a **Steam PC**. Please use these steps rather than a mod manager. *Planned* PC Game Pass support is part of the road to 1.0.
+**Version 0.8.0 (Test build).** *In 0.8.0* These steps install the mod by hand on a **Steam PC**. Please use these steps rather than a mod manager. *Planned* PC Game Pass support is planned for 1.0.
 
 > **Check your UE4SS version first.** The mod needs **UE4SS 4.0 or newer**. Other mod authors report that the CurseForge app installs an older UE4SS (3.0.1) for Dragonwilds, which either won't start with the game or runs very slowly. If you use the CurseForge app, install UE4SS by hand as shown in step 2, even if the app says it's already installed.
 
 **Start a fresh character.** Version 0.8.0 uses a new save format. Bonuses, affixes and catalysts from earlier versions don't carry over.
 
-Gather these before you set off:
+You'll need:
 
 - RuneScape: Dragonwilds on Steam for Windows.
 - **UE4SS**, a free tool that lets mods run in the game. The mod was made for **UE4SS for RSDragonwilds 4.0.0-44**.
@@ -47,8 +47,6 @@ The finished location ends like this:
 
 ## 4. Check that it loaded
 
-Time to find out whether the mod came along for the ride.
-
 1. Start the game and begin with a fresh character.
 2. Look just to the left of the day/night clock. The Dormant Strange Gem should be there.
 3. Open your inventory, then press and hold the gem. Its picture should change while you hold it and go back when you let go.
@@ -59,13 +57,11 @@ Once the gem wakes:
 
 1. Open your inventory and click the Strange Gem. The **Affix Ascension** menu should open on the **Strange Gem** tab.
 2. Click the **Settings** tab. The bottom of the page shows **Version 0.8.0**.
-3. Click **Close** at the bottom right to close the menu. Esc does not close it.
+3. Click **Close** at the bottom right to close the menu. For now, Esc does not close it. *Planned* Esc on the keyboard and **B** on a controller will close it.
 
 If the menu doesn't open, see [If something goes wrong](#if-something-goes-wrong).
 
 ## 5. Update to a newer version
-
-Swap out the old folder, and pack for a fresh start.
 
 1. Close the game.
 2. Open the **Mods** folder (Steam **Library**, right-click **RuneScape: Dragonwilds**, **Manage**, **Browse local files**, then **RSDragonwilds**, **Binaries**, **Win64**, **ue4ss**, **Mods**).
@@ -77,8 +73,6 @@ Swap out the old folder, and pack for a fresh start.
 The mod saves your bonuses outside its own folder, so replacing the mod folder keeps your 0.8.0 progress.
 
 ## 6. Remove the mod
-
-Hanging up your sword, or just fancy a trip without the extra company?
 
 1. Close the game.
 2. Open the **Mods** folder and delete the **AffixAscension** folder.
@@ -92,18 +86,18 @@ To remove the mod's saved bonuses and settings completely:
 
 ## Where the mod keeps its bonuses
 
-The mod keeps bonuses, affixes and catalysts in its own file, `AffixAscension_save_4.json`, in `%LOCALAPPDATA%\RSDragonwilds\Saved`. They are not in the game's own save. If you back up, copy or restore your saves, include this file too. If it is deleted, the mod falls back on the backup copy it keeps. Lose both, and the bonuses are gone and the items become normal items.
+The mod keeps bonuses, affixes and catalysts in its own file, `AffixAscension_save_4.json`, in `%LOCALAPPDATA%\RSDragonwilds\Saved`. They are not in the game's own save. If you back up, copy or restore your saves, include this file too. If it's deleted, the mod uses its backup copy. If you lose both, your bonuses are gone for good and the items become normal items.
 
-*In 0.8.0* Each time the mod saves this file, it checks the new copy before putting it in place, and if the file is later found damaged, the mod loads the backup copy it keeps.
+*In 0.8.0* Each time the mod saves this file, it checks the new copy before replacing the old one. If the file is damaged later on, the mod loads its backup copy.
 
 ## Dedicated servers
 
-The dedicated server downloads, `AffixAscensionServer-0.8.0.zip` and `AffixAscensionServer-0.8.0-release.zip`, are not for use yet. Don't install them on a server. *Planned* Dedicated servers will use the same download as players, and their installation steps will arrive with that support.
+The dedicated server downloads, `AffixAscensionServer-0.8.0.zip` and `AffixAscensionServer-0.8.0-release.zip`, are not for use yet. Don't install them on a server. *Planned* Dedicated servers will use the same download as players, and we'll add installation steps when they're supported.
 
 ## If something goes wrong
 
-No need to abandon the adventure yet. Work through these checks.
+Try these first.
 
-- **The menu doesn't open.** Before the Strange Gem wakes, the menu stays closed. Afterwards, open your inventory and click the gem. The menu has no button in the pause menu.
+- **The menu doesn't open.** Before the Strange Gem wakes, the menu stays closed. Afterwards, open your inventory and click the gem. The menu has no button in the pause menu yet.
 - **Check the mod folder.** Make sure **enabled.txt** is directly inside **Mods\AffixAscension**, not inside a second folder.
 - **Check the log.** The mod writes `AffixAscension.log` inside **Mods\AffixAscension**. UE4SS writes `UE4SS.log` inside the **ue4ss** folder. If you report a problem, these logs help. See [Reporting a problem](faq-and-known-issues.md#reporting-a-problem).

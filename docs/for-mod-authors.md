@@ -2,7 +2,7 @@
 
 [← Front page](../README.md)
 
-Welcome behind the curtain, fellow tinkerer. Here's how Affix Ascension is built and which parts of the game it touches, in case our mods meet in the same world.
+Here's how Affix Ascension is built and which parts of the game it changes, so you can check for conflicts with your own mod.
 
 - Affix Ascension is a UE4SS Lua mod. It uses no C++ and no custom game files (no pak files), and it doesn't need RuneSchema.
 - The Steam PC version is made for Steam build 27443598 with UE4SS 4.0.0-44. The unfinished dedicated-server code uses UE4SS 3.0.1.
@@ -12,7 +12,7 @@ Welcome behind the curtain, fellow tinkerer. Here's how Affix Ascension is built
 
 ## Shared game data changed at runtime
 
-If your mod and ours reach for the same levers, this is where you're likely to bump elbows. The prayer duration cap and staff casting while running only change once the Strange Gem wakes.
+These are the places where our mods are most likely to conflict. The prayer duration cap and staff casting while running only change once the Strange Gem wakes.
 
 - **Prayer duration cap.** The maximum prayer duration is raised from 1.0 to 2.0, unless it is already higher.
 - **Staff casting while running.** The 16 basic staff attacks can be used at running speed. Wands are untouched.
@@ -22,11 +22,11 @@ If your mod and ours reach for the same levers, this is where you're likely to b
 
 ## Other mods
 
-*Planned* Compatibility checks and optional links with other mods are part of the road to 1.0.
+*Planned* Compatibility checks and optional support for other mods are planned for 1.0.
 
-There's room in Ashenfall for more than one mod. Affix Ascension is designed to work alongside other mods rather than replace their features.
+Affix Ascension is designed to work alongside other mods rather than replace their features.
 
-The optional connections will add display settings to Mod Menu, show Affix Ascension's enemies on an existing minimap mod, and use LootBeams for its drops. PvP duels will work with Player Duels. Other mod creators can add a page to the menu with **menu.add_page**.
+The optional support will add display settings to Mod Menu, show Affix Ascension's enemies on an existing minimap mod, and use LootBeams for its drops. PvP duels will work with Player Duels. Other mod creators can add a page to the menu with **menu.add_page**.
 
 The menu opens only from the Strange Gem in the inventory, once the gem wakes. It adds no button to the game's pause menu.
 
