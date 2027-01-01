@@ -36,7 +36,7 @@ All of these are *Planned* for 1.0:
 - **PC Game Pass.** Play the mod on PC Game Pass as well as Steam.
 - **Controller support.** Use the menu and the Mystic Forge panel with a controller. We haven't decided whether this or PvP comes first.
 - **PvP.** Use your bonuses in fights between players, with limits, and take the bonuses of gear looted from another player's gravestone. See [Multiplayer](multiplayer.md#pvp).
-- **Other mods.** We'll check that Affix Ascension works with other mods players use alongside it. We'll also add optional support for Mod Menu, LootBeams and an existing minimap.
+- **Other mods.** We'll check that Affix Ascension works with other mods players use alongside it. We'll also add optional support for some popular mods.
 
 ## After the gear is done
 

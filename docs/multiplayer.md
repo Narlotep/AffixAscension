@@ -38,7 +38,7 @@ For now, each player keeps their own display settings, such as labels and effect
 
 *Planned* PvP will be part of the finished mod, so any grudges against your friends will have to wait.
 
-Your bonuses will work against other players in Friendly Fire worlds and in duels with the Player Duels mod. They'll have close to their full strength, with a few limits for PvP. The host or server owner will be able to adjust the overall strength of PvP bonuses with one setting.
+Your bonuses will work against other players in Friendly Fire worlds and in player duels. They'll have close to their full strength, with a few limits for PvP. The host or server owner will be able to adjust the overall strength of PvP bonuses with one setting.
 
 - Killing a player or knocking one out in a duel will trigger on-kill effects.
 - In a Friendly Fire world, area effects will hit anyone nearby, following the game's friendly fire rules. In a duel, they will only hit the two duellists.
