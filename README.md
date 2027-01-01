@@ -45,7 +45,7 @@ We don't want to turn Dragonwilds into a different game or a race for bigger num
 *In 0.8.0* At first, only three things are different from the normal game:
 
 - The Dormant Strange Gem sits beside the day/night clock.
-- Training skills, reaching skill milestones and finishing Agility courses can still earn catalysts. A short notice tells you what you got.
+- Training skills, reaching skill milestones and finishing Agility courses can still earn catalysts. A short notice tells you what you got. *Planned* While the Strange Gem sleeps, the catalysts you earn are kept quietly rather than announced. When the gem wakes, they're revealed together in one notice, quest rewards included.
 - Masterwork and Vestige gear you craft gets a random skill catalyst bonus.
 
 When the gem wakes, enchanted enemies start appearing at the normal rate, and the rest of the mod opens up.

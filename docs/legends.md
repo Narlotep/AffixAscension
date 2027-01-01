@@ -11,6 +11,13 @@ Legends are famous RuneScape items you can make from one specific piece of gear.
 You can only make a Legend from an item that has never been ascended, so set aside the piece you want to use.
 
 1. Find the Legend's own catalyst. Most come from bosses, as pieces. **50 pieces make one catalyst**, and a boss can rarely drop the whole catalyst at once. For a three-piece armour set, you only need to collect 50 pieces once: they give a catalyst for each piece, and so does a rare whole-catalyst drop. The Graceful Thread comes from Agility.
+
+   *Planned* Some Legends will come only from quests. Finishing certain quests gives that Legend's whole catalyst, once per character, and it's the only way to get it.
+
+   *Planned* If a quest Legend is an armour set, you get the catalysts for the whole set.
+
+   *Planned* If you finished one of those quests before installing the mod, you get its reward the first time you load in.
+
 2. Get the matching normal item, and don't ascend it yet.
 3. At the **Mystic Forge**, pick the Legend on the item's **first ascension**.
 4. You can add one regular catalyst at the same time.

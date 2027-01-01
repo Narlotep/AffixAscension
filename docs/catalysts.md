@@ -12,11 +12,14 @@ Affixes are down to luck. Catalysts are bonuses you choose yourself. You collect
 - **Skill milestones.** Reaching level 25, 50, 75 or 99 in a skill gives its catalyst. Attack gives Barbed, Ranged gives Precision and Magic gives Arcane. Construction has one milestone, at level 50. You won't get a catalyst for any milestone your character had already passed before you first used the mod with that character.
 - **Enchanted enemies.** Elites drop catalysts more often than other enchanted enemies, and Mythics always drop one. A Leader gives two.
 - **Bosses.** Every boss kill gives one regular catalyst, and bosses are the main source of Legend pieces.
+- *Planned* Some Legends will come only from quests. Finishing certain quests gives that Legend's whole catalyst, once per character, and it's the only way to get it.
 - **Marks of grace.** Finishing an Agility course gives 3 marks for gold, 2 for silver or 1 for bronze. Buy an Agility catalyst for 15 marks on the **Catalysts** page, or the Graceful Thread for 90 marks on the **Legends** page.
 
 ### Before the Strange Gem wakes
 
 Skills, skill milestones (including Attack, Ranged and Magic) and Agility courses can give catalysts before the [Strange Gem](strange-gem.md) wakes. On rare occasions, Agility also gives you the Graceful Thread for free. A short notice tells you what you got. When the gem wakes, you keep everything you've collected, but you won't get the same rewards a second time. Until the gem wakes, enemies and bosses don't give extra mod rewards, and you can't open the menu or spend marks of grace.
+
+*Planned* While the Strange Gem sleeps, the catalysts you earn are kept quietly rather than announced. When the gem wakes, they're revealed together in one notice, quest rewards included.
 
 ## How your gear fits together
 

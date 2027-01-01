@@ -6,7 +6,7 @@ Common questions, plus a few problems we already know about.
 
 ## Is the mod working? Everything seems normal
 
-Look beside the day/night clock for the Strange Gem. If it's there, the mod is working. The start is quiet on purpose: until the gem wakes, all you'll notice is the gem itself, the catalysts you earn from skills, skill milestones and Agility, and the bonuses on Masterwork and Vestige gear you craft. See [The Strange Gem](strange-gem.md).
+Look beside the day/night clock for the Strange Gem. If it's there, the mod is working. The start is quiet on purpose: until the gem wakes, all you'll notice is the gem itself, the catalysts you earn from skills, skill milestones and Agility, and the bonuses on Masterwork and Vestige gear you craft. See [The Strange Gem](strange-gem.md). *Planned* While the Strange Gem sleeps, the catalysts you earn are kept quietly rather than announced. When the gem wakes, they're revealed together in one notice, quest rewards included.
 
 ## I haven't had a drop in ages. Is something broken?
 
