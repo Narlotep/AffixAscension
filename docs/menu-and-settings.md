@@ -57,4 +57,4 @@ Once the Strange Gem wakes, putting an item in the Mystic Forge opens the Affix 
 
 ## Controller support
 
-*Planned* You'll be able to open your inventory and move the highlight to the Strange Gem, and reach the Mystic Forge panel from the game's Ascend screen. Until then, you'll need a keyboard and mouse.
+*Planned* You'll be able to open your inventory and move the highlight to the Strange Gem, and reach the Mystic Forge panel from the game's Ascend screen. Until then, you'll need a keyboard and mouse. *Planned* With a controller, clicking the thumbstick will cycle between the open inventory windows, with the Strange Gem as one more stop, so you can highlight it and open the menu with A.
